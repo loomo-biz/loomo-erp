@@ -15,13 +15,14 @@ LOOMO ERP is a branded fork of ERPNext, developed by Frappe Technologies and con
 
 **No source download or deployment is available from this repository yet.** Please do not treat this initial README as a software release. The release will be announced when the source and legal/security review is complete.
 
-## Connect
-- [LOOMO website](https://loomo.biz)
-- [Partnership inquiries — contact form](https://loomo.biz/contact?inquiry=general)
-- [LOOMO LinkedIn company page](https://www.linkedin.com/company/loomo-biz)
-- [LOOMO implementation community](https://www.linkedin.com/groups/40989121/)
-- [Commercial licensing information](https://github.com/loomo-biz/.github/blob/main/COMMERCIAL.md)
-- [Implementation partner program](https://github.com/loomo-biz/.github/blob/main/PARTNERS.md)
+## Connect with LOOMO
+
+- **[LOOMO.BIZ — Official Website](https://loomo.biz)** — Explore the LOOMO platform, company news, and enterprise solutions.
+- **[LOOMO.BIZ — LinkedIn Company Page](https://www.linkedin.com/company/loomo-biz)** — Follow official product updates, the upcoming open-source ERP release, enterprise AI developments, and partnership announcements.
+- **[LOOMO ERP Community & Implementation Partners — LinkedIn Group](https://www.linkedin.com/groups/40989121/)** — Join ERP users, ERPNext/Frappe specialists, implementation companies, developers, freelancers, and prospective partners to exchange knowledge and explore collaboration.
+- **[Explore Partnership Opportunities — LOOMO Contact Form](https://loomo.biz/contact?inquiry=general)** — Contact the LOOMO team about becoming an implementation partner, consulting, freelancing, or other collaborations.
+- **[LOOMO Implementation Partner Program](https://github.com/loomo-biz/.github/blob/main/PARTNERS.md)** — Read about the planned official partner network, eligibility, and ways to participate.
+- **[Commercial Licensing Information](https://github.com/loomo-biz/.github/blob/main/COMMERCIAL.md)** — Learn about LOOMO AGENT and future enterprise offerings.
 
 ## Source publication
 Prior to publication, the release will be checked for ERPNext version history, complete GPL obligations, third-party licenses, branding permissions, secrets, and reproducible installation.
