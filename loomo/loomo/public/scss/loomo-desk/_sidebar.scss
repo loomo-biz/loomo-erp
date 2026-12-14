@@ -1,0 +1,144 @@
+/* ==========================================================================
+   LOOMO DESK · Workspace Sidebar Navigation
+   ========================================================================== */
+
+/* Left workspace nav: active item text/icon in --primary */
+.active-sidebar .sidebar-item-label,
+.active-sidebar .sidebar-item-icon {
+  color: var(--primary);
+  font-weight: 600 !important;
+}
+
+/* Item text color */
+.body-sidebar .standard-sidebar-item .item-anchor {
+  color: var(--text-body);
+}
+
+/* Item label size & font weight hierarchy */
+.body-sidebar .standard-sidebar-item .sidebar-item-label {
+  font-size: var(--text-base);
+  font-weight: 500;
+}
+
+.body-sidebar .nested-container .standard-sidebar-item .sidebar-item-label {
+  font-weight: 400;
+}
+
+/* Sidebar item corner radius */
+.body-sidebar .active-sidebar,
+.body-sidebar .standard-sidebar-item:not(.active-sidebar):has(a:not(.section-break)):hover {
+  border-radius: var(--radius-md);
+}
+
+/* Loomo workspace icons (desktop_icons SVG served from the loomo app): soft
+   indigo lift to match the DS's floating-icon look. */
+img[src*="/loomo/icons/desktop_icons/"] {
+  filter: drop-shadow(0 4px 10px rgba(79, 70, 229, 0.4));
+}
+
+/* Fallback letter-avatar for any workspace with NO bespoke Loomo icon yet —
+   e.g. a brand-new custom workspace someone just created via "+ Workspace".
+   Frappe's generic `frappe.utils.desktop_icon()` helper (utils.js) renders
+   this as a `.desktop-alphabet` <svg> inside `.icon-container`, colored via
+   INLINE style (`desktop_pallete: {blue, gray}`, hardcoded in JS — defaults
+   to "gray" whenever a record has no explicit `bg_color`, which is every
+   freshly-created workspace) — not a CSS variable, so `!important` is
+   required to win over the inline style. `:has()` scopes this to ONLY the
+   letter-avatar case; `.icon-container` is also the wrapper for the real
+   bespoke <img> tiles (Selling, Stock, …), which stay untouched since they
+   have no `.desktop-alphabet` child. This makes "gradient by default" apply
+   to any current AND future workspace, not just the labels with hand-authored
+   SVGs — those still render their own dedicated artwork on top, unaffected.
+
+   Also gets the SAME soft colour glow as the real bespoke icons above
+   (`img[src*="/loomo/icons/desktop_icons/"]`'s drop-shadow) — that rule can't
+   reach this case since there's no matching `<img>` here, only an inline
+   `<svg class="desktop-alphabet">`, so without this the letter-avatar tiles
+   (e.g. "Home") were the one visual style in the whole icon set with no glow
+   at all. `filter` works on any element, not just `<img>`, so the identical
+   value applies directly. */
+.icon-container:has(.desktop-alphabet) {
+  background: var(--primary-gradient) !important;
+  filter: drop-shadow(0 4px 10px rgba(79, 70, 229, 0.4));
+}
+
+.desktop-alphabet {
+  color: #ffffff !important;
+}
+
+/* User letter-avatar (navbar top-right, sidebar profile row, assignment/comment avatars,
+   "Getting Started" footer, etc.) — frappe.get_avatar() (utils/common.js) renders this as
+   `.avatar-frame.standard-image` with an INLINE `style="background-color: var(--<colour>-
+   avatar-bg); color: var(--<colour>-avatar-color)"`, where `<colour>` is one of 8 fixed
+   palette entries (orange/pink/blue/green/dark-green/red/yellow/purple/gray) picked
+   deterministically from an md5 hash of the user's name (frappe.get_palette()) — not
+   something a per-user fixture or setting can change. `!important` is required to win over
+   that inline style, same mechanism as the desktop letter-avatar fix above — and is
+   correct here (unlike a per-instance JS-driven colour), since every user should get the
+   SAME brand gradient regardless of which of the 8 hash buckets their name lands in. */
+.avatar-frame.standard-image {
+  background: var(--primary-gradient) !important;
+  color: #ffffff !important;
+}
+
+.sidebar-header .header-logo {
+  width: 34px;
+  height: 34px;
+}
+
+.sidebar-header .title-container .header-title {
+  font-weight: 700;
+  font-size: 14px !important;
+}
+
+.sidebar-header .title-container .header-subtitle {
+  font-weight: 400;
+  font-size: 11px !important;
+  color: var(--text-muted)
+}
+
+/* The dock's top slot carries one mark: the active module's icon on the brand gradient, as the old
+   sidebar header showed it, instead of an app logo. Frappe 16.5x keeps that icon in the sidebar
+   header's `.header-logo` but hides it beside a pinned dock, so it is shown again and lifted onto the
+   dock's slot (12px / 13px, 32px square, see `.dock-logo .header-logo` in Frappe's dock.scss), above
+   the dock. When the sidebar is collapsed the header fades out and the dock's own logo shows. The
+   product name goes under the title with `::after`, since this markup has no subtitle element.
+   Same selector as Frappe's hiding rule, which is what lets `display` win. */
+@media (min-width: 768px) {
+  /* `.body-sidebar` is its own stacking context (z-index 1020), below the dock's 1030, so a tile
+     lifted out of it would stay under the dock. The sidebar starts where the dock ends and does
+     not overlap it, so raising it past the dock changes nothing else on screen. */
+  body.dock-pinned.dock-active .body-sidebar-container.expanded .body-sidebar {
+    z-index: 1031;
+  }
+
+  body.dock-pinned.dock-active .body-sidebar-container.expanded .sidebar-header {
+    .header-logo {
+      display: flex;
+      position: fixed;
+      top: 13px;
+      left: var(--space-3);
+      z-index: 1031;
+      width: 32px;
+      height: 32px;
+      background: var(--primary-gradient);
+      border-radius: var(--radius-md);
+      color: var(--text-on-primary);
+      --icon-stroke: currentColor;
+    }
+
+    .title-container {
+      flex-direction: column;
+      justify-content: center;
+      gap: 0;
+    }
+
+    .title-container::after {
+      content: "Loomo";
+      font-size: 11px;
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--text-muted);
+    }
+  }
+}

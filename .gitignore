@@ -1,0 +1,18 @@
+# This repository is a bench's apps/ folder: frappe, erp (ERPNext), hrms and loomo.
+
+# Secrets and machine-specific files: never commit.
+.env
+*.crt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Build and runtime artefacts.
+__pycache__/
+*.pyc
+node_modules/
+loomo/loomo/public/dist/
+
+# Generated dumps of a live site (loomo.seed.export_all_data): they can carry real user data.
+loomo/loomo/setup/seed/all-data/

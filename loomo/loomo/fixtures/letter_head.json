@@ -1,0 +1,25 @@
+[
+ {
+  "align": "Left",
+  "content": "<div style=\"padding-bottom:14px; border-bottom:2px solid #4F46E5;\"><img src=\"/assets/loomo/images/logo.png\" alt=\"Loomo\" height=\"36\" style=\"height:36px; display:block;\"></div>",
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Letter Head",
+  "footer": "<div style=\"display:flex; justify-content:space-between; align-items:center; border-top:1px solid #E6EBF1; padding-top:10px; margin-top:4px; font-family:Helvetica Neue, Arial, sans-serif; font-size:10px; color:#7C8996;\"><span><b style=\"color:#4F46E5; letter-spacing:0.03em;\">LOOMO</b>&nbsp;&middot;&nbsp;loomo.biz/contact</span><span class=\"page-number visible-pdf\">Page <span class=\"page\"></span> of <span class=\"topage\"></span></span></div>",
+  "footer_align": "Center",
+  "footer_image": null,
+  "footer_image_height": 0.0,
+  "footer_image_width": 0.0,
+  "footer_script": null,
+  "footer_source": "HTML",
+  "header_script": null,
+  "image": "/assets/loomo/images/logo.png",
+  "image_height": 40.0,
+  "image_width": 0.0,
+  "is_default": 1,
+  "letter_head_name": "Loomo",
+  "modified": "2026-07-23 04:03:38.970439",
+  "name": "Loomo",
+  "source": "HTML"
+ }
+]

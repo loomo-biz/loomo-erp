@@ -1,0 +1,716 @@
+/* ==========================================================================
+   LOOMO WEBSITE · Login Page Components Alignment
+   Using ONLY Loomo Design System Tokens & matching Desk Pill Input / Gradient Button.
+   ========================================================================== */
+
+/* 1. Page Background Ambient Wash (Split Layout) */
+#page-login {
+  min-height: 100vh !important;
+  background: linear-gradient(rgb(251, 250, 254) 0%, rgb(244, 248, 255) 100%) !important;
+  position: relative !important;
+
+  /* Clip HORIZONTAL overflow only, not vertical.
+   *
+   * ⚠ An earlier version used `overflow: hidden` (both directions). The original aim was
+   *   to stop the horizontal overflow caused by the `::before` below using `width: 100vw`
+   *   at the 991px breakpoint: `100vw` INCLUDES the scrollbar, so it is wider than the
+   *   content area and causes horizontal scrolling. But clipping the vertical direction
+   *   too CUT OFF anything taller than the frame and made it unscrollable: on phones the
+   *   "Login with Email Link" button was visibly cut in half and could not be reached.
+   *
+   *   `::before` now uses `width: 100%` (no more 100vw problem), so this line is only a
+   *   safety net for the horizontal direction.
+   */
+  overflow-x: hidden !important;
+
+  /* Left-side colorful mesh wash */
+  &::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: 50vw !important;
+    background:
+      radial-gradient(circle at 0% 0%, rgba(229, 48, 138, 0.12) 0%, transparent 50%),
+      radial-gradient(circle at 100% 100%, rgba(24, 183, 232, 0.12) 0%, transparent 50%),
+      radial-gradient(circle at 50% 50%, rgba(109, 40, 217, 0.08) 0%, transparent 60%),
+      #EEF1FE !important;
+    z-index: 0 !important;
+
+    /* `100%`, not `100vw`: `100vw` includes the scrollbar width, so it is wider than the
+       real content area and creates a false horizontal scroll. That is why the parent once
+       needed `overflow: hidden` to hide it, which in turn blocked vertical scrolling. */
+    @media (max-width: 991px) {
+      width: 100% !important;
+    }
+  }
+
+  .page-container,
+  .page-content-wrapper,
+  main {
+    position: relative !important;
+    z-index: 1 !important;
+    background: transparent !important;
+    min-height: 100vh !important;
+  }
+
+  /* Anti-FOUC: Hide initially until JS injects the sidebar. 
+     Failsafe: Auto-show after 1.5s if JS crashes. */
+  .page_content {
+    opacity: 0;
+    animation: loomo-failsafe-show 0.1s ease forwards 1.5s;
+  }
+
+  &.loomo-layout-ready .page_content {
+    opacity: 1;
+    animation: none;
+    transition: opacity 0.3s ease-in-out;
+  }
+
+  @keyframes loomo-failsafe-show {
+    to {
+      opacity: 1;
+    }
+  }
+
+  .page-content-wrapper {
+    padding-top: 0px !important;
+    width: 100% !important;
+
+    .container {
+      max-width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+  }
+}
+
+
+
+/* 2. Input Component (matching Desk Pill Input & Focus Ring tokens) */
+.email-field,
+.password-field,
+.control-input-wrapper {
+  position: relative !important;
+
+  .form-control,
+  input.form-control {
+    height: auto !important;
+    padding-top: 11.5px !important;
+    padding-bottom: 11.5px !important;
+    border-radius: 18px !important;
+    background-color: var(--surface) !important;
+    padding-left: var(--space-10) !important;
+    padding-right: var(--space-4) !important;
+    color: var(--text-body) !important;
+    font-size: var(--text-base) !important;
+    box-shadow: none !important;
+    transition: border-color var(--dur-fast), box-shadow var(--dur-fast) !important;
+
+    &:focus,
+    &:focus-visible {
+      outline: none !important;
+      border-color: var(--indigo-500) !important;
+      box-shadow: 0 0 0 3px var(--focus-ring) !important;
+      background-color: var(--surface) !important;
+    }
+  }
+
+  .field-icon,
+  .email-icon,
+  .password-icon {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    left: var(--space-4) !important;
+    right: auto !important;
+    width: var(--space-4) !important;
+    height: var(--space-4) !important;
+    color: var(--text-muted) !important;
+    pointer-events: none !important;
+    z-index: 3 !important;
+  }
+
+  .toggle-password {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    right: var(--space-4) !important;
+    left: auto !important;
+    width: var(--space-4) !important;
+    height: var(--space-4) !important;
+    color: var(--text-muted) !important;
+    cursor: pointer !important;
+    z-index: 3 !important;
+
+    &:hover {
+      color: var(--primary) !important;
+    }
+  }
+}
+
+/* 5. Logo Override (Replace logo with gradient bar) */
+/* Frappe 16.5x no longer renders the `.email-icon` / `.password-icon` svgs inside the fields,
+   so the leading icon is drawn here: a mask lets it take the muted text colour. The input
+   already carries the left padding for it. Paths are Lucide `mail` and `lock`. */
+.email-field::before,
+.password-field::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: var(--space-4);
+  width: var(--space-4);
+  height: var(--space-4);
+  transform: translateY(-50%);
+  background-color: var(--text-muted);
+  pointer-events: none;
+  z-index: 3;
+  mask: var(--login-field-icon) center / contain no-repeat;
+  -webkit-mask: var(--login-field-icon) center / contain no-repeat;
+}
+
+.email-field {
+  --login-field-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='20' height='16' x='2' y='4' rx='2'/%3E%3Cpath d='m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7'/%3E%3C/svg%3E");
+}
+
+.password-field {
+  --login-field-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='18' height='11' x='3' y='11' rx='2' ry='2'/%3E%3Cpath d='M7 11V7a5 5 0 0 1 10 0v4'/%3E%3C/svg%3E");
+}
+
+.page-card-head {
+  gap: 0 !important;
+
+  img.app-logo {
+    display: none !important;
+  }
+
+  &::before {
+    content: "" !important;
+    display: block !important;
+    height: 4px !important;
+    width: 56px !important;
+    border-radius: 999px !important;
+    background: var(--brand-rainbow) !important;
+    margin-bottom: 32px !important;
+  }
+}
+
+.page-card-head-text {
+  gap: 12px !important;
+}
+
+.page-card-head h4 {
+  font-size: 30px !important;
+  font-weight: 700 !important;
+}
+
+.page-card-subtitle {
+  font-size: 14px !important;
+}
+
+.login-success-banner {
+  padding: 22px 8px !important;
+  border-radius: var(--radius-lg, 16px) !important;
+}
+
+/* 3. Button Component (matching Desk Primary Gradient & Secondary Pill Button tokens) */
+.page-card-actions {
+  gap: 8px !important;
+
+  /* Override Frappe's login.bundle.css .btn-login black override using exact var(--primary-gradient) token */
+  .btn-login,
+  .btn-primary,
+  button[type="submit"] {
+    background: var(--primary-gradient) !important;
+    color: var(--text-on-primary, #ffffff) !important;
+    font-weight: var(--weight-semibold, 600) !important;
+    font-size: var(--text-md, 14px) !important;
+    height: 52px !important;
+    border-radius: 99px !important;
+    border: none !important;
+    box-shadow: 0 8px 22px rgba(84, 46, 214, 0.32) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: transform var(--dur-fast), box-shadow var(--dur-fast), background-color var(--dur-fast) !important;
+
+    &:hover {
+      background: var(--primary-gradient-hover) !important;
+      color: var(--text-on-primary, #ffffff) !important;
+      box-shadow: 0 8px 22px rgba(84, 46, 214, 0.32) !important;
+    }
+
+    &:active {
+      transform: translateY(0) !important;
+    }
+  }
+
+  .btn-default,
+  .btn-secondary,
+  .btn-signup,
+  .btn-login-option,
+  a.btn-login-option {
+    background: var(--surface) !important;
+    border: 1px solid var(--border-soft) !important;
+    color: var(--text-body) !important;
+    font-weight: var(--weight-medium, 500) !important;
+    font-size: var(--text-md, 14px) !important;
+    height: 52px !important;
+    border-radius: 99px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-shadow: none !important;
+
+    &:hover {
+      background: var(--bg-color) !important;
+      border-color: var(--border-strong) !important;
+    }
+  }
+
+  .loomo-or-divider {
+    display: flex !important;
+    align-items: center !important;
+    text-align: center !important;
+    color: var(--text-light) !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    margin: 8px 0 !important;
+    width: 100% !important;
+
+    &::before,
+    &::after {
+      content: "" !important;
+      flex: 1 !important;
+      border-bottom: 1px solid var(--border-color) !important;
+    }
+
+    &::before {
+      margin-right: var(--space-4) !important;
+    }
+
+    &::after {
+      margin-left: var(--space-4) !important;
+    }
+  }
+}
+
+.forgot-password-message a,
+.page-card-body .form-group p.text-right a {
+  color: var(--indigo-600) !important;
+}
+
+.login-content {
+  max-width: 544px !important;
+}
+
+/* 4. Split Layout Injected via JS
+   Matches the Design System reference's own root exactly: `display:flex` with the brand
+   panel at a FIXED 632px (not a proportional fr/% share — that was the direct cause of the
+   left panel rendering at very different sizes depending on viewport width instead of the
+   one fixed width the reference always uses). */
+.loomo-split-layout {
+  min-height: 100vh !important;
+  display: flex !important;
+  align-items: stretch !important;
+  font-family: var(--font-ui);
+  background: var(--surface) !important;
+  color: var(--text-body);
+  max-width: 100% !important;
+  margin: 0 !important;
+  width: 100% !important;
+  padding: 0 !important;
+
+  @media (max-width: 1200px) {
+    flex-direction: column !important;
+  }
+
+  >div:not(.loomo-marketing-sidebar) {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    box-sizing: border-box !important;
+    padding: 88px 44px !important;
+    background: linear-gradient(rgb(251, 250, 254) 0%, rgb(244, 247, 252) 100%) !important;
+
+    /* Below 1200px `.loomo-split-layout` switches to `flex-direction: column`, stacking
+       this section under the marketing sidebar — but `flex: 1 1 0` (flex-basis 0) only
+       means anything on the MAIN axis, which is now vertical. With the sidebar's own
+       content already taller than the split-layout's `min-height: 100vh`, there was no
+       leftover vertical space left for `flex-grow` to hand to this section, so it
+       collapsed toward its flex-basis of 0 — the login form rendering at zero height
+       instead of below the sidebar. `flex: none` + an explicit `min-height` makes this
+       section size itself like a normal block again, independent of the row-mode flex math. */
+    @media (max-width: 1200px) {
+      flex: none !important;
+      width: 100% !important;
+      min-height: 100vh !important;
+    }
+
+    @media (max-width: 640px) {
+      padding: 48px 20px !important;
+    }
+    >section {
+      width: 100% !important;
+      max-width: 544px !important;
+      display: flex ;
+      justify-content: center;
+    }
+    .page-card {
+      margin: 0 !important;
+      width: 100% !important;
+      max-width: 456px !important;
+      padding:42px 46px 46px!important;
+      background-color: #ffffff !important;
+      gap: 32px !important;
+      border: 1px solid #E0E0E3 !important;
+      box-shadow: rgba(31, 27, 80, 0.1) 0px 12px 32px !important;
+      border-radius: var(--radius-xl) !important;
+    }
+  }
+.page-card-body{
+  gap:22px !important;
+  .form-group {
+    gap: 12px !important;
+    .form-label,
+    > label,
+    > div > label {
+      text-transform: uppercase;
+      font-weight: 600 !important;
+      letter-spacing: 0.05em;
+      font-size: 12px !important
+    }
+    .forgot-password-message{
+      margin: 5px 0 
+    }
+  }
+}
+
+}
+
+@keyframes loomoDrift {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(24px, -18px) scale(1.06);
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+.loomo-marketing-sidebar {
+  position: relative !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  flex: 0 0 632px !important;
+  min-width: 735px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 120px 56px 88px !important;
+  min-height: 100vh !important;
+  background: linear-gradient(150deg, rgb(246, 215, 236) 0%, rgb(239, 226, 248) 22%, rgb(243, 241, 251) 48%, rgb(234, 241, 251) 72%, rgb(220, 235, 250) 100%);
+
+  @media (max-width: 1200px) {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    min-height: auto !important;
+    padding: 100px 32px 56px !important;
+  }
+
+  .marketing-blob {
+    position: absolute !important;
+    border-radius: 50% !important;
+    filter: blur(20px) !important;
+    animation: loomoDrift 18s ease-in-out infinite !important;
+    pointer-events: none !important;
+  }
+
+  .marketing-blob-a {
+    width: 620px !important;
+    height: 620px !important;
+    left: -180px !important;
+    top: -160px !important;
+    background: radial-gradient(circle at 40% 40%, rgba(229, 48, 138, 0.2) 0%, rgba(139, 92, 246, 0.16) 40%, rgba(139, 92, 246, 0) 70%) !important;
+  }
+
+  .marketing-blob-b {
+    width: 560px !important;
+    height: 560px !important;
+    right: -160px !important;
+    bottom: -180px !important;
+    background: radial-gradient(circle, rgba(24, 183, 232, 0.22) 0%, rgba(47, 123, 246, 0.16) 45%, rgba(47, 123, 246, 0) 72%) !important;
+    animation-duration: 22s !important;
+    animation-direction: reverse !important;
+  }
+
+  .marketing-header {
+    position: absolute !important;
+    top: 46px !important;
+    left: 103px  !important;
+    z-index: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 11px !important;
+
+    .marketing-logo {
+      height: 30px !important;
+      width: auto !important;
+    }
+  }
+
+  .marketing-hero {
+    position: relative !important;
+    z-index: 1 !important;
+    width: 520px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    flex-direction: column !important;
+
+    .marketing-badge {
+      align-self: flex-start !important;
+      max-width: 100% !important;
+      display: inline-block !important;
+      background: #FFFFFF !important;
+      border: 1px solid var(--border-color) !important;
+      box-shadow: var(--shadow-sm) !important;
+      font-size: 10.5px !important;
+      font-weight: 800 !important;
+      padding: 9px 15px !important;
+      border-radius: 999px !important;
+      letter-spacing: 0.03em !important;
+    }
+
+    .marketing-badge-text {
+      background: var(--brand-rainbow) !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      -webkit-text-fill-color: transparent !important;
+      color: transparent !important;
+    }
+
+    .marketing-title-group {
+      display: flex !important;
+      flex-direction: column !important;
+    }
+
+    .marketing-title {
+      margin-top: 26px !important;
+      font-family: var(--font-display) !important;
+      font-size: 62px !important;
+      font-weight: 600 !important;
+      background: var(--brand-rainbow) !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      -webkit-text-fill-color: transparent !important;
+      letter-spacing: -0.02em !important;
+      line-height: 1 !important;
+    }
+
+    .marketing-subtitle {
+      margin-top: 14px !important;
+      font-family: var(--font-display) !important;
+      font-size: 36px !important;
+      font-weight: 600 !important;
+      color: var(--text-strong) !important;
+      line-height: 1.18 !important;
+      letter-spacing: -0.02em !important;
+    }
+
+    .marketing-desc {
+      margin-top: 20px !important;
+      font-size: 15px !important;
+      color: var(--text-muted) !important;
+      line-height: 1.65 !important;
+    }
+
+  }
+
+  /* Platform showcase slider — one card visible at a time, auto-advancing (see
+     loomoInitPlatformSlider() in loomo-web.bundle.js). `.platform-viewport` is the ONLY
+     clipping layer; `.platform-track` is 3x its parent's width (one 100% slice per
+     platform) and slides via `transform: translateX()`, toggled by the JS. */
+  .platform-slider {
+    position: relative !important;
+    z-index: 1 !important;
+    margin-top: 26px !important;
+  }
+
+  .platform-viewport {
+    overflow: hidden !important;
+    border-radius: 16px !important;
+  }
+
+  .platform-track {
+    display: flex !important;
+    transition: transform 0.5s cubic-bezier(0.2, 0, 0, 1) !important;
+  }
+
+  .platform-card {
+    flex: 0 0 calc(100% / 3) !important;
+    box-sizing: border-box !important;
+    min-height: 190px !important;
+    padding: 18px 20px 20px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    border: 1px solid var(--border-soft) !important;
+    box-shadow: var(--shadow-sm) !important;
+  }
+
+  .platform-card-top {
+    display: flex !important;
+    align-items: flex-start !important;
+  }
+
+  .platform-num {
+    font-family: var(--font-display) !important;
+    font-weight: 600 !important;
+    font-size: 22px !important;
+    letter-spacing: 0.02em !important;
+    line-height: 1 !important;
+  }
+
+  .platform-icon {
+    width: 17px !important;
+    height: 17px !important;
+    margin-left: auto !important;
+    stroke: currentColor !important;
+    fill: none !important;
+  }
+
+  .platform-name {
+    margin-top: 16px !important;
+    font-family: var(--font-display) !important;
+    font-weight: 600 !important;
+    font-size: 17px !important;
+    letter-spacing: -0.01em !important;
+    color: var(--text-strong) !important;
+  }
+
+  .platform-tag {
+    margin-top: 4px !important;
+    font-size: 10.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.09em !important;
+  }
+
+  .platform-body {
+    margin: 10px 0 0 !important;
+    font-size: 13px !important;
+    line-height: 1.55 !important;
+    color: var(--text-muted) !important;
+  }
+
+  .platform-dots {
+    display: flex !important;
+    gap: 7px !important;
+    justify-content: center !important;
+    margin-top: 14px !important;
+  }
+
+  .platform-dot {
+    width: 7px !important;
+    height: 7px !important;
+    border-radius: 999px !important;
+    border: none !important;
+    padding: 0 !important;
+    cursor: pointer !important;
+    /* NOT !important: loomoInitPlatformSlider() (loomo-web.bundle.js) sets each dot's
+       per-platform accent colour via `dot.style.background` on the ACTIVE dot only
+       (inactive dots get no inline background at all) — an !important here would win over
+       that inline style regardless of when it's set, which is exactly why every dot stayed
+       the same grey through all 3 slides instead of switching purple/pink/blue. Inactive
+       dots (no inline style) still fall back to this value normally, !important or not. */
+    background: var(--border-strong, #CBD5E1);
+    transition: width 0.25s ease, background-color 0.25s ease !important;
+
+    &.is-active {
+      width: 22px !important;
+    }
+  }
+
+  .marketing-footer {
+    position: absolute !important;
+    bottom: 34px !important;
+    left: 56px !important;
+    z-index: 1 !important;
+    font-size: 13px !important;
+    color: var(--text-light) !important;
+  }
+}
+
+/* The page-content-wrapper rules have been moved into #page-login above */
+
+/* ============================================================================
+ * PHONES (≤ 767px): LOGIN FORM FIRST, MARKETING COLLAPSED
+ * ----------------------------------------------------------------------------
+ * Problem seen on an iPhone SE (375×667): from 1200px down, `.loomo-split-layout`
+ * stacks vertically and the marketing sidebar comes BEFORE the form (the JS inserts it
+ * as the first child). Acceptable on tablets, but on phones the marketing content
+ * (badge, LOOMO title, subtitle, description, platform slider) is about 700–900px tall,
+ * and with the form block's `min-height: 100vh` the login form sat COMPLETELY below the
+ * screen. Users saw only the intro and had to scroll past more than a screen to reach
+ * the email field.
+ *
+ * Fix: on phones keep only the logo so the brand is still recognisable, hide the rest,
+ * and drop the two `min-height: 100vh` so the form fits on the first screen. Nothing
+ * changes on desktop or tablet: this breakpoint is narrower than every existing one.
+ * ========================================================================== */
+@media (max-width: 767px) {
+  .loomo-split-layout {
+    min-height: 100vh !important;
+
+    /* Drop the `min-height: 100vh` that the 1200px breakpoint sets on the form block.
+       Keeping it adds a full screen of height below the logo header. */
+    >div:not(.loomo-marketing-sidebar) {
+      min-height: 0 !important;
+      padding: 20px 20px 40px !important;
+
+      /* `flex: 0 0 auto`, NOT `1 1 auto`.
+       *
+       * ⚠ This mistake was made once: `flex: 1 1 auto` has `flex-shrink: 1`, so when the
+       *   form is taller than the space left in the 100vh frame, flexbox SHRINKS the block
+       *   below its real content height and the form is cut off at the bottom.
+       *   `flex-shrink: 0` keeps the block at its content height; the layout grows past
+       *   100vh and the page scrolls normally.
+       */
+      flex: 0 0 auto !important;
+    }
+  }
+
+  .loomo-marketing-sidebar {
+    min-height: 0 !important;
+    padding: 20px 20px 12px !important;
+    justify-content: flex-start !important;
+
+    /* Decorative glow: a 620px `position: absolute` element. On narrow screens it only
+       causes overflow and costs blur rendering time. */
+    .marketing-blob,
+    .marketing-hero,
+    .marketing-footer {
+      display: none !important;
+    }
+
+    .marketing-header {
+      position: static !important;
+      margin: 0 !important;
+    }
+
+    .marketing-logo {
+      height: 32px !important;
+      width: auto !important;
+    }
+  }
+}

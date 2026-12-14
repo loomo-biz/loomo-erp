@@ -1,0 +1,19 @@
+/* ==========================================================================
+   LOOMO DESK · Desk CSS Variables & Root Custom Properties
+   ========================================================================== */
+
+:root {
+  /* Left workspace nav active item background — real Frappe var, only
+     definition is `rgba(255,255,255,1)` (light) in
+     apps/frappe/frappe/public/scss/desk/sidebar.scss:4, consumed by the real
+     `.active-sidebar { background: var(--sidebar-active-color); }` rule. */
+  --sidebar-active-color: var(--primary-tint);
+
+  /* List-row selection/focus background AND part of the row hover treatment —
+     real Frappe var, default `var(--gray-50)`
+     (apps/frappe/frappe/public/scss/common/css_variables.scss:117), consumed
+     by `.list-row-container:focus .list-row { background-color: ... }` and
+     the `.list-row:hover .level-right { box-shadow: -5px 0 5px ...; }` trick
+     in apps/frappe/frappe/public/scss/desk/list.scss. */
+  --highlight-color: var(--primary-tint);
+}

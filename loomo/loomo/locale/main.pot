@@ -1,0 +1,191 @@
+# Translations template for Loomo.
+# Copyright (C) 2026 NexGenTMA
+# This file is distributed under the same license as the Loomo project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Loomo VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-28 14:33+0707\n"
+"PO-Revision-Date: 2026-07-28 14:33+0707\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.16.0\n"
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/accounts_setup.json
+msgid "Accounts Setup"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/assets.json
+msgid "Assets"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/automation.json
+msgid "Automation"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/banking.json
+msgid "Banking"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/budget.json
+msgid "Budget"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/build.json
+msgid "Build"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/buying.json
+msgid "Buying"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/crm.json
+msgid "CRM"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/data.json
+msgid "Data"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/erpnext.json
+msgid "ERPNext"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/erpnext_settings.json
+msgid "ERPNext Settings"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/email.json
+msgid "Email"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/financial_reports.json
+msgid "Financial Reports"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/framework.json
+msgid "Framework"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/integrations.json
+msgid "Integrations"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/invoicing.json
+msgid "Invoicing"
+msgstr ""
+
+#: loomo/public/js/loomo.bundle.js:8
+msgid "Loomo Light"
+msgstr ""
+
+#: loomo/public/js/loomo.bundle.js:9
+msgid "Loomo Light Theme"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/manufacturing.json
+msgid "Manufacturing"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/my_workspaces.json
+msgid "My Workspaces"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/organization.json
+msgid "Organization"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/payments.json
+msgid "Payments"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/printing.json
+msgid "Printing"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/projects.json
+msgid "Projects"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/quality.json
+msgid "Quality"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/selling.json
+msgid "Selling"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/share_management.json
+msgid "Share Management"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/stock.json
+msgid "Stock"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/subcontracting.json
+msgid "Subcontracting"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/subscription.json
+msgid "Subscription"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/support.json
+msgid "Support"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/system.json
+msgid "System"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/taxes.json
+msgid "Taxes"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/users.json
+msgid "Users"
+msgstr ""
+
+#. Label of a Desktop Icon
+#: loomo/desktop_icon/website.json
+msgid "Website"
+msgstr ""
+

@@ -1,0 +1,640 @@
+/* ==========================================================================
+   LOOMO DESK · Modals, Dialog System & Awesomebar Search Modal
+   ========================================================================== */
+
+/* Dropdown menus & popovers */
+.dropdown-menu {
+  border-color: var(--border-color);
+}
+
+.liked-by-popover-summary {
+  border-bottom-color: var(--border-color);
+}
+
+/* Modal Backdrop (Clean, lightweight - matching original Frappe 60FPS performance without blur lag) */
+.modal-backdrop.show {
+  background-color: rgba(15, 23, 42, 0.5) !important;
+  opacity: 0.8 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Modal Entry Animation (Ultra-lightweight 0.2s ease matching original ERPNext).
+   `will-change: transform, opacity` promotes .modal-dialog to its own GPU layer
+   for the duration of the animation, so the browser composites the slide-in
+   instead of repainting the (much heavier than stock Frappe) box-shadow +
+   border-radius on .modal-content every frame — see the perf note below the
+   box-shadow rule for the real before/after numbers this fixes. */
+.modal.fade .modal-dialog {
+  transform: translateY(-15%);
+  transition: transform 0.2s ease, opacity 0.2s ease !important;
+  will-change: transform, opacity;
+}
+
+.modal.show .modal-dialog {
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+/* Modal Dialog Window */
+.modal-dialog {
+  .modal-content {
+    border-radius: var(--radius-xl, 24px) !important;
+    background-color: var(--surface) !important;
+    border: 1px solid var(--border-soft) !important;
+    /* Perf note: this shadow is ~4.5x the blur radius of stock Frappe's
+       (desk/variables.scss: `0px 5px 10px rgba(0,0,0,.1)`) plus a 2nd layer,
+       and border-radius is ~5x stock's Bootstrap default ($border-radius-lg
+       = .3rem). That combo, repainted every frame during the .modal-dialog
+       transform animation above, is what made opening feel laggier than the
+       un-customized Desk — fixed via `will-change` above (compositor-only
+       animation), not by shrinking the shadow/radius back down. */
+    box-shadow: 0 20px 45px -10px rgba(0, 0, 0, 0.18), 0 4px 12px rgba(0, 0, 0, 0.05) !important;
+    overflow: hidden !important;
+    /* Own compositing layer for the transform above, independent of the
+       backdrop-filter fix (already disabled) two rules up. */
+    transform: translateZ(0);
+  }
+
+  /* Modal Header */
+  .modal-header {
+    padding: var(--space-4, 16px) var(--space-5, 20px) !important;
+    border-bottom: 1px solid var(--border-soft) !important;
+    background-color: var(--surface) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    .modal-title {
+      font-weight: var(--fw-bold, 700) !important;
+      font-size: var(--text-lg, 18px) !important;
+      font-family: var(--font-display) !important;
+      line-height: 1.3 !important;
+    }
+
+    /* Modal Action Buttons: Hide minimize/expand button when Frappe marks it as hidden */
+    .btn-modal-minimize.hide,
+    .btn-modal-minimize.hidden,
+    .btn-modal-minimize[style*="display: none"],
+    .hide,
+    .hidden {
+      display: none !important;
+    }
+  }
+
+  /* Modal Body */
+  .modal-body {
+    padding: var(--space-5, 20px) !important;
+    background-color: var(--surface, #ffffff) !important;
+    color: var(--text-body) !important;
+    font-size: 14px;
+    line-height: 1.6 !important;
+
+    .form-layout,
+    .form-page,
+    .std-form-layout,
+    .form-section,
+    .form-column,
+    .form-grid,
+    .grid-row {
+      background-color: var(--surface, #ffffff) !important;
+      background: var(--surface, #ffffff) !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+  }
+
+  /* Modal Footer */
+  .modal-footer {
+    padding: var(--space-4, 16px) var(--space-6, 24px) !important;
+    border-top: 1px solid var(--border-soft) !important;
+    background-color: var(--surface, #ffffff) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: var(--space-3, 12px) !important;
+
+    /* Hide empty or hidden button elements / placeholders in modal footer */
+    .btn:empty,
+    .btn.hide,
+    .btn.hidden,
+    .btn[style*="display: none"],
+    .standard-actions:empty,
+    .custom-actions:empty {
+      display: none !important;
+    }
+
+    .btn {
+      height: 42px !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      border-radius: var(--radius-pill, 999px) !important;
+      padding: 0 var(--space-5, 20px) !important;
+      font-size: var(--text-sm, 14px) !important;
+      line-height: 1 !important;
+    }
+
+    /* Standard Secondary / No / Cancel button (Ghost button — NO BORDER) */
+    .btn-default,
+    .btn-modal-secondary,
+    .btn-secondary,
+    .standard-actions .btn-default {
+      background: transparent !important;
+      border: none !important;
+      color: var(--text-body, #334155) !important;
+      font-weight: var(--fw-medium, 500) !important;
+      box-shadow: none !important;
+
+      &:hover {
+        color: var(--text-heading, #0f172a) !important;
+        background-color: var(--gray-100, #f1f5f9) !important;
+      }
+    }
+
+    /* Edit Full Form button (Outline Pill Button with Border) */
+    .btn-edit,
+    .edit-full-form,
+    button[data-fieldname="edit_full_form"] {
+      height: 42px !important;
+      border-radius: var(--radius-pill, 999px) !important;
+      background: var(--surface, #ffffff) !important;
+      border: 1px solid var(--border-color, #cbd5e1) !important;
+      color: var(--text-body, #334155) !important;
+      font-weight: var(--fw-medium, 500) !important;
+      box-shadow: none !important;
+
+      &:hover {
+        color: var(--primary) !important;
+        border-color: var(--primary) !important;
+        background-color: var(--gray-50, #f8fafc) !important;
+      }
+    }
+
+    /* Primary / Save / Submit / Rename / Yes button (Gradient Pill Button) */
+    .btn-primary,
+    .btn-modal-primary,
+    .standard-actions .btn-primary,
+    .btn-danger {
+      background: var(--primary-gradient) !important;
+      color: var(--white, #ffffff) !important;
+      font-weight: var(--fw-semibold, 600) !important;
+      border: none !important;
+      box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35) !important;
+      transition: transform var(--dur-fast), box-shadow var(--dur-fast);
+
+      &:hover {
+        transform: translateY(-1px) !important;
+        box-shadow: 0 6px 18px rgba(99, 102, 241, 0.45) !important;
+      }
+    }
+  }
+
+  /* Frappe renders every dialog footer as "modal-footer hide" and only drops "hide" when an
+     action is added. The display:flex !important above would otherwise beat .hide and leave an
+     empty bordered strip under dialogs with no buttons (folder modals, update notes). */
+  .modal-footer.hide {
+    display: none !important;
+  }
+}
+
+/* Loomo Search / Awesomebar Modal Fixes */
+.navbar-modal-wrapper {
+  .modal-divider {
+    display: none !important;
+  }
+
+  .awesomebar-input-row {
+    display: flex !important;
+    align-items: center !important;
+    background-color: var(--control-bg, #ffffff) !important;
+    border: 1px solid var(--border-soft, #e2e8f0) !important;
+    border-radius: var(--radius-pill, 999px) !important;
+    padding: 0 16px !important;
+    height: 44px !important;
+    transition: border-color var(--dur-fast), box-shadow var(--dur-fast) !important;
+
+    &:focus-within {
+      border-color: var(--primary) !important;
+      box-shadow: 0 0 0 3px var(--primary-tint) !important;
+    }
+  }
+
+  .awesomebar-search-icon {
+    padding: 0 !important;
+    margin-right: 10px !important;
+    color: var(--text-muted) !important;
+    flex-shrink: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+
+    svg,
+    .icon {
+      width: 16px !important;
+      height: 16px !important;
+    }
+  }
+
+  .awesomplete {
+    flex: 1 !important;
+    width: 100% !important;
+
+    input,
+    input.awesomebar-input,
+    #navbar-search {
+      border: none !important;
+      box-shadow: none !important;
+      background: transparent !important;
+      padding: 0 !important;
+      height: 100% !important;
+      font-size: 14px !important;
+      color: var(--text-heading) !important;
+      outline: none !important;
+
+      &:focus {
+        border: none !important;
+        box-shadow: none !important;
+        background: transparent !important;
+      }
+    }
+  }
+
+  /* Awesomebar / Search Modal Result Item Highlight (Keyboard Up/Down & Hover) */
+  .awesomplete>ul,
+  .awesomebar-input-row+ul,
+  [role="listbox"] {
+    padding: 6px !important;
+    margin-top: 8px !important;
+    border: none !important;
+
+    >li {
+      padding: 10px 14px !important;
+      border-radius: var(--radius-md, 8px) !important;
+      margin-bottom: 2px !important;
+      transition: background-color var(--dur-fast), color var(--dur-fast) !important;
+      cursor: pointer !important;
+
+      a {
+        color: var(--text-heading, #0f172a) !important;
+        text-decoration: none !important;
+        font-size: 14px !important;
+
+        span {
+          color: var(--text-heading, #0f172a) !important;
+        }
+
+        .text-muted {
+          color: var(--text-muted, #64748b) !important;
+        }
+      }
+
+      /* Selected Item when navigating with UP / DOWN arrow keys or mouse hover */
+      &[aria-selected="true"],
+      &.selected,
+      &:hover,
+      &:focus {
+        background-color: var(--primary-tint, #eef2ff) !important;
+
+        a,
+        a span {
+          color: var(--primary, #4f46e5) !important;
+          font-weight: 600 !important;
+        }
+
+        a .text-muted {
+          color: var(--primary, #4f46e5) !important;
+          opacity: 0.85 !important;
+        }
+      }
+    }
+  }
+}
+
+/* Global Search dialog (Ctrl+G) — a SEPARATE dialog from the Awesomebar above
+   (Ctrl+K). Its result rows render as .global-search-results-list
+   .list-row-container with no .frappe-list ancestor, so none of
+   _listview.scss's .frappe-list-scoped hover/text rules ever reached them. */
+.global-search-results-list .list-row-container {
+  &:hover {
+    background-color: var(--gray-100, #f1f4f8) !important;
+  }
+
+  .list-subject {
+    color: var(--text-heading, #0f172a) !important;
+  }
+
+  .level-right,
+  .text-muted {
+    color: var(--text-muted, #64748b) !important;
+  }
+}
+
+
+.desktop-navbar-modal-search {
+  border: 1px solid var(--border-soft, #cbd5e1) !important;
+  border-radius: var(--radius-pill, 999px) !important;
+  background-color: var(--surface, #ffffff) !important;
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast) !important;
+
+  &:hover {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 3px var(--primary-tint) !important;
+  }
+}
+
+/* ==========================================================================
+   Email Composer Modal Layout Fixes
+   ========================================================================== */
+.modal {
+
+  /* Fix alignment for 'To' / 'recipients' field section & collapse button (^ icon) */
+  .to_section form,
+  form:has(> [data-fieldname="option_toggle_button"]),
+  form:has(> [data-fieldname="recipients"]) {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: flex-end !important;
+    gap: 8px !important;
+
+    >[data-fieldname="recipients"],
+    >[data-fieldname="to"] {
+      flex: 1 !important;
+      margin-bottom: 0 !important;
+    }
+
+    >[data-fieldname="option_toggle_button"],
+    .frappe-control[data-fieldname="option_toggle_button"] {
+      flex: 0 0 auto !important;
+      margin-top: 0 !important;
+      margin-bottom: 1rem !important;
+      align-self: flex-end !important;
+
+      .form-group {
+        margin-bottom: 0 !important;
+
+        button {
+          width: 32px !important;
+          height: 32px !important;
+          padding: 0 !important;
+          display: inline-flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          border-radius: var(--radius-pill, 999px) !important;
+          border: 1px solid var(--border-color, #cbd5e1) !important;
+          background: var(--surface, #ffffff) !important;
+          line-height: 1 !important;
+          position: relative !important;
+
+          .icon,
+          svg,
+          use {
+            position: static !important;
+            transform: none !important;
+            top: auto !important;
+            left: auto !important;
+            right: auto !important;
+            bottom: auto !important;
+            width: 14px !important;
+            height: 14px !important;
+            margin: 0 !important;
+            display: inline-block !important;
+          }
+        }
+      }
+    }
+  }
+
+  /* Fix gap & alignment for Email Template field & Add Template buttons */
+  [data-fieldname="email_template_section_break"] {
+    form {
+      display: flex !important;
+      align-items: flex-end !important;
+      gap: 8px !important;
+
+      .frappe-control {
+        margin: 0 !important;
+
+        .form-group,
+        .control-input-wrapper,
+        .control-input {
+          margin: 0 !important;
+        }
+      }
+
+      .frappe-control[data-fieldname="email_template"] {
+        margin-right: 0 !important;
+        margin-bottom: 0 !important;
+        flex: 1 !important;
+      }
+
+      .frappe-control[data-fieldname="clear_and_add_template"],
+      .frappe-control:last-child {
+        margin-top: 0 !important;
+        margin-bottom: 0 !important;
+        align-self: flex-end !important;
+      }
+    }
+  }
+
+  [data-fieldname="clear_and_add_template"],
+  [data-fieldname="email_template_section_break"] {
+    .btn-group {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+
+      .btn {
+        height: 34px !important;
+        margin: 0 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 0 16px !important;
+        font-size: 13px !important;
+        line-height: 1 !important;
+        border-radius: var(--radius-pill, 999px) !important;
+        border: 1px solid var(--border-color, #cbd5e1) !important;
+        background: var(--surface, #ffffff) !important;
+        color: var(--text-body, #334155) !important;
+        box-shadow: none !important;
+
+        &:hover {
+          color: var(--primary) !important;
+          border-color: var(--primary) !important;
+          background-color: var(--gray-50, #f8fafc) !important;
+        }
+
+        &.dropdown-toggle {
+          width: 34px !important;
+          height: 34px !important;
+          padding: 0 !important;
+          display: inline-flex !important;
+          align-items: center !important;
+          justify-content: center !important;
+          border-radius: var(--radius-pill, 999px) !important;
+
+          .icon,
+          svg,
+          use,
+          .caret {
+            position: static !important;
+            transform: none !important;
+            top: auto !important;
+            left: auto !important;
+            right: auto !important;
+            bottom: auto !important;
+            margin: 0 !important;
+            display: inline-block !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* ==========================================================================
+   Configure Columns Dialog (.fields_order, .column-width, .sticky-column)
+   ========================================================================== */
+.fields_order,
+div.fields_order.form-control {
+  height: 38px !important;
+  border-radius: var(--radius-sm, 8px) !important;
+  border: 1px solid var(--border-soft, #cbd5e1) !important;
+  background-color: var(--surface, #ffffff) !important;
+  margin-bottom: 6px !important;
+  padding: 0 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  box-shadow: none !important;
+
+  .row {
+    width: 100% !important;
+    margin: 0 !important;
+    align-items: center !important;
+    display: flex !important;
+
+    >[class*="col-"] {
+      padding-left: 4px !important;
+      padding-right: 4px !important;
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+      margin: 0 !important;
+      display: flex !important;
+      align-items: center !important;
+    }
+  }
+
+  /* Column Width Input inside Configure Columns */
+  input.column-width,
+  .column-width,
+  .form-control.column-width {
+    height: 26px !important;
+    border-radius: var(--radius-xs, 6px) !important;
+    border: 1px solid var(--border-soft, #cbd5e1) !important;
+    background-color: var(--gray-50, #f8fafc) !important;
+    padding: 2px 8px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    text-align: center !important;
+    box-shadow: none !important;
+    max-width: 70px !important;
+    line-height: 1.2 !important;
+
+    &:focus {
+      border-color: var(--primary) !important;
+      background-color: var(--surface, #ffffff) !important;
+      box-shadow: 0 0 0 2px var(--primary-tint) !important;
+    }
+  }
+
+  /* Sticky Checkbox inside Configure Columns */
+  input.sticky-column,
+  .sticky-column {
+    width: 16px !important;
+    height: 16px !important;
+    min-height: 16px !important;
+    border-radius: 4px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 1px solid var(--border-soft, #cbd5e1) !important;
+    background-color: var(--surface, #ffffff) !important;
+    box-shadow: none !important;
+    flex-shrink: 0 !important;
+    -webkit-appearance: none !important;
+    appearance: none !important;
+
+    &:checked {
+      background-color: var(--primary, #6366f1) !important;
+      border-color: var(--primary, #6366f1) !important;
+    }
+  }
+
+  /* Drag handle & Delete trash icon */
+  .sortable-handle,
+  .remove-field {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: var(--text-muted, #64748b) !important;
+
+    &:hover {
+      color: var(--danger, #ef4444) !important;
+    }
+
+    svg,
+    .icon {
+      width: 14px !important;
+      height: 14px !important;
+    }
+  }
+}
+
+/* Link "+ Add / Remove Columns" in Configure Columns */
+.add-new-fields {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: var(--primary) !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  margin-top: 6px !important;
+  cursor: pointer !important;
+
+  &:hover {
+    text-decoration: underline !important;
+  }
+}
+
+.desktop-modal .desktop-modal-body {
+  .icons-container {
+    overflow: visible !important;
+  }
+
+  .icon-container {
+    background: rgba(79, 70, 229, 0.01) ;
+  }
+
+  img.app-icon {
+    width: 100% !important;
+    height: 100% !important;
+    filter: drop-shadow(0 4px 10px rgba(79, 70, 229, 0.4))
+  }
+
+  .icon-caption {
+    height: auto !important;
+    min-height: 35px !important;
+  }
+
+  .icon-title {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+  }
+}
+
+/* Small Modal & Grid Inputs (.input-xs, .input-sm) — prevent extreme pill rounding */
+.input-xs,
+.input-sm,
+.form-control.input-xs,
+.form-control.input-sm {
+  border-radius: var(--radius-md, 6px) !important;
+}

@@ -1,0 +1,18 @@
+/* ==========================================================================
+   LOOMO · Desk-only component overrides
+   Desk-specific — never imported into loomo-web.bundle.scss.
+
+   Modular Component Architecture
+   ========================================================================== */
+
+@import "./variables";
+@import "./sidebar";
+@import "./page-head";
+@import "./filters";
+@import "./listview";
+@import "./form";
+@import "./inputs";
+@import "./modals";
+@import "./kanban";
+@import "./calendar";
+@import "./desktop-launcher";

@@ -1,0 +1,14 @@
+# Build context is the repository root.
+.git/
+**/.git/
+.github/
+docker/.env
+
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.pytest_cache/
+
+# Built assets are produced inside the image.
+**/public/dist/

@@ -15,6 +15,10 @@ LOOMO ERP is a branded fork of ERPNext, developed by Frappe Technologies and con
 
 **No source download or deployment is available from this repository yet.** Please do not treat this initial README as a software release. The release will be announced when the source and legal/security review is complete.
 
+## Installation
+
+See the [installation guide](docs/installation.md) for installing LOOMO ERP Community Edition with Docker Compose or Bench.
+
 ## Connect with LOOMO
 
 - **[LOOMO.BIZ — Official Website](https://loomo.biz)** — Explore the LOOMO platform, company news, and enterprise solutions.

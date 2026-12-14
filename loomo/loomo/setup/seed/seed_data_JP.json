@@ -1,0 +1,3509 @@
+{
+ "accounting_dimensions_gap_fill.csv": [
+  {
+   "document_type": "Item Group"
+  },
+  {
+   "document_type": "Brand"
+  },
+  {
+   "document_type": "Supplier Group"
+  },
+  {
+   "document_type": "Warehouse"
+  },
+  {
+   "document_type": "Designation"
+  },
+  {
+   "document_type": "Employee Group"
+  },
+  {
+   "document_type": "Asset Category"
+  }
+ ],
+ "activity_types.csv": [
+  {
+   "activity_type": "Planning & Design"
+  },
+  {
+   "activity_type": "Software Development"
+  },
+  {
+   "activity_type": "System Testing"
+  },
+  {
+   "activity_type": "Onsite Consulting"
+  }
+ ],
+ "additional_companies.csv": [
+  {
+   "company_name": "Osaka Precision Manufacturing",
+   "abbr": "OPM",
+   "default_currency": "JPY",
+   "country": "Japan"
+  },
+  {
+   "company_name": "Yokohama Digital Services",
+   "abbr": "YDS",
+   "default_currency": "JPY",
+   "country": "Japan"
+  },
+  {
+   "company_name": "Kobe Coastal Exports",
+   "abbr": "KCE",
+   "default_currency": "JPY",
+   "country": "Japan"
+  },
+  {
+   "company_name": "Hokkaido AgriTrade",
+   "abbr": "HAT",
+   "default_currency": "JPY",
+   "country": "Japan"
+  }
+ ],
+ "asset_categories.csv": [
+  {
+   "asset_category_name": "IT Equipment"
+  },
+  {
+   "asset_category_name": "Office Furniture"
+  },
+  {
+   "asset_category_name": "Industrial Machinery"
+  },
+  {
+   "asset_category_name": "Vehicles"
+  }
+ ],
+ "asset_descriptors.csv": [
+  {
+   "descriptor": "Dell Precision 5680 Workstation"
+  },
+  {
+   "descriptor": "Toyota Hiace Delivery Van"
+  },
+  {
+   "descriptor": "HP LaserJet Enterprise Printer"
+  },
+  {
+   "descriptor": "Server Rack — Dell PowerEdge R750"
+  },
+  {
+   "descriptor": "Conference Room AV System"
+  },
+  {
+   "descriptor": "Company Sedan — Toyota Camry"
+  },
+  {
+   "descriptor": "Backup Diesel Generator Unit"
+  },
+  {
+   "descriptor": "Industrial Air Compressor"
+  },
+  {
+   "descriptor": "Security Camera System"
+  },
+  {
+   "descriptor": "Forklift — Toyota 8FGU25"
+  },
+  {
+   "descriptor": "Network Core Switch — Cisco Catalyst"
+  },
+  {
+   "descriptor": "Warehouse Pallet Racking System"
+  },
+  {
+   "descriptor": "Executive Office Furniture Set"
+  },
+  {
+   "descriptor": "UPS Power Backup Unit"
+  },
+  {
+   "descriptor": "CNC Milling Machine"
+  }
+ ],
+ "asset_shift_factors.csv": [
+  {
+   "shift_name": "Single Shift",
+   "shift_factor": "1.0",
+   "is_default": "1"
+  },
+  {
+   "shift_name": "Double Shift",
+   "shift_factor": "1.5",
+   "is_default": "0"
+  },
+  {
+   "shift_name": "Triple Shift",
+   "shift_factor": "2.0",
+   "is_default": "0"
+  },
+  {
+   "shift_name": "Night Shift",
+   "shift_factor": "1.25",
+   "is_default": "0"
+  },
+  {
+   "shift_name": "Weekend Shift",
+   "shift_factor": "1.1",
+   "is_default": "0"
+  },
+  {
+   "shift_name": "Holiday Shift",
+   "shift_factor": "1.3",
+   "is_default": "0"
+  },
+  {
+   "shift_name": "Half Shift",
+   "shift_factor": "0.5",
+   "is_default": "0"
+  },
+  {
+   "shift_name": "Continuous Operation",
+   "shift_factor": "2.5",
+   "is_default": "0"
+  }
+ ],
+ "authorization_rules.csv": [
+  {
+   "transaction": "Sales Order",
+   "based_on": "Grand Total",
+   "value": "500000000",
+   "value_kind": "money",
+   "system_role": "Sales User",
+   "approving_role": "Sales Manager"
+  },
+  {
+   "transaction": "Quotation",
+   "based_on": "Grand Total",
+   "value": "300000000",
+   "value_kind": "money",
+   "system_role": "Sales User",
+   "approving_role": "Sales Manager"
+  },
+  {
+   "transaction": "Sales Invoice",
+   "based_on": "Grand Total",
+   "value": "800000000",
+   "value_kind": "money",
+   "system_role": "Accounts User",
+   "approving_role": "Accounts Manager"
+  },
+  {
+   "transaction": "Delivery Note",
+   "based_on": "Grand Total",
+   "value": "400000000",
+   "value_kind": "money",
+   "system_role": "Stock User",
+   "approving_role": "Stock Manager"
+  },
+  {
+   "transaction": "Purchase Order",
+   "based_on": "Grand Total",
+   "value": "600000000",
+   "value_kind": "money",
+   "system_role": "Purchase User",
+   "approving_role": "Purchase Manager"
+  },
+  {
+   "transaction": "Purchase Invoice",
+   "based_on": "Grand Total",
+   "value": "700000000",
+   "value_kind": "money",
+   "system_role": "Accounts User",
+   "approving_role": "Accounts Manager"
+  },
+  {
+   "transaction": "Purchase Receipt",
+   "based_on": "Grand Total",
+   "value": "250000000",
+   "value_kind": "money",
+   "system_role": "Stock User",
+   "approving_role": "Stock Manager"
+  },
+  {
+   "transaction": "Sales Order",
+   "based_on": "Average Discount",
+   "value": "15",
+   "value_kind": "percent",
+   "system_role": "Sales User",
+   "approving_role": "Sales Manager"
+  },
+  {
+   "transaction": "Quotation",
+   "based_on": "Average Discount",
+   "value": "20",
+   "value_kind": "percent",
+   "system_role": "Sales User",
+   "approving_role": "Sales Manager"
+  },
+  {
+   "transaction": "Sales Invoice",
+   "based_on": "Average Discount",
+   "value": "12",
+   "value_kind": "percent",
+   "system_role": "Accounts User",
+   "approving_role": "Accounts Manager"
+  },
+  {
+   "transaction": "Sales Order",
+   "based_on": "Customerwise Discount",
+   "value": "10",
+   "value_kind": "percent",
+   "system_role": "Sales User",
+   "approving_role": "Sales Manager"
+  }
+ ],
+ "bank_account_descriptors.csv": [
+  {
+   "descriptor": "Operating Account"
+  },
+  {
+   "descriptor": "Payroll Account"
+  },
+  {
+   "descriptor": "Reserve Account"
+  },
+  {
+   "descriptor": "Petty Cash Account"
+  },
+  {
+   "descriptor": "Foreign Currency Account"
+  }
+ ],
+ "bank_account_subtypes.csv": [
+  {
+   "account_subtype": "Operating"
+  },
+  {
+   "account_subtype": "Payroll"
+  },
+  {
+   "account_subtype": "Escrow"
+  },
+  {
+   "account_subtype": "Petty Cash"
+  },
+  {
+   "account_subtype": "Foreign Currency"
+  },
+  {
+   "account_subtype": "Tax Reserve"
+  },
+  {
+   "account_subtype": "Cash Sweep"
+  },
+  {
+   "account_subtype": "Merchant Settlement"
+  }
+ ],
+ "bank_account_types.csv": [
+  {
+   "account_type": "Checking"
+  },
+  {
+   "account_type": "Savings"
+  },
+  {
+   "account_type": "Current"
+  },
+  {
+   "account_type": "Joint"
+  },
+  {
+   "account_type": "Escrow"
+  },
+  {
+   "account_type": "Money Market"
+  },
+  {
+   "account_type": "Term Deposit"
+  },
+  {
+   "account_type": "Credit Card"
+  },
+  {
+   "account_type": "Overdraft"
+  }
+ ],
+ "bank_guarantees.csv": [
+  {
+   "bg_type": "Receiving",
+   "validity": "365",
+   "start_days_ago": "30",
+   "margin_percent": "10",
+   "charges_percent": "0.5",
+   "more_information": "Performance guarantee held against on-time delivery of the ordered goods."
+  },
+  {
+   "bg_type": "Receiving",
+   "validity": "180",
+   "start_days_ago": "45",
+   "margin_percent": "10",
+   "charges_percent": "0.5",
+   "more_information": "Advance payment guarantee covering the mobilisation instalment."
+  },
+  {
+   "bg_type": "Receiving",
+   "validity": "270",
+   "start_days_ago": "60",
+   "margin_percent": "15",
+   "charges_percent": "0.75",
+   "more_information": "Retention guarantee released after the defect liability period."
+  },
+  {
+   "bg_type": "Receiving",
+   "validity": "90",
+   "start_days_ago": "15",
+   "margin_percent": "5",
+   "charges_percent": "0.25",
+   "more_information": "Bid guarantee lodged for the customer tender."
+  },
+  {
+   "bg_type": "Providing",
+   "validity": "365",
+   "start_days_ago": "25",
+   "margin_percent": "10",
+   "charges_percent": "0.5",
+   "more_information": "Performance guarantee issued in favour of the supplier for the framework order."
+  },
+  {
+   "bg_type": "Providing",
+   "validity": "180",
+   "start_days_ago": "40",
+   "margin_percent": "10",
+   "charges_percent": "0.5",
+   "more_information": "Payment guarantee issued to secure the deferred settlement terms."
+  },
+  {
+   "bg_type": "Providing",
+   "validity": "270",
+   "start_days_ago": "55",
+   "margin_percent": "15",
+   "charges_percent": "0.75",
+   "more_information": "Customs guarantee issued for imported components under the order."
+  },
+  {
+   "bg_type": "Providing",
+   "validity": "120",
+   "start_days_ago": "20",
+   "margin_percent": "5",
+   "charges_percent": "0.25",
+   "more_information": "Warranty guarantee issued against the spare parts supply order."
+  }
+ ],
+ "bank_transaction_rules.csv": [
+  {
+   "rule_name": "Bank Charges Sweep",
+   "transaction_type": "Withdrawal",
+   "classify_as": "Bank Entry",
+   "bank_entry_type": "Single Account",
+   "min_amount": "0",
+   "max_amount": "5000000",
+   "rule_description": "Small debits from the bank itself are posted straight to bank charges.",
+   "condition_check": "Contains",
+   "condition_value": "BANK FEE",
+   "account_root_type": "Expense",
+   "account_type": "",
+   "account_hint": "Bank Charges",
+   "party_kind": ""
+  },
+  {
+   "rule_name": "Payroll Debit",
+   "transaction_type": "Withdrawal",
+   "classify_as": "Bank Entry",
+   "bank_entry_type": "Single Account",
+   "min_amount": "0",
+   "max_amount": "0",
+   "rule_description": "Monthly salary batch lands as one debit against payroll payable.",
+   "condition_check": "Starts With",
+   "condition_value": "PAYROLL",
+   "account_root_type": "Liability",
+   "account_type": "",
+   "account_hint": "Payroll Payable",
+   "party_kind": ""
+  },
+  {
+   "rule_name": "Internal Account Transfer",
+   "transaction_type": "Any",
+   "classify_as": "Transfer",
+   "bank_entry_type": "",
+   "min_amount": "0",
+   "max_amount": "0",
+   "rule_description": "Movements between two of our own accounts are transfers, not income or expense.",
+   "condition_check": "Contains",
+   "condition_value": "INTERNAL TRF",
+   "account_root_type": "",
+   "account_type": "",
+   "account_hint": "",
+   "party_kind": ""
+  },
+  {
+   "rule_name": "Customer Receipt Match",
+   "transaction_type": "Deposit",
+   "classify_as": "Payment Entry",
+   "bank_entry_type": "",
+   "min_amount": "100000",
+   "max_amount": "0",
+   "rule_description": "Deposits quoting an invoice number are matched to the customer receivable.",
+   "condition_check": "Contains",
+   "condition_value": "INV",
+   "account_root_type": "Asset",
+   "account_type": "Receivable",
+   "account_hint": "Debtors",
+   "party_kind": "customer"
+  },
+  {
+   "rule_name": "Supplier Payment Match",
+   "transaction_type": "Withdrawal",
+   "classify_as": "Payment Entry",
+   "bank_entry_type": "",
+   "min_amount": "100000",
+   "max_amount": "0",
+   "rule_description": "Outgoing supplier payments are matched to the payable account.",
+   "condition_check": "Starts With",
+   "condition_value": "SUPP PAY",
+   "account_root_type": "Liability",
+   "account_type": "Payable",
+   "account_hint": "Creditors",
+   "party_kind": "supplier"
+  },
+  {
+   "rule_name": "Tax Remittance",
+   "transaction_type": "Withdrawal",
+   "classify_as": "Bank Entry",
+   "bank_entry_type": "Single Account",
+   "min_amount": "0",
+   "max_amount": "0",
+   "rule_description": "Tax authority debits are posted to the tax liability account.",
+   "condition_check": "Contains",
+   "condition_value": "TAX PAYMENT",
+   "account_root_type": "Liability",
+   "account_type": "Tax",
+   "account_hint": "",
+   "party_kind": ""
+  },
+  {
+   "rule_name": "Interest Credit",
+   "transaction_type": "Deposit",
+   "classify_as": "Bank Entry",
+   "bank_entry_type": "Single Account",
+   "min_amount": "0",
+   "max_amount": "0",
+   "rule_description": "Interest credited by the bank is booked as interest income.",
+   "condition_check": "Contains",
+   "condition_value": "INTEREST",
+   "account_root_type": "Income",
+   "account_type": "",
+   "account_hint": "Interest",
+   "party_kind": ""
+  }
+ ],
+ "bank_transactions.csv": [
+  {
+   "description": "INV settlement received from customer",
+   "transaction_type": "Transfer",
+   "direction": "deposit",
+   "amount": "45000000",
+   "reference_prefix": "RCPT",
+   "days_ago": "2",
+   "party_kind": "customer"
+  },
+  {
+   "description": "SUPP PAY outgoing batch to supplier",
+   "transaction_type": "Transfer",
+   "direction": "withdrawal",
+   "amount": "28000000",
+   "reference_prefix": "PAY",
+   "days_ago": "3",
+   "party_kind": "supplier"
+  },
+  {
+   "description": "BANK FEE monthly account maintenance",
+   "transaction_type": "Fee",
+   "direction": "withdrawal",
+   "amount": "350000",
+   "reference_prefix": "FEE",
+   "days_ago": "4",
+   "party_kind": ""
+  },
+  {
+   "description": "PAYROLL salary run debit",
+   "transaction_type": "Salary",
+   "direction": "withdrawal",
+   "amount": "186000000",
+   "reference_prefix": "PAY",
+   "days_ago": "5",
+   "party_kind": ""
+  },
+  {
+   "description": "INTERNAL TRF to reserve account",
+   "transaction_type": "Transfer",
+   "direction": "withdrawal",
+   "amount": "120000000",
+   "reference_prefix": "TRF",
+   "days_ago": "6",
+   "party_kind": ""
+  },
+  {
+   "description": "INV settlement received from customer",
+   "transaction_type": "Transfer",
+   "direction": "deposit",
+   "amount": "73500000",
+   "reference_prefix": "RCPT",
+   "days_ago": "7",
+   "party_kind": "customer"
+  },
+  {
+   "description": "TAX PAYMENT remittance to tax authority",
+   "transaction_type": "Tax",
+   "direction": "withdrawal",
+   "amount": "64000000",
+   "reference_prefix": "TAX",
+   "days_ago": "9",
+   "party_kind": ""
+  },
+  {
+   "description": "INTEREST credited on operating balance",
+   "transaction_type": "Interest",
+   "direction": "deposit",
+   "amount": "1250000",
+   "reference_prefix": "INT",
+   "days_ago": "11",
+   "party_kind": ""
+  },
+  {
+   "description": "SUPP PAY freight and forwarding",
+   "transaction_type": "Transfer",
+   "direction": "withdrawal",
+   "amount": "9400000",
+   "reference_prefix": "PAY",
+   "days_ago": "13",
+   "party_kind": "supplier"
+  },
+  {
+   "description": "INV settlement received from customer",
+   "transaction_type": "Cheque",
+   "direction": "deposit",
+   "amount": "31000000",
+   "reference_prefix": "CHQ",
+   "days_ago": "15",
+   "party_kind": "customer"
+  },
+  {
+   "description": "BANK FEE wire transfer commission",
+   "transaction_type": "Fee",
+   "direction": "withdrawal",
+   "amount": "180000",
+   "reference_prefix": "FEE",
+   "days_ago": "18",
+   "party_kind": ""
+  },
+  {
+   "description": "INTERNAL TRF from reserve account",
+   "transaction_type": "Transfer",
+   "direction": "deposit",
+   "amount": "95000000",
+   "reference_prefix": "TRF",
+   "days_ago": "21",
+   "party_kind": ""
+  }
+ ],
+ "banks.csv": [
+  {
+   "bank_name": "MUFG Bank"
+  },
+  {
+   "bank_name": "Sumitomo Mitsui Banking Corporation"
+  },
+  {
+   "bank_name": "Mizuho Bank"
+  },
+  {
+   "bank_name": "Resona Bank"
+  },
+  {
+   "bank_name": "Japan Post Bank"
+  }
+ ],
+ "bom_asm001_items.csv": [
+  {
+   "item_code": "RAW-ALU-01",
+   "qty": "2",
+   "rate": "560"
+  },
+  {
+   "item_code": "RAW-PCB-01",
+   "qty": "1",
+   "rate": "4020"
+  },
+  {
+   "item_code": "RAW-BAT-01",
+   "qty": "2",
+   "rate": "1980"
+  }
+ ],
+ "bom_creator_trees.csv": [
+  {
+   "bom_name": "BOMC-ASM-001",
+   "fg_item": "ASM-001",
+   "item_code": "RAW-ALU-01",
+   "qty": "2"
+  },
+  {
+   "bom_name": "BOMC-ASM-001",
+   "fg_item": "ASM-001",
+   "item_code": "RAW-PCB-01",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-ASM-001",
+   "fg_item": "ASM-001",
+   "item_code": "RAW-BAT-01",
+   "qty": "2"
+  },
+  {
+   "bom_name": "BOMC-LAP-001",
+   "fg_item": "LAP-001",
+   "item_code": "ASM-001",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-LAP-001",
+   "fg_item": "ASM-001",
+   "item_code": "RAW-ALU-01",
+   "qty": "2"
+  },
+  {
+   "bom_name": "BOMC-LAP-001",
+   "fg_item": "ASM-001",
+   "item_code": "RAW-PCB-01",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-LAP-001",
+   "fg_item": "LAP-001",
+   "item_code": "RAW-BAT-01",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-LAP-001",
+   "fg_item": "LAP-001",
+   "item_code": "CAB-001",
+   "qty": "2"
+  },
+  {
+   "bom_name": "BOMC-MON-001",
+   "fg_item": "MON-001",
+   "item_code": "RAW-PCB-01",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-MON-001",
+   "fg_item": "MON-001",
+   "item_code": "RAW-ALU-01",
+   "qty": "3"
+  },
+  {
+   "bom_name": "BOMC-MON-001",
+   "fg_item": "MON-001",
+   "item_code": "CAB-001",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-HUB-001",
+   "fg_item": "HUB-001",
+   "item_code": "RAW-PCB-01",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-HUB-001",
+   "fg_item": "HUB-001",
+   "item_code": "CAB-001",
+   "qty": "2"
+  },
+  {
+   "bom_name": "BOMC-DESK-001",
+   "fg_item": "DESK-001",
+   "item_code": "RAW-ALU-01",
+   "qty": "4"
+  },
+  {
+   "bom_name": "BOMC-DESK-001",
+   "fg_item": "DESK-001",
+   "item_code": "RAW-PCB-01",
+   "qty": "1"
+  },
+  {
+   "bom_name": "BOMC-CHR-001",
+   "fg_item": "CHR-001",
+   "item_code": "RAW-ALU-01",
+   "qty": "3"
+  },
+  {
+   "bom_name": "BOMC-CHR-001",
+   "fg_item": "CHR-001",
+   "item_code": "CAB-001",
+   "qty": "1"
+  }
+ ],
+ "brands.csv": [
+  {
+   "brand": "Loomo Tech"
+  },
+  {
+   "brand": "Sumida Original"
+  },
+  {
+   "brand": "Kiso Supply"
+  },
+  {
+   "brand": "Loomo Pro"
+  }
+ ],
+ "call_settings_names.csv": [
+  {
+   "name": "Sales Hotline Schedule"
+  },
+  {
+   "name": "Support Desk Schedule"
+  },
+  {
+   "name": "Billing Inquiries Schedule"
+  },
+  {
+   "name": "After-Hours Escalation Schedule"
+  },
+  {
+   "name": "Regional Sales Line Schedule"
+  },
+  {
+   "name": "VIP Customer Line Schedule"
+  },
+  {
+   "name": "Technical Support Schedule"
+  },
+  {
+   "name": "Partner Enquiries Schedule"
+  },
+  {
+   "name": "Warranty Claims Line Schedule"
+  },
+  {
+   "name": "Logistics Coordination Schedule"
+  }
+ ],
+ "cheque_print_templates.csv": [
+  {
+   "cheque_size": "Regular",
+   "cheque_width": "20",
+   "cheque_height": "9",
+   "starting_position_from_top_edge": "0",
+   "is_account_payable": "1",
+   "message_to_show": "Acc. Payee",
+   "acc_pay_dist_from_top_edge": "1",
+   "acc_pay_dist_from_left_edge": "9",
+   "date_dist_from_top_edge": "1",
+   "date_dist_from_left_edge": "15",
+   "payer_name_from_top_edge": "2",
+   "payer_name_from_left_edge": "3",
+   "amt_in_words_from_top_edge": "3",
+   "amt_in_words_from_left_edge": "4",
+   "amt_in_word_width": "15",
+   "amt_in_words_line_spacing": "0.5",
+   "amt_in_figures_from_top_edge": "3.5",
+   "amt_in_figures_from_left_edge": "16",
+   "acc_no_dist_from_top_edge": "5",
+   "acc_no_dist_from_left_edge": "4",
+   "signatory_from_top_edge": "6",
+   "signatory_from_left_edge": "15"
+  },
+  {
+   "cheque_size": "Regular",
+   "cheque_width": "20.5",
+   "cheque_height": "9.5",
+   "starting_position_from_top_edge": "0.5",
+   "is_account_payable": "1",
+   "message_to_show": "A/C Payee Only",
+   "acc_pay_dist_from_top_edge": "1.2",
+   "acc_pay_dist_from_left_edge": "10",
+   "date_dist_from_top_edge": "1.4",
+   "date_dist_from_left_edge": "15.5",
+   "payer_name_from_top_edge": "2.4",
+   "payer_name_from_left_edge": "3.2",
+   "amt_in_words_from_top_edge": "3.4",
+   "amt_in_words_from_left_edge": "4.2",
+   "amt_in_word_width": "15.5",
+   "amt_in_words_line_spacing": "0.5",
+   "amt_in_figures_from_top_edge": "3.9",
+   "amt_in_figures_from_left_edge": "16.5",
+   "acc_no_dist_from_top_edge": "5.4",
+   "acc_no_dist_from_left_edge": "4.2",
+   "signatory_from_top_edge": "6.4",
+   "signatory_from_left_edge": "15.5"
+  },
+  {
+   "cheque_size": "A4",
+   "cheque_width": "21",
+   "cheque_height": "29.7",
+   "starting_position_from_top_edge": "1",
+   "is_account_payable": "1",
+   "message_to_show": "Acc. Payee",
+   "acc_pay_dist_from_top_edge": "2",
+   "acc_pay_dist_from_left_edge": "10",
+   "date_dist_from_top_edge": "2.4",
+   "date_dist_from_left_edge": "15",
+   "payer_name_from_top_edge": "3.4",
+   "payer_name_from_left_edge": "3",
+   "amt_in_words_from_top_edge": "4.4",
+   "amt_in_words_from_left_edge": "4",
+   "amt_in_word_width": "16",
+   "amt_in_words_line_spacing": "0.6",
+   "amt_in_figures_from_top_edge": "4.9",
+   "amt_in_figures_from_left_edge": "16.5",
+   "acc_no_dist_from_top_edge": "6.4",
+   "acc_no_dist_from_left_edge": "4",
+   "signatory_from_top_edge": "7.4",
+   "signatory_from_left_edge": "15"
+  },
+  {
+   "cheque_size": "Regular",
+   "cheque_width": "19.5",
+   "cheque_height": "8.5",
+   "starting_position_from_top_edge": "0",
+   "is_account_payable": "0",
+   "message_to_show": "Not Negotiable",
+   "acc_pay_dist_from_top_edge": "1",
+   "acc_pay_dist_from_left_edge": "8.5",
+   "date_dist_from_top_edge": "0.9",
+   "date_dist_from_left_edge": "14",
+   "payer_name_from_top_edge": "1.9",
+   "payer_name_from_left_edge": "2.8",
+   "amt_in_words_from_top_edge": "2.9",
+   "amt_in_words_from_left_edge": "3.8",
+   "amt_in_word_width": "14.5",
+   "amt_in_words_line_spacing": "0.4",
+   "amt_in_figures_from_top_edge": "3.3",
+   "amt_in_figures_from_left_edge": "15.5",
+   "acc_no_dist_from_top_edge": "4.8",
+   "acc_no_dist_from_left_edge": "3.8",
+   "signatory_from_top_edge": "5.8",
+   "signatory_from_left_edge": "14.5"
+  },
+  {
+   "cheque_size": "Regular",
+   "cheque_width": "20",
+   "cheque_height": "9",
+   "starting_position_from_top_edge": "0.25",
+   "is_account_payable": "1",
+   "message_to_show": "Acc. Payee",
+   "acc_pay_dist_from_top_edge": "1.5",
+   "acc_pay_dist_from_left_edge": "9.5",
+   "date_dist_from_top_edge": "1.5",
+   "date_dist_from_left_edge": "15",
+   "payer_name_from_top_edge": "2.5",
+   "payer_name_from_left_edge": "3",
+   "amt_in_words_from_top_edge": "3.5",
+   "amt_in_words_from_left_edge": "4",
+   "amt_in_word_width": "15",
+   "amt_in_words_line_spacing": "0.5",
+   "amt_in_figures_from_top_edge": "4",
+   "amt_in_figures_from_left_edge": "16",
+   "acc_no_dist_from_top_edge": "5.5",
+   "acc_no_dist_from_left_edge": "4",
+   "signatory_from_top_edge": "6.5",
+   "signatory_from_left_edge": "15"
+  }
+ ],
+ "colors.csv": [
+  {
+   "name": "Loomo Indigo",
+   "hex_value": "#4F46E5"
+  },
+  {
+   "name": "Loomo Teal",
+   "hex_value": "#0D9488"
+  },
+  {
+   "name": "Loomo Amber",
+   "hex_value": "#D97706"
+  }
+ ],
+ "communication_mediums.csv": [
+  {
+   "name": "Support Phone Line",
+   "communication_medium_type": "Voice"
+  },
+  {
+   "name": "Sales Phone Line",
+   "communication_medium_type": "Voice"
+  },
+  {
+   "name": "Billing Email",
+   "communication_medium_type": "Email"
+  },
+  {
+   "name": "Marketing Email",
+   "communication_medium_type": "Email"
+  },
+  {
+   "name": "Website Live Chat",
+   "communication_medium_type": "Chat"
+  },
+  {
+   "name": "Zalo Chat",
+   "communication_medium_type": "Chat"
+  },
+  {
+   "name": "Facebook Messenger",
+   "communication_medium_type": "Chat"
+  },
+  {
+   "name": "WhatsApp Business",
+   "communication_medium_type": "Chat"
+  },
+  {
+   "name": "Support Email",
+   "communication_medium_type": "Email"
+  },
+  {
+   "name": "Sales WhatsApp",
+   "communication_medium_type": "Chat"
+  }
+ ],
+ "companies.csv": [
+  {
+   "company_name": "Loomo Japan KK",
+   "abbr": "LJP",
+   "default_currency": "JPY",
+   "country": "Japan",
+   "domain": "Services"
+  },
+  {
+   "company_name": "Sakura Trading Co. Ltd.",
+   "abbr": "STC",
+   "default_currency": "JPY",
+   "country": "Japan",
+   "domain": "Trading"
+  },
+  {
+   "company_name": "Tokyo Supply Chain KK",
+   "abbr": "TSC",
+   "default_currency": "JPY",
+   "country": "Japan",
+   "domain": "Distribution"
+  },
+  {
+   "company_name": "Fuji Logistics Ltd.",
+   "abbr": "FLL",
+   "default_currency": "JPY",
+   "country": "Japan",
+   "domain": "Services"
+  }
+ ],
+ "connected_apps.csv": [
+  {
+   "provider_name": "Loomo Analytics Connector"
+  },
+  {
+   "provider_name": "Loomo Marketing Automation"
+  }
+ ],
+ "coupon_codes.csv": [
+  {
+   "coupon_code": "SUMMER2026"
+  },
+  {
+   "coupon_code": "LOOMO10OFF"
+  },
+  {
+   "coupon_code": "VIPCLIENT"
+  }
+ ],
+ "crm_appointments.csv": [
+  {
+   "days_offset": "-12",
+   "hour": "9",
+   "status": "Closed",
+   "purpose": "Discovery call to walk through the current finance and inventory workflow and agree the scope of the assessment."
+  },
+  {
+   "days_offset": "-8",
+   "hour": "14",
+   "status": "Closed",
+   "purpose": "Follow-up session to review the gap list produced after the discovery workshop and confirm priorities."
+  },
+  {
+   "days_offset": "-3",
+   "hour": "11",
+   "status": "Closed",
+   "purpose": "Commercial review of the draft proposal with the finance director and the head of operations."
+  },
+  {
+   "days_offset": "0",
+   "hour": "10",
+   "status": "Open",
+   "purpose": "Live product walkthrough of the sales-to-cash flow for the evaluation team."
+  },
+  {
+   "days_offset": "1",
+   "hour": "15",
+   "status": "Open",
+   "purpose": "Technical session on integrating the existing warehouse scanners with the stock module."
+  },
+  {
+   "days_offset": "3",
+   "hour": "9",
+   "status": "Open",
+   "purpose": "Data migration planning call to agree the extract format for customers items and opening balances."
+  },
+  {
+   "days_offset": "6",
+   "hour": "14",
+   "status": "Open",
+   "purpose": "Steering meeting to confirm the implementation timeline and the training plan."
+  },
+  {
+   "days_offset": "10",
+   "hour": "11",
+   "status": "Open",
+   "purpose": "Contract and onboarding kickoff call with the project sponsor."
+  }
+ ],
+ "crm_campaigns.csv": [
+  {
+   "campaign_name": "Integrated ERP Introduction 2026",
+   "description": "Top-of-funnel nurture for inbound leads that asked for general product information.",
+   "schedule": "0:Introduction to Integrated ERP|4:Implementation Case Study|9:Live Demo Invitation"
+  },
+  {
+   "campaign_name": "Manufacturing Webinar Series",
+   "description": "Follow-up sequence for leads and contacts who registered for the manufacturing walkthrough.",
+   "schedule": "0:Live Demo Invitation|6:Follow Up After Demo"
+  },
+  {
+   "campaign_name": "New Customer Onboarding Nurture",
+   "description": "Sequence sent to contacts of newly signed customers during the first onboarding month.",
+   "schedule": "0:Onboarding Checklist|7:Follow Up After Demo"
+  }
+ ],
+ "crm_competitors.csv": [
+  {
+   "competitor_name": "Northwind Systems",
+   "website": "https://northwind-systems.example.com"
+  },
+  {
+   "competitor_name": "Orbital Software Group",
+   "website": "https://orbital-software.example.com"
+  },
+  {
+   "competitor_name": "Vertex Business Suite",
+   "website": "https://vertex-suite.example.com"
+  },
+  {
+   "competitor_name": "Lumen Cloud ERP",
+   "website": "https://lumen-erp.example.com"
+  },
+  {
+   "competitor_name": "Kestrel Business Systems",
+   "website": "https://kestrel-systems.example.com"
+  },
+  {
+   "competitor_name": "Ironline Industrial Software",
+   "website": "https://ironline-software.example.com"
+  },
+  {
+   "competitor_name": "Solstice Analytics",
+   "website": "https://solstice-analytics.example.com"
+  },
+  {
+   "competitor_name": "Meridian Cloud Apps",
+   "website": "https://meridian-apps.example.com"
+  }
+ ],
+ "crm_contract_templates.csv": [
+  {
+   "title": "Annual Software Subscription Agreement",
+   "requires_fulfilment": "1",
+   "clauses": "Scope: the supplier grants the customer a non-exclusive subscription to the licensed modules for a term of twelve months.|Support: incidents are answered during business hours with a four hour response target for critical issues.|Renewal: the subscription renews automatically unless either party gives thirty days written notice.|Invoicing: subscription fees are invoiced annually in advance and are payable within thirty days.",
+   "fulfilment_terms": "Named user list confirmed and loaded|Production environment provisioned and handed over|Support escalation contacts exchanged|Annual subscription invoice issued"
+  },
+  {
+   "title": "Master Services Agreement",
+   "requires_fulfilment": "1",
+   "clauses": "Framework: this agreement governs all statements of work agreed between the parties and prevails over any conflicting purchase order terms.|Rates: professional services are charged at the agreed day rates set out in each statement of work.|Change control: any change to scope or timeline is only effective once approved in writing by both parties.|Confidentiality: each party protects the confidential information of the other for three years after termination.",
+   "fulfilment_terms": "Signed statement of work on file|Rate card acknowledged by both parties|Named project managers appointed|Insurance certificates exchanged"
+  },
+  {
+   "title": "Hardware Supply and Delivery Agreement",
+   "requires_fulfilment": "1",
+   "clauses": "Supply: the supplier delivers the equipment listed in the accepted quotation to the address stated on the purchase order.|Delivery: delivery is to the customer site and title passes on acceptance of the signed delivery note.|Warranty: equipment carries a twelve month return-to-base warranty against manufacturing defects.|Acceptance: the customer has five working days from delivery to report shortages or transit damage.",
+   "fulfilment_terms": "Delivery schedule agreed in writing|Goods received note signed at site|Serial numbers recorded against the asset register|Warranty certificates handed to the customer"
+  },
+  {
+   "title": "Preventive Maintenance Service Contract",
+   "requires_fulfilment": "1",
+   "clauses": "Coverage: the supplier performs four scheduled preventive maintenance visits per year on the covered equipment.|Response: unscheduled breakdown attendance is provided within one business day of a logged request.|Exclusions: consumables and damage caused by misuse are quoted separately and are not covered by the fee.|Reporting: a service report is issued after every visit and countersigned on site.",
+   "fulfilment_terms": "Equipment list and site access confirmed|Visit calendar published for the year|Spare parts holding agreed|First service report countersigned"
+  },
+  {
+   "title": "Non-Disclosure Agreement",
+   "requires_fulfilment": "0",
+   "clauses": "Purpose: the parties exchange confidential information solely to evaluate a possible commercial relationship.|Obligation: the receiving party keeps the information secret and limits access to staff who need it for the stated purpose.|Term: the confidentiality obligation survives for three years from the date of disclosure.|Return: on written request all material is returned or destroyed and the deletion is confirmed in writing.",
+   "fulfilment_terms": ""
+  },
+  {
+   "title": "Fixed-Price Implementation Statement of Work",
+   "requires_fulfilment": "1",
+   "clauses": "Scope: the supplier delivers the implementation phases described in the approved project plan for a fixed fee.|Milestones: each milestone is invoiced on written acceptance by the customer project sponsor.|Assumptions: the customer provides cleansed master data and named business users for testing.|Acceptance: a milestone is deemed accepted if no defect is reported within ten working days of handover.",
+   "fulfilment_terms": "Project charter signed by both sponsors|Cleansed master data received|User acceptance test sign-off obtained|Go-live checklist completed"
+  },
+  {
+   "title": "Software Escrow and Source Code Agreement",
+   "requires_fulfilment": "0",
+   "clauses": "Deposit: the supplier deposits the current source release with the appointed escrow agent every six months.|Release: the deposit is released to the customer only on insolvency of the supplier or on sustained failure to support.|Verification: the customer may request one technical verification of the deposit per year at its own cost.|Fees: escrow agent fees are shared equally between the parties.",
+   "fulfilment_terms": ""
+  },
+  {
+   "title": "Data Processing Addendum",
+   "requires_fulfilment": "0",
+   "clauses": "Roles: the customer acts as data controller and the supplier acts as data processor for all personal data processed under the main agreement.|Instructions: the supplier processes personal data only on documented instructions from the customer.|Security: the supplier maintains access control, encryption in transit and an annual restore test of its backups.|Breach: the supplier notifies the customer of any personal data breach without undue delay and at the latest within seventy-two hours.",
+   "fulfilment_terms": ""
+  }
+ ],
+ "crm_contracts.csv": [
+  {
+   "template_title": "Annual Software Subscription Agreement",
+   "party_type": "Customer",
+   "contract_value": "1200000000",
+   "start_days_ago": "120",
+   "duration_days": "365",
+   "is_signed": "1",
+   "fulfilled_terms": "4",
+   "document_type": "Sales Order"
+  },
+  {
+   "template_title": "Master Services Agreement",
+   "party_type": "Customer",
+   "contract_value": "2500000000",
+   "start_days_ago": "200",
+   "duration_days": "730",
+   "is_signed": "1",
+   "fulfilled_terms": "2",
+   "document_type": ""
+  },
+  {
+   "template_title": "Hardware Supply and Delivery Agreement",
+   "party_type": "Supplier",
+   "contract_value": "800000000",
+   "start_days_ago": "60",
+   "duration_days": "180",
+   "is_signed": "1",
+   "fulfilled_terms": "3",
+   "document_type": "Purchase Order"
+  },
+  {
+   "template_title": "Preventive Maintenance Service Contract",
+   "party_type": "Supplier",
+   "contract_value": "300000000",
+   "start_days_ago": "30",
+   "duration_days": "365",
+   "is_signed": "1",
+   "fulfilled_terms": "1",
+   "document_type": ""
+  },
+  {
+   "template_title": "Non-Disclosure Agreement",
+   "party_type": "Customer",
+   "contract_value": "0",
+   "start_days_ago": "15",
+   "duration_days": "1095",
+   "is_signed": "1",
+   "fulfilled_terms": "0",
+   "document_type": ""
+  },
+  {
+   "template_title": "Fixed-Price Implementation Statement of Work",
+   "party_type": "Customer",
+   "contract_value": "1800000000",
+   "start_days_ago": "45",
+   "duration_days": "240",
+   "is_signed": "0",
+   "fulfilled_terms": "0",
+   "document_type": "Quotation"
+  },
+  {
+   "template_title": "Software Escrow and Source Code Agreement",
+   "party_type": "Supplier",
+   "contract_value": "150000000",
+   "start_days_ago": "10",
+   "duration_days": "365",
+   "is_signed": "0",
+   "fulfilled_terms": "0",
+   "document_type": ""
+  },
+  {
+   "template_title": "Data Processing Addendum",
+   "party_type": "Customer",
+   "contract_value": "0",
+   "start_days_ago": "5",
+   "duration_days": "730",
+   "is_signed": "1",
+   "fulfilled_terms": "0",
+   "document_type": ""
+  },
+  {
+   "template_title": "Annual Software Subscription Agreement",
+   "party_type": "Customer",
+   "contract_value": "950000000",
+   "start_days_ago": "430",
+   "duration_days": "365",
+   "is_signed": "1",
+   "fulfilled_terms": "4",
+   "document_type": ""
+  },
+  {
+   "template_title": "Master Services Agreement",
+   "party_type": "Supplier",
+   "contract_value": "600000000",
+   "start_days_ago": "20",
+   "duration_days": "365",
+   "is_signed": "0",
+   "fulfilled_terms": "0",
+   "document_type": ""
+  }
+ ],
+ "crm_email_campaigns.csv": [
+  {
+   "campaign_name": "Integrated ERP Introduction 2026",
+   "email_campaign_for": "Lead",
+   "start_in_days": "0",
+   "recipients": "3"
+  },
+  {
+   "campaign_name": "Integrated ERP Introduction 2026",
+   "email_campaign_for": "Lead",
+   "start_in_days": "5",
+   "recipients": "2"
+  },
+  {
+   "campaign_name": "Manufacturing Webinar Series",
+   "email_campaign_for": "Lead",
+   "start_in_days": "2",
+   "recipients": "2"
+  },
+  {
+   "campaign_name": "Manufacturing Webinar Series",
+   "email_campaign_for": "Contact",
+   "start_in_days": "3",
+   "recipients": "2"
+  },
+  {
+   "campaign_name": "New Customer Onboarding Nurture",
+   "email_campaign_for": "Contact",
+   "start_in_days": "0",
+   "recipients": "2"
+  },
+  {
+   "campaign_name": "New Customer Onboarding Nurture",
+   "email_campaign_for": "Email Group",
+   "start_in_days": "0",
+   "recipients": "1"
+  }
+ ],
+ "crm_email_templates.csv": [
+  {
+   "template_name": "Introduction to Integrated ERP",
+   "subject": "A short introduction to running finance and operations in one place",
+   "response": "Hello,|Thank you for your interest. This short note explains how teams move from spreadsheets and disconnected tools to a single system covering sales, purchasing, stock and accounting.|If it looks relevant we are happy to arrange a walkthrough on your own process rather than a generic demo.|Kind regards,|The Demo Sales Team"
+  },
+  {
+   "template_name": "Implementation Case Study",
+   "subject": "How a mid-market manufacturer went live in ten weeks",
+   "response": "Hello,|We put together a short case study on a manufacturer of a similar size that went live in ten weeks across two plants.|It covers the phasing, the data that had to be cleaned first, and the three decisions that saved the most time.|Kind regards,|The Demo Sales Team"
+  },
+  {
+   "template_name": "Live Demo Invitation",
+   "subject": "Invitation: live walkthrough of the order-to-cash flow",
+   "response": "Hello,|We are running a live walkthrough of the order-to-cash flow this month, from quotation through delivery to payment, followed by open questions.|Reply to this message and we will send a calendar invitation.|Kind regards,|The Demo Sales Team"
+  },
+  {
+   "template_name": "Follow Up After Demo",
+   "subject": "Thank you for joining the walkthrough",
+   "response": "Hello,|Thank you for joining the walkthrough. As promised, here is a summary of the points we covered and the two items we said we would confirm.|Let us know if it would help to review the numbers with your finance team.|Kind regards,|The Demo Sales Team"
+  },
+  {
+   "template_name": "Onboarding Checklist",
+   "subject": "Your onboarding checklist for week one",
+   "response": "Hello,|Welcome aboard. The attached checklist covers what to configure in week one: company details, chart of accounts, warehouses, item groups and the first user roles.|Your implementation contact will work through it with you on the kickoff call.|Kind regards,|The Demo Customer Success Team"
+  }
+ ],
+ "crm_opportunity_lost_reasons.csv": [
+  {
+   "lost_reason": "Lost to competitor"
+  },
+  {
+   "lost_reason": "Budget not approved"
+  },
+  {
+   "lost_reason": "Project cancelled"
+  },
+  {
+   "lost_reason": "Required timeline could not be met"
+  },
+  {
+   "lost_reason": "Functional gap in the proposed scope"
+  },
+  {
+   "lost_reason": "Customer built the solution in-house"
+  },
+  {
+   "lost_reason": "No access to the decision maker"
+  },
+  {
+   "lost_reason": "Integration effort considered too high"
+  }
+ ],
+ "crm_quotation_lost_reasons.csv": [
+  {
+   "order_lost_reason": "Price above approved budget"
+  },
+  {
+   "order_lost_reason": "Competitor discount accepted"
+  },
+  {
+   "order_lost_reason": "Payment terms not accepted"
+  },
+  {
+   "order_lost_reason": "Delivery lead time too long"
+  },
+  {
+   "order_lost_reason": "Missing product certification"
+  },
+  {
+   "order_lost_reason": "No local support coverage"
+  },
+  {
+   "order_lost_reason": "Purchase postponed to next fiscal year"
+  },
+  {
+   "order_lost_reason": "Incumbent supplier retained"
+  }
+ ],
+ "crm_task_types.csv": [
+  {
+   "task_type": "Requirements Analysis",
+   "weight": "1",
+   "description": "Workshops and documentation of the business requirements before any build work starts."
+  },
+  {
+   "task_type": "Solution Design",
+   "weight": "2",
+   "description": "Functional and technical design of the agreed scope, including integration points."
+  },
+  {
+   "task_type": "Configuration",
+   "weight": "1",
+   "description": "Setting up masters, workflows and permissions in the target environment."
+  },
+  {
+   "task_type": "Development",
+   "weight": "3",
+   "description": "Custom development work for gaps that configuration alone cannot cover."
+  },
+  {
+   "task_type": "Data Migration",
+   "weight": "3",
+   "description": "Extraction, cleansing and loading of legacy master and opening balance data."
+  },
+  {
+   "task_type": "Code Review",
+   "weight": "1",
+   "description": "Peer review of a change before it is promoted to the staging environment."
+  },
+  {
+   "task_type": "Quality Assurance",
+   "weight": "2",
+   "description": "Functional and regression testing against the agreed acceptance criteria."
+  },
+  {
+   "task_type": "User Training",
+   "weight": "1",
+   "description": "Role based training sessions and handover of the training material."
+  },
+  {
+   "task_type": "Deployment",
+   "weight": "2",
+   "description": "Release of the approved change set to the production environment."
+  },
+  {
+   "task_type": "Post Go-Live Support",
+   "weight": "1",
+   "description": "Hypercare period immediately after go-live, before handover to support."
+  }
+ ],
+ "crm_videos.csv": [
+  {
+   "title": "Product Tour: Sales Order to Payment",
+   "provider": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Lm2Qx8ZrT4a",
+   "duration": "742",
+   "publish_days_ago": "90",
+   "description": "A guided tour of the full order-to-cash flow, from quotation and sales order through delivery note to payment entry, recorded on a demo dataset."
+  },
+  {
+   "title": "Setting Up Your Chart of Accounts",
+   "provider": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Vb7Kd3NpQ9e",
+   "duration": "1085",
+   "publish_days_ago": "75",
+   "description": "How to review the chart of accounts that ships with a new company and adapt it to your own reporting structure without breaking the standard financial reports."
+  },
+  {
+   "title": "Warehouse Basics: Receipts, Transfers and Reconciliation",
+   "provider": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Hc4Rt6WyU2s",
+   "duration": "935",
+   "publish_days_ago": "60",
+   "description": "Covers purchase receipts, internal stock transfers and the stock reconciliation you run before your first month end."
+  },
+  {
+   "title": "Manufacturing: From BOM to Finished Goods",
+   "provider": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Zn8Mx1PkL5d",
+   "duration": "1320",
+   "publish_days_ago": "48",
+   "description": "Builds a bill of materials, creates a work order and completes the job card so the finished item lands in stock at the right valuation."
+  },
+  {
+   "title": "Month End Close in Under an Hour",
+   "provider": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Qw3Ey7Ur9Ti",
+   "duration": "1610",
+   "publish_days_ago": "33",
+   "description": "The recommended closing sequence: reconcile bank entries, post accruals, review the trial balance and lock the period."
+  },
+  {
+   "title": "Building Reports Without Writing Code",
+   "provider": "YouTube",
+   "url": "https://www.youtube.com/watch?v=Bf6Gh2Jk8Ln",
+   "duration": "880",
+   "publish_days_ago": "21",
+   "description": "Uses the report builder, saved filters and dashboard charts to answer the questions finance teams ask most often."
+  },
+  {
+   "title": "Customer Portal Walkthrough",
+   "provider": "Vimeo",
+   "url": "https://vimeo.com/386471925",
+   "duration": "505",
+   "publish_days_ago": "14",
+   "description": "What your customers see when they sign in to the portal: open orders, invoices, payments and support issues."
+  },
+  {
+   "title": "Onboarding Week One: What to Configure First",
+   "provider": "Vimeo",
+   "url": "https://vimeo.com/412809731",
+   "duration": "1240",
+   "publish_days_ago": "6",
+   "description": "The short list of settings to complete on day one, so the rest of the implementation has something solid to sit on."
+  }
+ ],
+ "customers.csv": [
+  {
+   "customer_name": "Kaede Denki Corporation"
+  },
+  {
+   "customer_name": "Hinode Manufacturing KK"
+  },
+  {
+   "customer_name": "Momiji Systems Ltd."
+  },
+  {
+   "customer_name": "Yamabuki Precision KK"
+  },
+  {
+   "customer_name": "Suzuran Electronics Co. Ltd."
+  },
+  {
+   "customer_name": "Aoi Retail Holdings KK"
+  },
+  {
+   "customer_name": "Kogane Trading Corporation"
+  },
+  {
+   "customer_name": "Shirakawa Machinery Ltd."
+  },
+  {
+   "customer_name": "Nanase Logistics KK"
+  },
+  {
+   "customer_name": "Takanawa Digital Services Co. Ltd."
+  },
+  {
+   "customer_name": "Wakaba Foods Corporation"
+  },
+  {
+   "customer_name": "Seiryu Heavy Industries KK"
+  }
+ ],
+ "departments.csv": [
+  {
+   "department_name": "Engineering"
+  },
+  {
+   "department_name": "Sales"
+  },
+  {
+   "department_name": "Finance & Accounting"
+  },
+  {
+   "department_name": "Human Resources"
+  },
+  {
+   "department_name": "Customer Support"
+  },
+  {
+   "department_name": "Operations"
+  }
+ ],
+ "designations.csv": [
+  {
+   "designation_name": "Software Engineer"
+  },
+  {
+   "designation_name": "Sales Executive"
+  },
+  {
+   "designation_name": "Accountant"
+  },
+  {
+   "designation_name": "HR Manager"
+  },
+  {
+   "designation_name": "Support Engineer"
+  },
+  {
+   "designation_name": "Operations Lead"
+  }
+ ],
+ "dunning_types.csv": [
+  {
+   "dunning_type": "First Reminder",
+   "dunning_fee": "200000",
+   "rate_of_interest": "6",
+   "is_default": "1",
+   "body_text": "Our records show that the invoices listed below are past their due date. Please arrange payment so we can close them off.",
+   "closing_text": "We assume this was an oversight and look forward to your remittance."
+  },
+  {
+   "dunning_type": "Second Reminder",
+   "dunning_fee": "500000",
+   "rate_of_interest": "8",
+   "is_default": "0",
+   "body_text": "Despite our earlier reminder the invoices listed below remain unpaid. A dunning fee and interest have now been added.",
+   "closing_text": "Please settle the total shown to avoid further charges."
+  },
+  {
+   "dunning_type": "Final Notice",
+   "dunning_fee": "1000000",
+   "rate_of_interest": "12",
+   "is_default": "0",
+   "body_text": "This is our final notice regarding the overdue invoices listed below. The balance now includes accrued interest and dunning fees.",
+   "closing_text": "Unless payment reaches us shortly the matter will be passed on for collection."
+  },
+  {
+   "dunning_type": "Arbitration Notice",
+   "dunning_fee": "2000000",
+   "rate_of_interest": "15",
+   "is_default": "0",
+   "body_text": "The overdue invoices listed below have not been settled after repeated notice. The claim is being prepared for arbitration.",
+   "closing_text": "Any payment made before the filing date will be credited against the claim."
+  }
+ ],
+ "employee_groups.csv": [
+  {
+   "employee_group_name": "Inside Sales Desk"
+  },
+  {
+   "employee_group_name": "Field Sales Team"
+  },
+  {
+   "employee_group_name": "Customer Support Tier 1"
+  },
+  {
+   "employee_group_name": "Customer Support Tier 2"
+  },
+  {
+   "employee_group_name": "Warehouse Operations"
+  },
+  {
+   "employee_group_name": "Procurement Desk"
+  },
+  {
+   "employee_group_name": "Finance Back Office"
+  },
+  {
+   "employee_group_name": "Quality Assurance"
+  },
+  {
+   "employee_group_name": "Field Service Engineers"
+  },
+  {
+   "employee_group_name": "Night Shift Crew"
+  }
+ ],
+ "employees.csv": [
+  {
+   "employee_code": "EMP-001",
+   "employee_name": "Aoi Ishida",
+   "email": "aoi.ishida@example.com",
+   "department": "Engineering",
+   "designation": "Software Engineer"
+  },
+  {
+   "employee_code": "EMP-002",
+   "employee_name": "Rin Nakamura",
+   "email": "rin.nakamura@example.com",
+   "department": "Sales",
+   "designation": "Sales Executive"
+  },
+  {
+   "employee_code": "EMP-003",
+   "employee_name": "Kaoru Kobayashi",
+   "email": "kaoru.kobayashi@example.com",
+   "department": "Finance & Accounting",
+   "designation": "Accountant"
+  },
+  {
+   "employee_code": "EMP-004",
+   "employee_name": "Nao Okada",
+   "email": "nao.okada@example.com",
+   "department": "Human Resources",
+   "designation": "HR Manager"
+  },
+  {
+   "employee_code": "EMP-005",
+   "employee_name": "Hikaru Fujimoto",
+   "email": "hikaru.fujimoto@example.com",
+   "department": "Customer Support",
+   "designation": "Support Engineer"
+  }
+ ],
+ "events.csv": [
+  {
+   "subject": "Loomo Quarterly Business Review",
+   "days_ahead": "10"
+  },
+  {
+   "subject": "Loomo Product Demo Day",
+   "days_ahead": "20"
+  }
+ ],
+ "finance_books_gap_fill.csv": [
+  {
+   "finance_book_name": "Consolidated Reporting Book"
+  },
+  {
+   "finance_book_name": "Statutory Local Book"
+  }
+ ],
+ "groups_and_territories.csv": [
+  {
+   "doctype": "Customer Group",
+   "name": "Retail"
+  },
+  {
+   "doctype": "Customer Group",
+   "name": "Wholesale"
+  },
+  {
+   "doctype": "Customer Group",
+   "name": "Distributor"
+  },
+  {
+   "doctype": "Customer Group",
+   "name": "Enterprise"
+  },
+  {
+   "doctype": "Customer Group",
+   "name": "Government"
+  },
+  {
+   "doctype": "Supplier Group",
+   "name": "Raw Material"
+  },
+  {
+   "doctype": "Supplier Group",
+   "name": "Hardware"
+  },
+  {
+   "doctype": "Supplier Group",
+   "name": "Services"
+  },
+  {
+   "doctype": "Supplier Group",
+   "name": "Logistics"
+  },
+  {
+   "doctype": "Supplier Group",
+   "name": "Equipment"
+  },
+  {
+   "doctype": "Item Group",
+   "name": "Products"
+  },
+  {
+   "doctype": "Item Group",
+   "name": "Raw Materials"
+  },
+  {
+   "doctype": "Item Group",
+   "name": "Services"
+  },
+  {
+   "doctype": "Item Group",
+   "name": "Consumables"
+  },
+  {
+   "doctype": "Item Group",
+   "name": "Finished Goods"
+  },
+  {
+   "doctype": "Territory",
+   "name": "Kanto"
+  },
+  {
+   "doctype": "Territory",
+   "name": "Kansai"
+  },
+  {
+   "doctype": "Territory",
+   "name": "Chubu"
+  },
+  {
+   "doctype": "Territory",
+   "name": "Kyushu"
+  },
+  {
+   "doctype": "Territory",
+   "name": "Southeast Asia"
+  },
+  {
+   "doctype": "Territory",
+   "name": "North America"
+  }
+ ],
+ "inventory_dimensions.csv": [
+  {
+   "reference_document": "Item Group"
+  },
+  {
+   "reference_document": "Brand"
+  },
+  {
+   "reference_document": "Supplier Group"
+  },
+  {
+   "reference_document": "Sales Partner"
+  },
+  {
+   "reference_document": "Project Type"
+  },
+  {
+   "reference_document": "Cost Center"
+  },
+  {
+   "reference_document": "Project"
+  },
+  {
+   "reference_document": "Designation"
+  },
+  {
+   "reference_document": "Employee Group"
+  }
+ ],
+ "invoice_discountings.csv": [
+  {
+   "loan_period": "30",
+   "bank_charges": "1500000",
+   "start_days_ago": "7",
+   "invoice_count": "1"
+  },
+  {
+   "loan_period": "45",
+   "bank_charges": "2800000",
+   "start_days_ago": "14",
+   "invoice_count": "2"
+  },
+  {
+   "loan_period": "60",
+   "bank_charges": "4200000",
+   "start_days_ago": "21",
+   "invoice_count": "2"
+  },
+  {
+   "loan_period": "30",
+   "bank_charges": "1200000",
+   "start_days_ago": "28",
+   "invoice_count": "1"
+  },
+  {
+   "loan_period": "90",
+   "bank_charges": "6500000",
+   "start_days_ago": "35",
+   "invoice_count": "2"
+  },
+  {
+   "loan_period": "45",
+   "bank_charges": "2400000",
+   "start_days_ago": "42",
+   "invoice_count": "1"
+  }
+ ],
+ "issue_raised_by_emails.csv": [
+  {
+   "email": "linh.tran@example.com"
+  },
+  {
+   "email": "minh.nguyen@example.com"
+  },
+  {
+   "email": "huong.pham@example.com"
+  },
+  {
+   "email": "duc.le@example.com"
+  },
+  {
+   "email": "anh.vo@example.com"
+  },
+  {
+   "email": "trang.hoang@example.com"
+  },
+  {
+   "email": "quang.dang@example.com"
+  },
+  {
+   "email": "mai.bui@example.com"
+  },
+  {
+   "email": "son.dinh@example.com"
+  },
+  {
+   "email": "thao.ngo@example.com"
+  }
+ ],
+ "issue_types.csv": [
+  {
+   "issue_type": "Software Bug"
+  },
+  {
+   "issue_type": "Hardware Defect"
+  },
+  {
+   "issue_type": "User Access Request"
+  },
+  {
+   "issue_type": "Performance Issue"
+  }
+ ],
+ "issues.csv": [
+  {
+   "subject": "Cannot access report dashboard on mobile"
+  },
+  {
+   "subject": "Printer alignment issue on Invoice PDF output"
+  },
+  {
+   "subject": "Sync delay between Warehouse inventory and Sales Order"
+  },
+  {
+   "subject": "Request for new user role and permission scope"
+  },
+  {
+   "subject": "Slow query response on Sales Analytics report"
+  },
+  {
+   "subject": "SSO Single Sign-On authentication timeout issue"
+  },
+  {
+   "subject": "CSV Import fails on large Item master list"
+  },
+  {
+   "subject": "Email notification footer logo missing"
+  },
+  {
+   "subject": "Request for custom workflow on Purchase Invoice approval"
+  },
+  {
+   "subject": "Custom field missing on Customer Quotation print layout"
+  }
+ ],
+ "items.csv": [
+  {
+   "item_code": "LAP-001",
+   "item_name": "Loomo Pro Laptop 15-inch",
+   "item_group": "Products",
+   "stock_uom": "Nos",
+   "standard_rate": "159800",
+   "valuation_rate": "115000",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "MON-001",
+   "item_name": "Loomo 27-inch 4K Monitor",
+   "item_group": "Products",
+   "stock_uom": "Nos",
+   "standard_rate": "54800",
+   "valuation_rate": "38800",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "KEY-001",
+   "item_name": "Loomo Wireless Mechanical Keyboard (JIS Layout)",
+   "item_group": "Products",
+   "stock_uom": "Nos",
+   "standard_rate": "11800",
+   "valuation_rate": "7200",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "MOU-001",
+   "item_name": "Loomo Ergonomic Optical Mouse",
+   "item_group": "Products",
+   "stock_uom": "Nos",
+   "standard_rate": "4800",
+   "valuation_rate": "2900",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "CAB-001",
+   "item_name": "USB-C High Speed Cable 2m",
+   "item_group": "Consumables",
+   "stock_uom": "Nos",
+   "standard_rate": "1580",
+   "valuation_rate": "760",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "SRV-001",
+   "item_name": "Cloud Deployment & Setup Service",
+   "item_group": "Services",
+   "stock_uom": "Hour",
+   "standard_rate": "7500",
+   "valuation_rate": "0",
+   "is_stock_item": "0"
+  },
+  {
+   "item_code": "SRV-002",
+   "item_name": "ERPNext Customization Consulting",
+   "item_group": "Services",
+   "stock_uom": "Hour",
+   "standard_rate": "9500",
+   "valuation_rate": "0",
+   "is_stock_item": "0"
+  },
+  {
+   "item_code": "RAW-ALU-01",
+   "item_name": "Aluminum Alloy Sheet 2mm",
+   "item_group": "Raw Materials",
+   "stock_uom": "Kg",
+   "standard_rate": "750",
+   "valuation_rate": "560",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "RAW-PCB-01",
+   "item_name": "Main Logic PCB Board v2",
+   "item_group": "Raw Materials",
+   "stock_uom": "Nos",
+   "standard_rate": "5300",
+   "valuation_rate": "4050",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "RAW-BAT-01",
+   "item_name": "Lithium-Ion Battery Cell 5000mAh",
+   "item_group": "Raw Materials",
+   "stock_uom": "Nos",
+   "standard_rate": "2800",
+   "valuation_rate": "2000",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "ASM-001",
+   "item_name": "Loomo Core Processing Unit Sub-Assembly",
+   "item_group": "Finished Goods",
+   "stock_uom": "Nos",
+   "standard_rate": "74800",
+   "valuation_rate": "59000",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "DESK-001",
+   "item_name": "Smart Motorized Standing Desk (100V)",
+   "item_group": "Products",
+   "stock_uom": "Nos",
+   "standard_rate": "72800",
+   "valuation_rate": "49800",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "CHR-001",
+   "item_name": "Executive Mesh Ergonomic Chair",
+   "item_group": "Products",
+   "stock_uom": "Nos",
+   "standard_rate": "31800",
+   "valuation_rate": "20800",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "HDM-001",
+   "item_name": "HDMI 2.1 Ultra HD Cable",
+   "item_group": "Consumables",
+   "stock_uom": "Nos",
+   "standard_rate": "2180",
+   "valuation_rate": "1120",
+   "is_stock_item": "1"
+  },
+  {
+   "item_code": "HUB-001",
+   "item_name": "Thunderbolt 4 Docking Station",
+   "item_group": "Products",
+   "stock_uom": "Nos",
+   "standard_rate": "26800",
+   "valuation_rate": "17800",
+   "is_stock_item": "1"
+  }
+ ],
+ "journal_entry_remarks.csv": [
+  {
+   "remark": "Office Supplies Expense Voucher"
+  },
+  {
+   "remark": "Utility Bill Payment Voucher"
+  },
+  {
+   "remark": "Travel Reimbursement Voucher"
+  },
+  {
+   "remark": "Equipment Rental Expense Voucher"
+  },
+  {
+   "remark": "Marketing Spend Adjustment Voucher"
+  }
+ ],
+ "lead_contacts.csv": [
+  {
+   "lead_name": "Yuto Sakamoto"
+  },
+  {
+   "lead_name": "Hana Kikuchi"
+  },
+  {
+   "lead_name": "Sora Miyamoto"
+  },
+  {
+   "lead_name": "Ayaka Tsuchiya"
+  },
+  {
+   "lead_name": "Riku Hayashi"
+  },
+  {
+   "lead_name": "Nozomi Kaneko"
+  },
+  {
+   "lead_name": "Kaito Ueda"
+  },
+  {
+   "lead_name": "Saki Yamazaki"
+  },
+  {
+   "lead_name": "Haruka Onishi"
+  },
+  {
+   "lead_name": "Tatsuya Noguchi"
+  },
+  {
+   "lead_name": "Emi Kawaguchi"
+  },
+  {
+   "lead_name": "Shun Iwasaki"
+  },
+  {
+   "lead_name": "Mizuki Terada"
+  },
+  {
+   "lead_name": "Naoki Hirano"
+  },
+  {
+   "lead_name": "Chika Matsuda"
+  }
+ ],
+ "leads.csv": [
+  {
+   "lead_name": "Ryo Tanaka",
+   "email": "ryo.tanaka@example.com",
+   "company_name": "Kaede Denki"
+  },
+  {
+   "lead_name": "Misaki Aoyama",
+   "email": "misaki.aoyama@example.com",
+   "company_name": "Hinode Manufacturing"
+  },
+  {
+   "lead_name": "Takumi Shimizu",
+   "email": "takumi.shimizu@example.com",
+   "company_name": "Momiji Systems"
+  },
+  {
+   "lead_name": "Nanami Kudo",
+   "email": "nanami.kudo@example.com",
+   "company_name": "Yamabuki Precision"
+  },
+  {
+   "lead_name": "Sho Maruyama",
+   "email": "sho.maruyama@example.com",
+   "company_name": "Suzuran Electronics"
+  },
+  {
+   "lead_name": "Yuka Hasegawa",
+   "email": "yuka.hasegawa@example.com",
+   "company_name": "Aoi Retail Holdings"
+  },
+  {
+   "lead_name": "Daiki Morimoto",
+   "email": "daiki.morimoto@example.com",
+   "company_name": "Kogane Trading"
+  },
+  {
+   "lead_name": "Akane Sugimoto",
+   "email": "akane.sugimoto@example.com",
+   "company_name": "Shirakawa Machinery"
+  },
+  {
+   "lead_name": "Kenta Nishimura",
+   "email": "kenta.nishimura@example.com",
+   "company_name": "Nanase Logistics"
+  },
+  {
+   "lead_name": "Rina Ogawa",
+   "email": "rina.ogawa@example.com",
+   "company_name": "Takanawa Digital"
+  }
+ ],
+ "maintenance_team_names.csv": [
+  {
+   "maintenance_team_name": "Facility Maintenance Team Alpha"
+  },
+  {
+   "maintenance_team_name": "Field Service Team Bravo"
+  },
+  {
+   "maintenance_team_name": "Preventive Maintenance Squad"
+  },
+  {
+   "maintenance_team_name": "Asset Care Unit"
+  },
+  {
+   "maintenance_team_name": "Rapid Response Repair Team"
+  },
+  {
+   "maintenance_team_name": "Equipment Reliability Group"
+  },
+  {
+   "maintenance_team_name": "Plant Engineering Team"
+  },
+  {
+   "maintenance_team_name": "Technical Services Crew"
+  },
+  {
+   "maintenance_team_name": "Uptime Assurance Team"
+  },
+  {
+   "maintenance_team_name": "Site Facilities Brigade"
+  }
+ ],
+ "manufacturer.csv": [
+  {
+   "short_name": "Loomo Components",
+   "full_name": "Loomo Components Division"
+  },
+  {
+   "short_name": "Kestrel Precision",
+   "full_name": "Kestrel Precision Works Ltd"
+  },
+  {
+   "short_name": "Northwind Electronics",
+   "full_name": "Northwind Electronics Manufacturing"
+  },
+  {
+   "short_name": "Ardent Metalworks",
+   "full_name": "Ardent Metalworks and Fabrication"
+  },
+  {
+   "short_name": "Bluepeak Plastics",
+   "full_name": "Bluepeak Plastics Industries"
+  },
+  {
+   "short_name": "Cobalt Circuit Labs",
+   "full_name": "Cobalt Circuit Laboratories"
+  },
+  {
+   "short_name": "Ironvale Castings",
+   "full_name": "Ironvale Castings Group"
+  },
+  {
+   "short_name": "Silverline Optics",
+   "full_name": "Silverline Optics Manufacturing"
+  },
+  {
+   "short_name": "Thornton Bearings",
+   "full_name": "Thornton Bearings Company"
+  },
+  {
+   "short_name": "Vantage Toolworks",
+   "full_name": "Vantage Toolworks International"
+  }
+ ],
+ "modes_of_payment.csv": [
+  {
+   "mode_of_payment": "Cash",
+   "type": "Cash"
+  },
+  {
+   "mode_of_payment": "Bank Transfer",
+   "type": "Bank"
+  },
+  {
+   "mode_of_payment": "Credit Card",
+   "type": "Bank"
+  }
+ ],
+ "notes.csv": [
+  {
+   "title": "Welcome to Loomo",
+   "content": "<p>This is a demo note. Use Notes to jot down quick reminders on your Desk.</p>"
+  },
+  {
+   "title": "Release Checklist",
+   "content": "<p>Track release-readiness items here before shipping to production.</p>"
+  }
+ ],
+ "oauth_clients.csv": [
+  {
+   "app_name": "Loomo Mobile App",
+   "scopes": "all openid",
+   "default_redirect_uri": "https://mobile.loomo-demo.test/oauth/callback"
+  },
+  {
+   "app_name": "Loomo Partner Portal",
+   "scopes": "all openid",
+   "default_redirect_uri": "https://partners.loomo-demo.test/oauth/callback"
+  },
+  {
+   "app_name": "Loomo Analytics Dashboard",
+   "scopes": "all openid",
+   "default_redirect_uri": "https://analytics.loomo-demo.test/oauth/callback"
+  }
+ ],
+ "party_specific_items.csv": [
+  {
+   "party_type": "Customer",
+   "party_index": "0",
+   "restrict_based_on": "Item Group",
+   "based_on_value": "Products"
+  },
+  {
+   "party_type": "Customer",
+   "party_index": "1",
+   "restrict_based_on": "Item Group",
+   "based_on_value": "Consumables"
+  },
+  {
+   "party_type": "Customer",
+   "party_index": "2",
+   "restrict_based_on": "Item Group",
+   "based_on_value": "Finished Goods"
+  },
+  {
+   "party_type": "Customer",
+   "party_index": "3",
+   "restrict_based_on": "Item",
+   "based_on_value": "LAP-001"
+  },
+  {
+   "party_type": "Customer",
+   "party_index": "4",
+   "restrict_based_on": "Item",
+   "based_on_value": "DESK-001"
+  },
+  {
+   "party_type": "Customer",
+   "party_index": "5",
+   "restrict_based_on": "Brand",
+   "based_on_value": ""
+  },
+  {
+   "party_type": "Customer Group",
+   "party_index": "0",
+   "restrict_based_on": "Item Group",
+   "based_on_value": "Products"
+  },
+  {
+   "party_type": "Supplier",
+   "party_index": "0",
+   "restrict_based_on": "Item Group",
+   "based_on_value": "Raw Materials"
+  },
+  {
+   "party_type": "Supplier",
+   "party_index": "1",
+   "restrict_based_on": "Item",
+   "based_on_value": "RAW-PCB-01"
+  },
+  {
+   "party_type": "Supplier Group",
+   "party_index": "0",
+   "restrict_based_on": "Item Group",
+   "based_on_value": "Consumables"
+  }
+ ],
+ "payment_gateways.csv": [
+  {
+   "gateway": "Stripe"
+  },
+  {
+   "gateway": "PayPal"
+  },
+  {
+   "gateway": "Razorpay"
+  },
+  {
+   "gateway": "PayU"
+  },
+  {
+   "gateway": "Braintree"
+  },
+  {
+   "gateway": "Authorize.Net"
+  },
+  {
+   "gateway": "Square"
+  },
+  {
+   "gateway": "Adyen"
+  },
+  {
+   "gateway": "2Checkout"
+  },
+  {
+   "gateway": "Worldpay"
+  }
+ ],
+ "payment_requests.csv": [
+  {
+   "payment_request_type": "Inward",
+   "subject": "Payment request for your outstanding invoice",
+   "message": "Please settle the outstanding balance on the referenced invoice using the bank details below."
+  },
+  {
+   "payment_request_type": "Inward",
+   "subject": "Reminder: invoice balance due",
+   "message": "A balance remains open on the referenced invoice. Kindly arrange payment at your earliest convenience."
+  },
+  {
+   "payment_request_type": "Inward",
+   "subject": "Payment link for your recent order",
+   "message": "Use the payment details below to clear the referenced invoice for your recent order."
+  },
+  {
+   "payment_request_type": "Inward",
+   "subject": "Part payment request",
+   "message": "We have raised a request for the part payment agreed on the referenced invoice."
+  },
+  {
+   "payment_request_type": "Inward",
+   "subject": "Statement follow-up payment request",
+   "message": "Following our statement of account, please remit the amount shown against the referenced invoice."
+  },
+  {
+   "payment_request_type": "Inward",
+   "subject": "Final payment request before dunning",
+   "message": "This is the final request for payment before dunning charges are applied to the referenced invoice."
+  },
+  {
+   "payment_request_type": "Outward",
+   "subject": "Supplier payment authorisation",
+   "message": "Internal request to release payment against the referenced supplier invoice."
+  },
+  {
+   "payment_request_type": "Outward",
+   "subject": "Scheduled supplier settlement",
+   "message": "Please include this supplier invoice in the next scheduled payment run."
+  },
+  {
+   "payment_request_type": "Outward",
+   "subject": "Urgent supplier payment request",
+   "message": "Payment against the referenced supplier invoice is required ahead of the normal run."
+  },
+  {
+   "payment_request_type": "Outward",
+   "subject": "Freight invoice settlement",
+   "message": "Request to settle the referenced freight and forwarding invoice."
+  },
+  {
+   "payment_request_type": "Outward",
+   "subject": "Part payment to supplier",
+   "message": "Request to release the agreed part payment against the referenced supplier invoice."
+  },
+  {
+   "payment_request_type": "Outward",
+   "subject": "Retention release to supplier",
+   "message": "Request to release the retained portion of the referenced supplier invoice."
+  }
+ ],
+ "payment_terms.csv": [
+  {
+   "payment_term_name": "Net 30 Days",
+   "credit_days": "30",
+   "invoice_portion": "100"
+  },
+  {
+   "payment_term_name": "Net 60 Days",
+   "credit_days": "60",
+   "invoice_portion": "100"
+  },
+  {
+   "payment_term_name": "50% Advance",
+   "credit_days": "0",
+   "invoice_portion": "50"
+  },
+  {
+   "payment_term_name": "100% Advance",
+   "credit_days": "0",
+   "invoice_portion": "100"
+  }
+ ],
+ "plant_floors.csv": [
+  {
+   "floor_name": "Assembly Floor A",
+   "preferred_warehouse": "Work In Progress"
+  },
+  {
+   "floor_name": "Assembly Floor B",
+   "preferred_warehouse": "Work In Progress"
+  },
+  {
+   "floor_name": "Electronics SMT Line",
+   "preferred_warehouse": "Stores"
+  },
+  {
+   "floor_name": "Metal Fabrication Bay",
+   "preferred_warehouse": "Stores"
+  },
+  {
+   "floor_name": "Final Test and Burn-In",
+   "preferred_warehouse": "Finished Goods"
+  },
+  {
+   "floor_name": "Packaging and Dispatch Floor",
+   "preferred_warehouse": "Finished Goods"
+  },
+  {
+   "floor_name": "Sub-Assembly Cell 1",
+   "preferred_warehouse": "Main Store"
+  },
+  {
+   "floor_name": "Sub-Assembly Cell 2",
+   "preferred_warehouse": "Main Store"
+  }
+ ],
+ "pos_profile_descriptors.csv": [
+  {
+   "descriptor": "Main Store POS"
+  },
+  {
+   "descriptor": "Showroom POS"
+  },
+  {
+   "descriptor": "Warehouse Counter POS"
+  },
+  {
+   "descriptor": "Mobile Sales POS"
+  },
+  {
+   "descriptor": "Flagship Outlet POS"
+  }
+ ],
+ "price_lists.csv": [
+  {
+   "price_list_name": "Wholesale Selling",
+   "currency": "JPY"
+  },
+  {
+   "price_list_name": "Standard Buying",
+   "currency": "JPY"
+  },
+  {
+   "price_list_name": "VIP Member Selling",
+   "currency": "JPY"
+  }
+ ],
+ "pricing_rules.csv": [
+  {
+   "title": "10% Bulk Discount on Electronics",
+   "apply_on": "Item Group",
+   "apply_value": "Products",
+   "discount_percentage": "10"
+  },
+  {
+   "title": "Summer Sale 15% Off Laptops",
+   "apply_on": "Item Code",
+   "apply_value": "",
+   "discount_percentage": "15"
+  },
+  {
+   "title": "VIP Corporate Discount 12%",
+   "apply_on": "Item Group",
+   "apply_value": "Finished Goods",
+   "discount_percentage": "12"
+  }
+ ],
+ "project_descriptors.csv": [
+  {
+   "descriptor": "ERP Rollout — Phase 2"
+  },
+  {
+   "descriptor": "Warehouse Automation Initiative"
+  },
+  {
+   "descriptor": "Customer Portal Revamp"
+  },
+  {
+   "descriptor": "Regional Distribution Expansion"
+  },
+  {
+   "descriptor": "Digital Payments Integration"
+  },
+  {
+   "descriptor": "Inventory Visibility Upgrade"
+  },
+  {
+   "descriptor": "Field Service Mobility Project"
+  },
+  {
+   "descriptor": "Data Migration & Cutover"
+  },
+  {
+   "descriptor": "Vendor Onboarding Automation"
+  },
+  {
+   "descriptor": "Omnichannel Fulfillment Rollout"
+  },
+  {
+   "descriptor": "Mobile App Modernization"
+  },
+  {
+   "descriptor": "Business Intelligence Dashboard Build"
+  },
+  {
+   "descriptor": "Barcode & RFID Tracking Rollout"
+  },
+  {
+   "descriptor": "Supply Chain Resilience Program"
+  },
+  {
+   "descriptor": "Customer Loyalty Platform Launch"
+  }
+ ],
+ "projects.csv": [
+  {
+   "project_name": "Loomo Enterprise ERP Deployment 2026",
+   "project_type": "Standard"
+  },
+  {
+   "project_name": "Smart Logistics Warehouse Automation",
+   "project_type": "Standard"
+  },
+  {
+   "project_name": "E-Commerce Portal Integration & Mobile App",
+   "project_type": "Standard"
+  },
+  {
+   "project_name": "Global Infrastructure Cloud Migration",
+   "project_type": "Standard"
+  },
+  {
+   "project_name": "AI Operations & Automated Reporting Setup",
+   "project_type": "Standard"
+  }
+ ],
+ "prospective_companies.csv": [
+  {
+   "company_name": "Hoshino Innovations KK"
+  },
+  {
+   "company_name": "Setouchi Digital Ventures"
+  },
+  {
+   "company_name": "Rokko Precision Group"
+  },
+  {
+   "company_name": "Tamagawa Trading Co. Ltd."
+  },
+  {
+   "company_name": "Shinano River Logistics Partners"
+  },
+  {
+   "company_name": "Kinryu Manufacturing KK"
+  },
+  {
+   "company_name": "Naniwa Southern Retail Group"
+  },
+  {
+   "company_name": "Biwako Consulting Ltd."
+  },
+  {
+   "company_name": "Kurogane Electronics KK"
+  },
+  {
+   "company_name": "Seto Maritime Supplies Ltd."
+  },
+  {
+   "company_name": "Nihonbashi Industrial Partners"
+  },
+  {
+   "company_name": "Tokachi Agritech Co. Ltd."
+  },
+  {
+   "company_name": "Phoenix Nippon Holdings"
+  },
+  {
+   "company_name": "Sunrise Pacific Trading KK"
+  },
+  {
+   "company_name": "Sagami Bay Ventures"
+  }
+ ],
+ "putaway_rules.csv": [
+  {
+   "item_code": "LAP-001",
+   "preferred_warehouse": "Finished Goods",
+   "capacity": "400",
+   "priority": "1"
+  },
+  {
+   "item_code": "MON-001",
+   "preferred_warehouse": "Finished Goods",
+   "capacity": "300",
+   "priority": "2"
+  },
+  {
+   "item_code": "KEY-001",
+   "preferred_warehouse": "Stores",
+   "capacity": "1200",
+   "priority": "1"
+  },
+  {
+   "item_code": "MOU-001",
+   "preferred_warehouse": "Stores",
+   "capacity": "1500",
+   "priority": "2"
+  },
+  {
+   "item_code": "CAB-001",
+   "preferred_warehouse": "Stores",
+   "capacity": "2500",
+   "priority": "3"
+  },
+  {
+   "item_code": "RAW-ALU-01",
+   "preferred_warehouse": "Main Store",
+   "capacity": "5000",
+   "priority": "1"
+  },
+  {
+   "item_code": "RAW-PCB-01",
+   "preferred_warehouse": "Main Store",
+   "capacity": "2000",
+   "priority": "2"
+  },
+  {
+   "item_code": "RAW-BAT-01",
+   "preferred_warehouse": "Main Store",
+   "capacity": "3000",
+   "priority": "3"
+  },
+  {
+   "item_code": "ASM-001",
+   "preferred_warehouse": "Work In Progress",
+   "capacity": "600",
+   "priority": "1"
+  },
+  {
+   "item_code": "DESK-001",
+   "preferred_warehouse": "Finished Goods",
+   "capacity": "150",
+   "priority": "3"
+  },
+  {
+   "item_code": "HUB-001",
+   "preferred_warehouse": "Stores",
+   "capacity": "800",
+   "priority": "4"
+  },
+  {
+   "item_code": "CHR-001",
+   "preferred_warehouse": "Finished Goods",
+   "capacity": "200",
+   "priority": "4"
+  }
+ ],
+ "quality_inspection_parameter_groups.csv": [
+  {
+   "group_name": "Dimensional"
+  },
+  {
+   "group_name": "Visual"
+  },
+  {
+   "group_name": "Mechanical"
+  },
+  {
+   "group_name": "Electrical"
+  },
+  {
+   "group_name": "Chemical"
+  },
+  {
+   "group_name": "Thermal"
+  },
+  {
+   "group_name": "Functional"
+  },
+  {
+   "group_name": "Packaging"
+  },
+  {
+   "group_name": "Safety"
+  },
+  {
+   "group_name": "Optical"
+  }
+ ],
+ "quality_meeting_agendas.csv": [
+  {
+   "agenda": "Quarterly Quality Review"
+  },
+  {
+   "agenda": "Root Cause Analysis Session"
+  },
+  {
+   "agenda": "Corrective Action Follow-up"
+  },
+  {
+   "agenda": "Supplier Quality Audit Review"
+  }
+ ],
+ "reminders.csv": [
+  {
+   "description": "Follow up on open sales orders",
+   "days_ahead": "2"
+  },
+  {
+   "description": "Review pending support tickets",
+   "days_ahead": "5"
+  }
+ ],
+ "reservation_test_item_names.csv": [
+  {
+   "item_name": "Compact Wireless Router"
+  },
+  {
+   "item_name": "Portable Bluetooth Speaker"
+  },
+  {
+   "item_name": "Rechargeable LED Work Light"
+  },
+  {
+   "item_name": "Foldable Laptop Stand"
+  },
+  {
+   "item_name": "USB-C Multiport Hub"
+  },
+  {
+   "item_name": "Noise-Cancelling Headset"
+  },
+  {
+   "item_name": "Digital Luggage Scale"
+  },
+  {
+   "item_name": "Portable Power Bank"
+  },
+  {
+   "item_name": "Smart Desk Lamp"
+  },
+  {
+   "item_name": "Adjustable Phone Mount"
+  }
+ ],
+ "share_types.csv": [
+  {
+   "title": "Sweat Equity"
+  },
+  {
+   "title": "Deferred Shares"
+  }
+ ],
+ "shipment_parcel_templates.csv": [
+  {
+   "parcel_template_name": "Document Envelope",
+   "length": "35",
+   "width": "25",
+   "height": "2",
+   "weight": "0.3"
+  },
+  {
+   "parcel_template_name": "Small Carton",
+   "length": "20",
+   "width": "15",
+   "height": "10",
+   "weight": "0.5"
+  },
+  {
+   "parcel_template_name": "Medium Carton",
+   "length": "30",
+   "width": "21",
+   "height": "14",
+   "weight": "1.1"
+  },
+  {
+   "parcel_template_name": "Large Carton",
+   "length": "45",
+   "width": "30",
+   "height": "20",
+   "weight": "2"
+  },
+  {
+   "parcel_template_name": "Extra Large Carton",
+   "length": "60",
+   "width": "39",
+   "height": "26",
+   "weight": "2.9"
+  },
+  {
+   "parcel_template_name": "Wide Flat Carton",
+   "length": "65",
+   "width": "42",
+   "height": "28",
+   "weight": "3.2"
+  },
+  {
+   "parcel_template_name": "Long Tube",
+   "length": "110",
+   "width": "15",
+   "height": "15",
+   "weight": "1.8"
+  },
+  {
+   "parcel_template_name": "Half Pallet",
+   "length": "80",
+   "width": "60",
+   "height": "80",
+   "weight": "12"
+  },
+  {
+   "parcel_template_name": "Standard Pallet",
+   "length": "120",
+   "width": "80",
+   "height": "100",
+   "weight": "25"
+  },
+  {
+   "parcel_template_name": "Heavy Duty Crate",
+   "length": "100",
+   "width": "70",
+   "height": "70",
+   "weight": "40"
+  }
+ ],
+ "shipments.csv": [
+  {
+   "description_of_content": "Palletised laptop order for regional distributor",
+   "delivery_to_type": "Customer",
+   "value_of_goods": "180000000",
+   "parcel_template": "Standard Pallet",
+   "parcel_count": "2",
+   "days_ahead": "2",
+   "pickup_from": "09:00:00",
+   "pickup_to": "12:00:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Pickup",
+   "pallets": "Yes",
+   "carrier": "Continental Freight Network",
+   "carrier_service": "Road Freight Standard",
+   "incoterm": "DAP",
+   "submit": "1"
+  },
+  {
+   "description_of_content": "Monitor restock - four cartons",
+   "delivery_to_type": "Customer",
+   "value_of_goods": "42000000",
+   "parcel_template": "Large Carton",
+   "parcel_count": "4",
+   "days_ahead": "3",
+   "pickup_from": "10:00:00",
+   "pickup_to": "16:00:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Pickup",
+   "pallets": "No",
+   "carrier": "Continental Freight Network",
+   "carrier_service": "Next Day Express",
+   "incoterm": "CPT",
+   "submit": "1"
+  },
+  {
+   "description_of_content": "Accessory bundle - keyboards and mice",
+   "delivery_to_type": "Customer",
+   "value_of_goods": "9500000",
+   "parcel_template": "Medium Carton",
+   "parcel_count": "3",
+   "days_ahead": "4",
+   "pickup_from": "08:30:00",
+   "pickup_to": "11:30:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Pickup",
+   "pallets": "No",
+   "carrier": "Metro Courier Services",
+   "carrier_service": "Economy Parcel",
+   "incoterm": "",
+   "submit": "0"
+  },
+  {
+   "description_of_content": "Signed contract and compliance certificates",
+   "delivery_to_type": "Customer",
+   "value_of_goods": "500000",
+   "parcel_template": "Document Envelope",
+   "parcel_count": "1",
+   "days_ahead": "1",
+   "pickup_from": "14:00:00",
+   "pickup_to": "17:00:00",
+   "shipment_type": "Documents",
+   "pickup_type": "Pickup",
+   "pallets": "No",
+   "carrier": "Metro Courier Services",
+   "carrier_service": "Document Express",
+   "incoterm": "",
+   "submit": "1"
+  },
+  {
+   "description_of_content": "Standing desk single unit - white glove delivery",
+   "delivery_to_type": "Customer",
+   "value_of_goods": "11500000",
+   "parcel_template": "Heavy Duty Crate",
+   "parcel_count": "1",
+   "days_ahead": "5",
+   "pickup_from": "09:00:00",
+   "pickup_to": "17:00:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Pickup",
+   "pallets": "No",
+   "carrier": "Heavy Cargo Partners",
+   "carrier_service": "Two Person Delivery",
+   "incoterm": "DDP",
+   "submit": "0"
+  },
+  {
+   "description_of_content": "Docking stations for corporate rollout",
+   "delivery_to_type": "Customer",
+   "value_of_goods": "25000000",
+   "parcel_template": "Extra Large Carton",
+   "parcel_count": "2",
+   "days_ahead": "6",
+   "pickup_from": "09:00:00",
+   "pickup_to": "13:00:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Pickup",
+   "pallets": "No",
+   "carrier": "Continental Freight Network",
+   "carrier_service": "Road Freight Standard",
+   "incoterm": "FCA",
+   "submit": "1"
+  },
+  {
+   "description_of_content": "Ergonomic chairs - half pallet consignment",
+   "delivery_to_type": "Customer",
+   "value_of_goods": "19600000",
+   "parcel_template": "Half Pallet",
+   "parcel_count": "1",
+   "days_ahead": "7",
+   "pickup_from": "11:00:00",
+   "pickup_to": "15:00:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Pickup",
+   "pallets": "No",
+   "carrier": "Heavy Cargo Partners",
+   "carrier_service": "Road Freight Standard",
+   "incoterm": "",
+   "submit": "0"
+  },
+  {
+   "description_of_content": "Aluminium sheet returns to supplier",
+   "delivery_to_type": "Supplier",
+   "value_of_goods": "7200000",
+   "parcel_template": "Long Tube",
+   "parcel_count": "3",
+   "days_ahead": "2",
+   "pickup_from": "08:00:00",
+   "pickup_to": "12:00:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Self delivery",
+   "pallets": "No",
+   "carrier": "",
+   "carrier_service": "",
+   "incoterm": "EXW",
+   "submit": "0"
+  },
+  {
+   "description_of_content": "Faulty PCB batch returned under warranty",
+   "delivery_to_type": "Supplier",
+   "value_of_goods": "6500000",
+   "parcel_template": "Small Carton",
+   "parcel_count": "5",
+   "days_ahead": "3",
+   "pickup_from": "13:00:00",
+   "pickup_to": "16:30:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Pickup",
+   "pallets": "No",
+   "carrier": "Metro Courier Services",
+   "carrier_service": "Economy Parcel",
+   "incoterm": "",
+   "submit": "1"
+  },
+  {
+   "description_of_content": "Inter-branch stock transfer - mixed cartons",
+   "delivery_to_type": "Company",
+   "value_of_goods": "33000000",
+   "parcel_template": "Wide Flat Carton",
+   "parcel_count": "4",
+   "days_ahead": "4",
+   "pickup_from": "09:30:00",
+   "pickup_to": "12:30:00",
+   "shipment_type": "Goods",
+   "pickup_type": "Self delivery",
+   "pallets": "No",
+   "carrier": "",
+   "carrier_service": "",
+   "incoterm": "",
+   "submit": "0"
+  }
+ ],
+ "slack_webhooks.csv": [
+  {
+   "webhook_name": "Sales Alerts",
+   "webhook_url": "https://hooks.slack.com/services/T00000000/B00000000/demoPlaceholderToken1"
+  },
+  {
+   "webhook_name": "Support Escalations",
+   "webhook_url": "https://hooks.slack.com/services/T00000000/B00000000/demoPlaceholderToken2"
+  }
+ ],
+ "soa_batch_labels.csv": [
+  {
+   "label": "Monthly Statement Run"
+  },
+  {
+   "label": "Quarterly Statement Batch"
+  },
+  {
+   "label": "Year-End Statement Reconciliation"
+  },
+  {
+   "label": "Mid-Month Statement Cycle"
+  },
+  {
+   "label": "Regional Statement Batch"
+  },
+  {
+   "label": "Enterprise Account Statement Run"
+  },
+  {
+   "label": "Overdue Follow-up Statement Batch"
+  },
+  {
+   "label": "Annual Statement Consolidation"
+  },
+  {
+   "label": "Weekly Statement Snapshot"
+  },
+  {
+   "label": "Semester Statement Cycle"
+  }
+ ],
+ "social_login_providers.csv": [
+  {
+   "provider_name": "Google",
+   "social_login_provider": "Google",
+   "authorize_url": "https://accounts.google.com/o/oauth2/auth",
+   "access_token_url": "https://oauth2.googleapis.com/token",
+   "api_endpoint": "https://www.googleapis.com/oauth2/v1/userinfo",
+   "callback_suffix": "google"
+  },
+  {
+   "provider_name": "GitHub",
+   "social_login_provider": "GitHub",
+   "authorize_url": "https://github.com/login/oauth/authorize",
+   "access_token_url": "https://github.com/login/oauth/access_token",
+   "api_endpoint": "https://api.github.com/user",
+   "callback_suffix": "github"
+  },
+  {
+   "provider_name": "Facebook",
+   "social_login_provider": "Facebook",
+   "authorize_url": "https://www.facebook.com/dialog/oauth",
+   "access_token_url": "https://graph.facebook.com/oauth/access_token",
+   "api_endpoint": "https://graph.facebook.com/me",
+   "callback_suffix": "facebook"
+  },
+  {
+   "provider_name": "Office 365",
+   "social_login_provider": "Office 365",
+   "authorize_url": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize",
+   "access_token_url": "https://login.microsoftonline.com/common/oauth2/v2.0/token",
+   "api_endpoint": "https://graph.microsoft.com/v1.0/me/",
+   "callback_suffix": "office365"
+  }
+ ],
+ "supplier_scorecard_criteria.csv": [
+  {
+   "criteria_name": "On-Time Delivery",
+   "weight": "30",
+   "formula": "(({on_time_shipment_num} / {total_shipments}) if {total_shipments} > 0 else 1) * 100"
+  },
+  {
+   "criteria_name": "Quality Acceptance",
+   "weight": "25",
+   "formula": "(({total_accepted_items} / {total_received_items}) if {total_received_items} > 0 else 1) * 100"
+  },
+  {
+   "criteria_name": "Invoice Accuracy",
+   "weight": "20",
+   "formula": "(({total_invoiced} / {total_ordered}) if {total_ordered} > 0 else 1) * 100"
+  },
+  {
+   "criteria_name": "RFQ Responsiveness",
+   "weight": "15",
+   "formula": "100 - min(100, ({rfq_response_days} / {rfq_total_number}) if {rfq_total_number} > 0 else 0)"
+  },
+  {
+   "criteria_name": "Shipment Cost Reliability",
+   "weight": "10",
+   "formula": "(({cost_of_on_time_shipments} / {tot_cost_shipments}) if {tot_cost_shipments} > 0 else 1) * 100"
+  }
+ ],
+ "suppliers.csv": [
+  {
+   "supplier_name": "Nihon Alumi Kogyo KK"
+  },
+  {
+   "supplier_name": "Kansai Denshi Buhin Co. Ltd."
+  },
+  {
+   "supplier_name": "Osaka Precision Metals KK"
+  },
+  {
+   "supplier_name": "Awaji Chemical Materials Ltd."
+  },
+  {
+   "supplier_name": "Tohoku Semiconductor Supply KK"
+  },
+  {
+   "supplier_name": "Nagoya Tool & Die Corporation"
+  },
+  {
+   "supplier_name": "Hokuriku Plastics Industries Ltd."
+  },
+  {
+   "supplier_name": "Yokohama Cable Works KK"
+  },
+  {
+   "supplier_name": "Kyushu Battery Systems Co. Ltd."
+  },
+  {
+   "supplier_name": "Shinano Circuit Technologies KK"
+  }
+ ],
+ "tax_categories.csv": [
+  {
+   "title": "Standard Consumption Tax 10%"
+  },
+  {
+   "title": "Reduced Consumption Tax 8%"
+  },
+  {
+   "title": "Export Zero-Rated 0%"
+  },
+  {
+   "title": "Consumption Tax Exempt"
+  }
+ ],
+ "tax_withholding_groups.csv": [
+  {
+   "group_name": "Salary Income Withholding"
+  },
+  {
+   "group_name": "Retirement Income Withholding"
+  },
+  {
+   "group_name": "Professional Fee Withholding"
+  },
+  {
+   "group_name": "Manuscript Fee Withholding"
+  },
+  {
+   "group_name": "Non-Resident Withholding"
+  },
+  {
+   "group_name": "Dividend Withholding"
+  },
+  {
+   "group_name": "Interest Withholding"
+  },
+  {
+   "group_name": "Royalty Withholding"
+  },
+  {
+   "group_name": "Rent Withholding"
+  },
+  {
+   "group_name": "Reconstruction Surtax Withholding"
+  }
+ ],
+ "telephony_call_types.csv": [
+  {
+   "call_type": "Voicemail Left"
+  },
+  {
+   "call_type": "No Answer"
+  },
+  {
+   "call_type": "Busy"
+  },
+  {
+   "call_type": "Wrong Number"
+  },
+  {
+   "call_type": "Follow-up Call"
+  },
+  {
+   "call_type": "Cold Call"
+  }
+ ],
+ "terms_and_conditions.csv": [
+  {
+   "title": "Standard Sales Terms & Warranty 12M",
+   "terms": "1. All products come with 12 months manufacturer warranty.\n2. Prices are exclusive of 10% Japanese consumption tax.\n3. Month-end closing; payment due by the end of the following month."
+  },
+  {
+   "title": "Purchase Order Terms 2026",
+   "terms": "1. Delivery must be made within 7 business days.\n2. Goods inspected upon arrival at the receiving warehouse.\n3. A qualified invoice with the registration number is required for tax credit."
+  }
+ ],
+ "utm_mediums.csv": [
+  {
+   "medium": "email"
+  },
+  {
+   "medium": "social"
+  },
+  {
+   "medium": "referral"
+  },
+  {
+   "medium": "organic"
+  }
+ ],
+ "vehicle_plates.csv": [
+  {
+   "license_plate": "Tokyo 500 A 12-34"
+  },
+  {
+   "license_plate": "Osaka 300 K 45-67"
+  },
+  {
+   "license_plate": "Nagoya 100 S 78-90"
+  },
+  {
+   "license_plate": "Yokohama 500 T 23-45"
+  },
+  {
+   "license_plate": "Kobe 300 M 56-78"
+  },
+  {
+   "license_plate": "Kyoto 100 H 89-01"
+  },
+  {
+   "license_plate": "Sapporo 500 N 34-56"
+  },
+  {
+   "license_plate": "Fukuoka 300 R 67-89"
+  }
+ ],
+ "vehicles.csv": [
+  {
+   "make": "Toyota",
+   "model": "Hiace",
+   "fuel_type": "Diesel",
+   "color": "White",
+   "wheels": "4",
+   "doors": "4",
+   "last_odometer": "42000",
+   "vehicle_value": "620000000",
+   "acquisition_days_ago": "720"
+  },
+  {
+   "make": "Ford",
+   "model": "Transit",
+   "fuel_type": "Diesel",
+   "color": "White",
+   "wheels": "4",
+   "doors": "3",
+   "last_odometer": "58500",
+   "vehicle_value": "740000000",
+   "acquisition_days_ago": "900"
+  },
+  {
+   "make": "Hyundai",
+   "model": "Porter",
+   "fuel_type": "Diesel",
+   "color": "Silver",
+   "wheels": "4",
+   "doors": "2",
+   "last_odometer": "31200",
+   "vehicle_value": "480000000",
+   "acquisition_days_ago": "540"
+  },
+  {
+   "make": "Isuzu",
+   "model": "NPR",
+   "fuel_type": "Diesel",
+   "color": "Blue",
+   "wheels": "6",
+   "doors": "2",
+   "last_odometer": "76400",
+   "vehicle_value": "980000000",
+   "acquisition_days_ago": "1100"
+  },
+  {
+   "make": "Suzuki",
+   "model": "Carry",
+   "fuel_type": "Petrol",
+   "color": "White",
+   "wheels": "4",
+   "doors": "2",
+   "last_odometer": "18900",
+   "vehicle_value": "310000000",
+   "acquisition_days_ago": "300"
+  },
+  {
+   "make": "Nissan",
+   "model": "NV200",
+   "fuel_type": "Petrol",
+   "color": "Grey",
+   "wheels": "4",
+   "doors": "4",
+   "last_odometer": "27300",
+   "vehicle_value": "420000000",
+   "acquisition_days_ago": "430"
+  },
+  {
+   "make": "BYD",
+   "model": "eT3",
+   "fuel_type": "Electric",
+   "color": "White",
+   "wheels": "4",
+   "doors": "4",
+   "last_odometer": "9800",
+   "vehicle_value": "560000000",
+   "acquisition_days_ago": "180"
+  },
+  {
+   "make": "Volkswagen",
+   "model": "Caddy",
+   "fuel_type": "Petrol",
+   "color": "Black",
+   "wheels": "4",
+   "doors": "4",
+   "last_odometer": "35100",
+   "vehicle_value": "580000000",
+   "acquisition_days_ago": "610"
+  }
+ ],
+ "warehouse_types.csv": [
+  {
+   "warehouse_name": "Main Store"
+  },
+  {
+   "warehouse_name": "Finished Goods"
+  },
+  {
+   "warehouse_name": "Raw Materials"
+  },
+  {
+   "warehouse_name": "Work In Progress"
+  }
+ ],
+ "webhooks.csv": [
+  {
+   "webhook_doctype": "Sales Order",
+   "webhook_docevent": "on_submit",
+   "request_url": "https://hooks.loomo-demo.test/erp/sales-order-submitted"
+  },
+  {
+   "webhook_doctype": "Customer",
+   "webhook_docevent": "after_insert",
+   "request_url": "https://hooks.loomo-demo.test/crm/customer-created"
+  },
+  {
+   "webhook_doctype": "Sales Invoice",
+   "webhook_docevent": "on_submit",
+   "request_url": "https://hooks.loomo-demo.test/finance/invoice-submitted"
+  },
+  {
+   "webhook_doctype": "Task",
+   "webhook_docevent": "on_update",
+   "request_url": "https://hooks.loomo-demo.test/projects/task-updated"
+  }
+ ],
+ "workstation_types.csv": [
+  {
+   "workstation_type": "Heavy Assembly Machine"
+  },
+  {
+   "workstation_type": "Automated SMT Placement"
+  },
+  {
+   "workstation_type": "Quality Testing Workstation"
+  }
+ ],
+ "workstations.csv": [
+  {
+   "workstation_name": "Assembly Line Alpha",
+   "hour_rate": "9300"
+  },
+  {
+   "workstation_name": "CNC Precision Workstation",
+   "hour_rate": "9300"
+  },
+  {
+   "workstation_name": "Quality Testing Rig",
+   "hour_rate": "9300"
+  },
+  {
+   "workstation_name": "Automated Packaging Station",
+   "hour_rate": "9300"
+  }
+ ]
+}

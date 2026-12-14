@@ -1,0 +1,15 @@
+/* ==========================================================================
+   LOOMO · Calendar view
+   Nav buttons, borders, today-highlight already inherit the Loomo palette via
+   frappe-map.scss (desk/calendar.scss is variable-driven) — only the event
+   chip colors are literal hardcoded RGB (no variable at all), so they stayed
+   generic pale blue instead of the Loomo indigo tint.
+   ========================================================================== */
+
+.fc-event {
+  background-color: var(--primary-tint, #eef0fe) !important;
+}
+
+.fc-daygrid-dot-event {
+  color: var(--primary, #4f46e5) !important;
+}

@@ -1,0 +1,142 @@
+/* ==========================================================================
+   LOOMO DESK · Filter & Sort Bar Styling
+   ========================================================================== */
+
+/* Filter bar inputs & control buttons */
+.filter-section .form-control,
+.filter-section select.form-control,
+.filter-section .btn,
+.page-form .form-control,
+.page-form select.form-control,
+.page-form .btn,
+.standard-filter-section .form-control,
+.standard-filter-section select.form-control,
+.standard-filter-section .btn,
+.filter-button,
+.filter-x-button,
+.sort-selector {
+  border-radius: var(--radius-md);
+  height: var(--control-height-sm);   /* DS spacing.css: 32px — was hardcoded 34px */
+  padding: 6px 12px;
+  font-size: var(--text-sm);
+  box-sizing: border-box;
+}
+
+/* Filter & Sort Bar — separate joined btn-groups into standalone rounded items */
+.filter-section,
+.filter-selector,
+.filter-box,
+.filter-field,
+.sort-selector,
+.page-form,
+.list-filters {
+
+  .btn-group,
+  .input-group,
+  .input-group-append,
+  .input-group-prepend,
+  .input-group-btn {
+    display: inline-flex !important;
+    gap: 6px !important;
+    margin-right: 6px !important;
+  }
+
+  .btn,
+  .form-control,
+  .btn-group>.btn,
+  .btn-group>.btn:not(:first-child),
+  .btn-group>.btn:not(:last-child),
+  .input-group .btn,
+  .input-group .form-control,
+  .input-group-append .btn,
+  .input-group-prepend .btn,
+  .input-group-btn .btn,
+  .toggle-operator,
+  .btn-comparator {
+    border-radius: var(--radius-md) !important;
+    border-top-left-radius: var(--radius-md) !important;
+    border-bottom-left-radius: var(--radius-md) !important;
+    border-top-right-radius: var(--radius-md) !important;
+    border-bottom-right-radius: var(--radius-md) !important;
+    margin-left: 0 !important;
+    border: 1px solid var(--border-color) !important;
+  }
+}
+
+/* Filter button — default unselected state */
+.filter-button {
+  background-color: var(--surface);
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  .icon,
+  svg {
+    fill: var(--text-muted);
+    color: var(--text-muted);
+
+    use {
+      stroke: var(--text-muted);
+    }
+  }
+}
+
+/* Filter button — ACTIVE / SELECTED state */
+.filter-button.btn-primary-light,
+.filter-button.btn-primary,
+.filter-button.active,
+.filter-button:has(.filter-label),
+.filter-button:has(.count) {
+  background-color: var(--primary-tint) !important;
+  color: var(--primary) !important;
+  border: 1px solid var(--primary-tint) !important;
+  font-weight: 500 !important;
+
+  .icon,
+  svg {
+    fill: var(--primary) !important;
+    color: var(--primary) !important;
+
+    use {
+      stroke: var(--primary) !important;
+    }
+  }
+
+  .filter-label,
+  .badge,
+  .count {
+    background-color: var(--primary) !important;
+    color: var(--text-on-primary) !important;   /* DS: #FFFFFF — was hardcoded hex */
+    border-radius: var(--radius-pill) !important;   /* was hardcoded 999px */
+    padding: 1px 7px !important;
+    font-size: var(--text-xs) !important;            /* DS: 11px — was hardcoded */
+    font-weight: 600 !important;
+    margin-left: 4px !important;
+  }
+}
+
+/* Clear filter button (✕) & sort button */
+.filter-x-button {
+  border-radius: var(--radius-md) !important;
+  border: 1px solid var(--border-color) !important;
+  background-color: var(--surface) !important;
+  color: var(--text-muted) !important;
+}
+
+.sort-selector .btn-group {
+  margin: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+.sort-selector .btn {
+  margin: 0 !important;
+}
+
+.btn:not(.btn-md):not(.btn-lg):not(.btn-xs),
+div#driver-popover-item .driver-popover-footer button:not(.btn-md):not(.btn-lg):not(.btn-xs) {
+  padding: 4px 6px;
+}

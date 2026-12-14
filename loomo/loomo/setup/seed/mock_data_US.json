@@ -1,0 +1,6342 @@
+{
+  "Account Category": [
+    {
+      "account_category_name": "Cedar Ridge Trading",
+      "root_type": "Asset",
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "account_category_name": "Lakeside Trading",
+      "root_type": "Liability",
+      "description": "Lakeside Trading"
+    },
+    {
+      "account_category_name": "Fairview Trading",
+      "root_type": "Income",
+      "description": "Fairview Trading"
+    },
+    {
+      "account_category_name": "Riverton Trading",
+      "root_type": "Expense",
+      "description": "Riverton Trading"
+    },
+    {
+      "account_category_name": "Oakmont Trading",
+      "root_type": "Equity",
+      "description": "Oakmont Trading"
+    },
+    {
+      "account_category_name": "Brookfield Trading",
+      "root_type": "Asset",
+      "description": "Brookfield Trading"
+    },
+    {
+      "account_category_name": "Summit Trading",
+      "root_type": "Liability",
+      "description": "Summit Trading"
+    },
+    {
+      "account_category_name": "Kingsport Trading",
+      "root_type": "Income",
+      "description": "Kingsport Trading"
+    },
+    {
+      "account_category_name": "Redwood Trading",
+      "root_type": "Expense",
+      "description": "Redwood Trading"
+    },
+    {
+      "account_category_name": "Harborview Trading",
+      "root_type": "Equity",
+      "description": "Harborview Trading"
+    },
+    {
+      "account_category_name": "Stonebridge Trading",
+      "root_type": "Asset",
+      "description": "Stonebridge Trading"
+    },
+    {
+      "account_category_name": "Ashford Trading",
+      "root_type": "Liability",
+      "description": "Ashford Trading"
+    },
+    {
+      "account_category_name": "Clearwater Trading",
+      "root_type": "Income",
+      "description": "Clearwater Trading"
+    },
+    {
+      "account_category_name": "Northgate Trading",
+      "root_type": "Expense",
+      "description": "Northgate Trading"
+    },
+    {
+      "account_category_name": "Silverlake Trading",
+      "root_type": "Equity",
+      "description": "Silverlake Trading"
+    },
+    {
+      "account_category_name": "Westbrook Trading",
+      "root_type": "Asset",
+      "description": "Westbrook Trading"
+    }
+  ],
+  "Activity Type": [
+    {
+      "activity_type": "Cedar Ridge Trading",
+      "costing_rate": 39,
+      "billing_rate": 39,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Lakeside Trading",
+      "costing_rate": 49,
+      "billing_rate": 49,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Fairview Trading",
+      "costing_rate": 59,
+      "billing_rate": 59,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Riverton Trading",
+      "costing_rate": 69,
+      "billing_rate": 69,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Oakmont Trading",
+      "costing_rate": 79,
+      "billing_rate": 79,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Brookfield Trading",
+      "costing_rate": 89,
+      "billing_rate": 89,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Summit Trading",
+      "costing_rate": 98,
+      "billing_rate": 98,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Kingsport Trading",
+      "costing_rate": 110,
+      "billing_rate": 110,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Redwood Trading",
+      "costing_rate": 120,
+      "billing_rate": 120,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Harborview Trading",
+      "costing_rate": 130,
+      "billing_rate": 130,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Stonebridge Trading",
+      "costing_rate": 140,
+      "billing_rate": 140,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Ashford Trading",
+      "costing_rate": 150,
+      "billing_rate": 150,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Clearwater Trading",
+      "costing_rate": 160,
+      "billing_rate": 160,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Northgate Trading",
+      "costing_rate": 170,
+      "billing_rate": 170,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Silverlake Trading",
+      "costing_rate": 180,
+      "billing_rate": 180,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Westbrook Trading",
+      "costing_rate": 190,
+      "billing_rate": 190,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Granite Bay Trading",
+      "costing_rate": 200,
+      "billing_rate": 200,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Maplewood Trading",
+      "costing_rate": 210,
+      "billing_rate": 210,
+      "disabled": 0
+    }
+  ],
+  "Asset Shift Factor": [
+    {
+      "shift_name": "Cedar Ridge Trading",
+      "shift_factor": 1.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Lakeside Trading",
+      "shift_factor": 2.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Fairview Trading",
+      "shift_factor": 3.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Riverton Trading",
+      "shift_factor": 4.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Oakmont Trading",
+      "shift_factor": 5.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Brookfield Trading",
+      "shift_factor": 6.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Summit Trading",
+      "shift_factor": 7.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Kingsport Trading",
+      "shift_factor": 8.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Redwood Trading",
+      "shift_factor": 9.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Harborview Trading",
+      "shift_factor": 10.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Stonebridge Trading",
+      "shift_factor": 11.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Ashford Trading",
+      "shift_factor": 12.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Clearwater Trading",
+      "shift_factor": 13.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Northgate Trading",
+      "shift_factor": 14.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Silverlake Trading",
+      "shift_factor": 15.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Westbrook Trading",
+      "shift_factor": 16.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Granite Bay Trading",
+      "shift_factor": 17.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Maplewood Trading",
+      "shift_factor": 18.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Pinehurst Trading",
+      "shift_factor": 19.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Belmont Trading",
+      "shift_factor": 20.0,
+      "default": 0
+    }
+  ],
+  "Bank Account Subtype": [
+    {
+      "account_subtype": "Cedar Ridge Trading"
+    },
+    {
+      "account_subtype": "Lakeside Trading"
+    },
+    {
+      "account_subtype": "Fairview Trading"
+    },
+    {
+      "account_subtype": "Riverton Trading"
+    },
+    {
+      "account_subtype": "Oakmont Trading"
+    },
+    {
+      "account_subtype": "Brookfield Trading"
+    },
+    {
+      "account_subtype": "Summit Trading"
+    },
+    {
+      "account_subtype": "Kingsport Trading"
+    },
+    {
+      "account_subtype": "Redwood Trading"
+    },
+    {
+      "account_subtype": "Harborview Trading"
+    },
+    {
+      "account_subtype": "Stonebridge Trading"
+    },
+    {
+      "account_subtype": "Ashford Trading"
+    },
+    {
+      "account_subtype": "Clearwater Trading"
+    },
+    {
+      "account_subtype": "Northgate Trading"
+    },
+    {
+      "account_subtype": "Silverlake Trading"
+    },
+    {
+      "account_subtype": "Westbrook Trading"
+    }
+  ],
+  "Bank Account Type": [
+    {
+      "account_type": "Cedar Ridge Trading"
+    },
+    {
+      "account_type": "Lakeside Trading"
+    },
+    {
+      "account_type": "Fairview Trading"
+    },
+    {
+      "account_type": "Riverton Trading"
+    },
+    {
+      "account_type": "Oakmont Trading"
+    },
+    {
+      "account_type": "Brookfield Trading"
+    },
+    {
+      "account_type": "Summit Trading"
+    },
+    {
+      "account_type": "Kingsport Trading"
+    },
+    {
+      "account_type": "Redwood Trading"
+    },
+    {
+      "account_type": "Harborview Trading"
+    },
+    {
+      "account_type": "Stonebridge Trading"
+    },
+    {
+      "account_type": "Ashford Trading"
+    },
+    {
+      "account_type": "Clearwater Trading"
+    },
+    {
+      "account_type": "Northgate Trading"
+    },
+    {
+      "account_type": "Silverlake Trading"
+    },
+    {
+      "account_type": "Westbrook Trading"
+    }
+  ],
+  "Branch": [
+    {
+      "branch": "Cedar Ridge Trading"
+    },
+    {
+      "branch": "Lakeside Trading"
+    },
+    {
+      "branch": "Fairview Trading"
+    },
+    {
+      "branch": "Riverton Trading"
+    },
+    {
+      "branch": "Oakmont Trading"
+    },
+    {
+      "branch": "Brookfield Trading"
+    },
+    {
+      "branch": "Summit Trading"
+    },
+    {
+      "branch": "Kingsport Trading"
+    },
+    {
+      "branch": "Redwood Trading"
+    },
+    {
+      "branch": "Harborview Trading"
+    },
+    {
+      "branch": "Stonebridge Trading"
+    },
+    {
+      "branch": "Ashford Trading"
+    },
+    {
+      "branch": "Clearwater Trading"
+    },
+    {
+      "branch": "Northgate Trading"
+    },
+    {
+      "branch": "Silverlake Trading"
+    },
+    {
+      "branch": "Westbrook Trading"
+    },
+    {
+      "branch": "Granite Bay Trading"
+    }
+  ],
+  "Cheque Print Template": [
+    {
+      "bank_name": "Cedar Ridge Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 1.0,
+      "cheque_height": 1.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 1.0,
+      "date_dist_from_left_edge": 1.0,
+      "payer_name_from_top_edge": 1.0,
+      "payer_name_from_left_edge": 1.0,
+      "amt_in_words_from_top_edge": 1.0,
+      "amt_in_words_from_left_edge": 1.0,
+      "amt_in_word_width": 1.0,
+      "amt_in_words_line_spacing": 1.0,
+      "amt_in_figures_from_top_edge": 1.0,
+      "amt_in_figures_from_left_edge": 1.0,
+      "acc_no_dist_from_top_edge": 1.0,
+      "acc_no_dist_from_left_edge": 1.0,
+      "signatory_from_top_edge": 1.0,
+      "signatory_from_left_edge": 1.0
+    },
+    {
+      "bank_name": "Lakeside Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 2.0,
+      "cheque_height": 2.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 2.0,
+      "date_dist_from_left_edge": 2.0,
+      "payer_name_from_top_edge": 2.0,
+      "payer_name_from_left_edge": 2.0,
+      "amt_in_words_from_top_edge": 2.0,
+      "amt_in_words_from_left_edge": 2.0,
+      "amt_in_word_width": 2.0,
+      "amt_in_words_line_spacing": 2.0,
+      "amt_in_figures_from_top_edge": 2.0,
+      "amt_in_figures_from_left_edge": 2.0,
+      "acc_no_dist_from_top_edge": 2.0,
+      "acc_no_dist_from_left_edge": 2.0,
+      "signatory_from_top_edge": 2.0,
+      "signatory_from_left_edge": 2.0
+    },
+    {
+      "bank_name": "Fairview Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 3.0,
+      "cheque_height": 3.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 3.0,
+      "date_dist_from_left_edge": 3.0,
+      "payer_name_from_top_edge": 3.0,
+      "payer_name_from_left_edge": 3.0,
+      "amt_in_words_from_top_edge": 3.0,
+      "amt_in_words_from_left_edge": 3.0,
+      "amt_in_word_width": 3.0,
+      "amt_in_words_line_spacing": 3.0,
+      "amt_in_figures_from_top_edge": 3.0,
+      "amt_in_figures_from_left_edge": 3.0,
+      "acc_no_dist_from_top_edge": 3.0,
+      "acc_no_dist_from_left_edge": 3.0,
+      "signatory_from_top_edge": 3.0,
+      "signatory_from_left_edge": 3.0
+    },
+    {
+      "bank_name": "Riverton Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 4.0,
+      "cheque_height": 4.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 4.0,
+      "date_dist_from_left_edge": 4.0,
+      "payer_name_from_top_edge": 4.0,
+      "payer_name_from_left_edge": 4.0,
+      "amt_in_words_from_top_edge": 4.0,
+      "amt_in_words_from_left_edge": 4.0,
+      "amt_in_word_width": 4.0,
+      "amt_in_words_line_spacing": 4.0,
+      "amt_in_figures_from_top_edge": 4.0,
+      "amt_in_figures_from_left_edge": 4.0,
+      "acc_no_dist_from_top_edge": 4.0,
+      "acc_no_dist_from_left_edge": 4.0,
+      "signatory_from_top_edge": 4.0,
+      "signatory_from_left_edge": 4.0
+    },
+    {
+      "bank_name": "Oakmont Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 5.0,
+      "cheque_height": 5.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 5.0,
+      "date_dist_from_left_edge": 5.0,
+      "payer_name_from_top_edge": 5.0,
+      "payer_name_from_left_edge": 5.0,
+      "amt_in_words_from_top_edge": 5.0,
+      "amt_in_words_from_left_edge": 5.0,
+      "amt_in_word_width": 5.0,
+      "amt_in_words_line_spacing": 5.0,
+      "amt_in_figures_from_top_edge": 5.0,
+      "amt_in_figures_from_left_edge": 5.0,
+      "acc_no_dist_from_top_edge": 5.0,
+      "acc_no_dist_from_left_edge": 5.0,
+      "signatory_from_top_edge": 5.0,
+      "signatory_from_left_edge": 5.0
+    },
+    {
+      "bank_name": "Brookfield Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 6.0,
+      "cheque_height": 6.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 6.0,
+      "date_dist_from_left_edge": 6.0,
+      "payer_name_from_top_edge": 6.0,
+      "payer_name_from_left_edge": 6.0,
+      "amt_in_words_from_top_edge": 6.0,
+      "amt_in_words_from_left_edge": 6.0,
+      "amt_in_word_width": 6.0,
+      "amt_in_words_line_spacing": 6.0,
+      "amt_in_figures_from_top_edge": 6.0,
+      "amt_in_figures_from_left_edge": 6.0,
+      "acc_no_dist_from_top_edge": 6.0,
+      "acc_no_dist_from_left_edge": 6.0,
+      "signatory_from_top_edge": 6.0,
+      "signatory_from_left_edge": 6.0
+    },
+    {
+      "bank_name": "Summit Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 7.0,
+      "cheque_height": 7.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 7.0,
+      "date_dist_from_left_edge": 7.0,
+      "payer_name_from_top_edge": 7.0,
+      "payer_name_from_left_edge": 7.0,
+      "amt_in_words_from_top_edge": 7.0,
+      "amt_in_words_from_left_edge": 7.0,
+      "amt_in_word_width": 7.0,
+      "amt_in_words_line_spacing": 7.0,
+      "amt_in_figures_from_top_edge": 7.0,
+      "amt_in_figures_from_left_edge": 7.0,
+      "acc_no_dist_from_top_edge": 7.0,
+      "acc_no_dist_from_left_edge": 7.0,
+      "signatory_from_top_edge": 7.0,
+      "signatory_from_left_edge": 7.0
+    },
+    {
+      "bank_name": "Kingsport Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 8.0,
+      "cheque_height": 8.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 8.0,
+      "date_dist_from_left_edge": 8.0,
+      "payer_name_from_top_edge": 8.0,
+      "payer_name_from_left_edge": 8.0,
+      "amt_in_words_from_top_edge": 8.0,
+      "amt_in_words_from_left_edge": 8.0,
+      "amt_in_word_width": 8.0,
+      "amt_in_words_line_spacing": 8.0,
+      "amt_in_figures_from_top_edge": 8.0,
+      "amt_in_figures_from_left_edge": 8.0,
+      "acc_no_dist_from_top_edge": 8.0,
+      "acc_no_dist_from_left_edge": 8.0,
+      "signatory_from_top_edge": 8.0,
+      "signatory_from_left_edge": 8.0
+    },
+    {
+      "bank_name": "Redwood Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 9.0,
+      "cheque_height": 9.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 9.0,
+      "date_dist_from_left_edge": 9.0,
+      "payer_name_from_top_edge": 9.0,
+      "payer_name_from_left_edge": 9.0,
+      "amt_in_words_from_top_edge": 9.0,
+      "amt_in_words_from_left_edge": 9.0,
+      "amt_in_word_width": 9.0,
+      "amt_in_words_line_spacing": 9.0,
+      "amt_in_figures_from_top_edge": 9.0,
+      "amt_in_figures_from_left_edge": 9.0,
+      "acc_no_dist_from_top_edge": 9.0,
+      "acc_no_dist_from_left_edge": 9.0,
+      "signatory_from_top_edge": 9.0,
+      "signatory_from_left_edge": 9.0
+    },
+    {
+      "bank_name": "Harborview Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 10.0,
+      "cheque_height": 10.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 10.0,
+      "date_dist_from_left_edge": 10.0,
+      "payer_name_from_top_edge": 10.0,
+      "payer_name_from_left_edge": 10.0,
+      "amt_in_words_from_top_edge": 10.0,
+      "amt_in_words_from_left_edge": 10.0,
+      "amt_in_word_width": 10.0,
+      "amt_in_words_line_spacing": 10.0,
+      "amt_in_figures_from_top_edge": 10.0,
+      "amt_in_figures_from_left_edge": 10.0,
+      "acc_no_dist_from_top_edge": 10.0,
+      "acc_no_dist_from_left_edge": 10.0,
+      "signatory_from_top_edge": 10.0,
+      "signatory_from_left_edge": 10.0
+    },
+    {
+      "bank_name": "Stonebridge Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 11.0,
+      "cheque_height": 11.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 11.0,
+      "date_dist_from_left_edge": 11.0,
+      "payer_name_from_top_edge": 11.0,
+      "payer_name_from_left_edge": 11.0,
+      "amt_in_words_from_top_edge": 11.0,
+      "amt_in_words_from_left_edge": 11.0,
+      "amt_in_word_width": 11.0,
+      "amt_in_words_line_spacing": 11.0,
+      "amt_in_figures_from_top_edge": 11.0,
+      "amt_in_figures_from_left_edge": 11.0,
+      "acc_no_dist_from_top_edge": 11.0,
+      "acc_no_dist_from_left_edge": 11.0,
+      "signatory_from_top_edge": 11.0,
+      "signatory_from_left_edge": 11.0
+    },
+    {
+      "bank_name": "Ashford Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 12.0,
+      "cheque_height": 12.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 12.0,
+      "date_dist_from_left_edge": 12.0,
+      "payer_name_from_top_edge": 12.0,
+      "payer_name_from_left_edge": 12.0,
+      "amt_in_words_from_top_edge": 12.0,
+      "amt_in_words_from_left_edge": 12.0,
+      "amt_in_word_width": 12.0,
+      "amt_in_words_line_spacing": 12.0,
+      "amt_in_figures_from_top_edge": 12.0,
+      "amt_in_figures_from_left_edge": 12.0,
+      "acc_no_dist_from_top_edge": 12.0,
+      "acc_no_dist_from_left_edge": 12.0,
+      "signatory_from_top_edge": 12.0,
+      "signatory_from_left_edge": 12.0
+    },
+    {
+      "bank_name": "Clearwater Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 13.0,
+      "cheque_height": 13.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 13.0,
+      "date_dist_from_left_edge": 13.0,
+      "payer_name_from_top_edge": 13.0,
+      "payer_name_from_left_edge": 13.0,
+      "amt_in_words_from_top_edge": 13.0,
+      "amt_in_words_from_left_edge": 13.0,
+      "amt_in_word_width": 13.0,
+      "amt_in_words_line_spacing": 13.0,
+      "amt_in_figures_from_top_edge": 13.0,
+      "amt_in_figures_from_left_edge": 13.0,
+      "acc_no_dist_from_top_edge": 13.0,
+      "acc_no_dist_from_left_edge": 13.0,
+      "signatory_from_top_edge": 13.0,
+      "signatory_from_left_edge": 13.0
+    },
+    {
+      "bank_name": "Northgate Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 14.0,
+      "cheque_height": 14.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 14.0,
+      "date_dist_from_left_edge": 14.0,
+      "payer_name_from_top_edge": 14.0,
+      "payer_name_from_left_edge": 14.0,
+      "amt_in_words_from_top_edge": 14.0,
+      "amt_in_words_from_left_edge": 14.0,
+      "amt_in_word_width": 14.0,
+      "amt_in_words_line_spacing": 14.0,
+      "amt_in_figures_from_top_edge": 14.0,
+      "amt_in_figures_from_left_edge": 14.0,
+      "acc_no_dist_from_top_edge": 14.0,
+      "acc_no_dist_from_left_edge": 14.0,
+      "signatory_from_top_edge": 14.0,
+      "signatory_from_left_edge": 14.0
+    },
+    {
+      "bank_name": "Silverlake Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 15.0,
+      "cheque_height": 15.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 15.0,
+      "date_dist_from_left_edge": 15.0,
+      "payer_name_from_top_edge": 15.0,
+      "payer_name_from_left_edge": 15.0,
+      "amt_in_words_from_top_edge": 15.0,
+      "amt_in_words_from_left_edge": 15.0,
+      "amt_in_word_width": 15.0,
+      "amt_in_words_line_spacing": 15.0,
+      "amt_in_figures_from_top_edge": 15.0,
+      "amt_in_figures_from_left_edge": 15.0,
+      "acc_no_dist_from_top_edge": 15.0,
+      "acc_no_dist_from_left_edge": 15.0,
+      "signatory_from_top_edge": 15.0,
+      "signatory_from_left_edge": 15.0
+    },
+    {
+      "bank_name": "Westbrook Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 16.0,
+      "cheque_height": 16.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 16.0,
+      "date_dist_from_left_edge": 16.0,
+      "payer_name_from_top_edge": 16.0,
+      "payer_name_from_left_edge": 16.0,
+      "amt_in_words_from_top_edge": 16.0,
+      "amt_in_words_from_left_edge": 16.0,
+      "amt_in_word_width": 16.0,
+      "amt_in_words_line_spacing": 16.0,
+      "amt_in_figures_from_top_edge": 16.0,
+      "amt_in_figures_from_left_edge": 16.0,
+      "acc_no_dist_from_top_edge": 16.0,
+      "acc_no_dist_from_left_edge": 16.0,
+      "signatory_from_top_edge": 16.0,
+      "signatory_from_left_edge": 16.0
+    },
+    {
+      "bank_name": "Granite Bay Trading",
+      "cheque_size": "Regular",
+      "cheque_width": 17.0,
+      "cheque_height": 17.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 17.0,
+      "date_dist_from_left_edge": 17.0,
+      "payer_name_from_top_edge": 17.0,
+      "payer_name_from_left_edge": 17.0,
+      "amt_in_words_from_top_edge": 17.0,
+      "amt_in_words_from_left_edge": 17.0,
+      "amt_in_word_width": 17.0,
+      "amt_in_words_line_spacing": 17.0,
+      "amt_in_figures_from_top_edge": 17.0,
+      "amt_in_figures_from_left_edge": 17.0,
+      "acc_no_dist_from_top_edge": 17.0,
+      "acc_no_dist_from_left_edge": 17.0,
+      "signatory_from_top_edge": 17.0,
+      "signatory_from_left_edge": 17.0
+    }
+  ],
+  "Color": [
+    {
+      "color": "#4F46E5",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Lakeside Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Fairview Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Riverton Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Oakmont Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Brookfield Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Summit Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Kingsport Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Redwood Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Harborview Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Stonebridge Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Ashford Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Clearwater Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Northgate Trading"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Silverlake Trading"
+    }
+  ],
+  "Competitor": [
+    {
+      "competitor_name": "Cedar Ridge Trading",
+      "website": "https://demo01.example.com"
+    },
+    {
+      "competitor_name": "Lakeside Trading",
+      "website": "https://demo02.example.com"
+    },
+    {
+      "competitor_name": "Fairview Trading",
+      "website": "https://demo03.example.com"
+    },
+    {
+      "competitor_name": "Riverton Trading",
+      "website": "https://demo04.example.com"
+    },
+    {
+      "competitor_name": "Oakmont Trading",
+      "website": "https://demo05.example.com"
+    },
+    {
+      "competitor_name": "Brookfield Trading",
+      "website": "https://demo06.example.com"
+    },
+    {
+      "competitor_name": "Summit Trading",
+      "website": "https://demo07.example.com"
+    },
+    {
+      "competitor_name": "Kingsport Trading",
+      "website": "https://demo08.example.com"
+    },
+    {
+      "competitor_name": "Redwood Trading",
+      "website": "https://demo09.example.com"
+    },
+    {
+      "competitor_name": "Harborview Trading",
+      "website": "https://demo10.example.com"
+    },
+    {
+      "competitor_name": "Stonebridge Trading",
+      "website": "https://demo11.example.com"
+    },
+    {
+      "competitor_name": "Ashford Trading",
+      "website": "https://demo12.example.com"
+    },
+    {
+      "competitor_name": "Clearwater Trading",
+      "website": "https://demo13.example.com"
+    },
+    {
+      "competitor_name": "Northgate Trading",
+      "website": "https://demo14.example.com"
+    },
+    {
+      "competitor_name": "Silverlake Trading",
+      "website": "https://demo15.example.com"
+    },
+    {
+      "competitor_name": "Westbrook Trading",
+      "website": "https://demo16.example.com"
+    }
+  ],
+  "Currency": [
+    {
+      "currency_name": "Cedar Ridge Trading",
+      "enabled": 0,
+      "fraction": "Cedar Ridge Trading",
+      "fraction_units": 1,
+      "smallest_currency_fraction_value": 39,
+      "symbol": "CRTR",
+      "symbol_on_right": 0,
+      "number_format": "#,###.##"
+    },
+    {
+      "currency_name": "Lakeside Trading",
+      "enabled": 0,
+      "fraction": "Lakeside Trading",
+      "fraction_units": 2,
+      "smallest_currency_fraction_value": 49,
+      "symbol": "LTR",
+      "symbol_on_right": 0,
+      "number_format": "#.###,##"
+    },
+    {
+      "currency_name": "Fairview Trading",
+      "enabled": 0,
+      "fraction": "Fairview Trading",
+      "fraction_units": 3,
+      "smallest_currency_fraction_value": 59,
+      "symbol": "FTR",
+      "symbol_on_right": 0,
+      "number_format": "# ###.##"
+    },
+    {
+      "currency_name": "Riverton Trading",
+      "enabled": 0,
+      "fraction": "Riverton Trading",
+      "fraction_units": 4,
+      "smallest_currency_fraction_value": 69,
+      "symbol": "RTR",
+      "symbol_on_right": 0,
+      "number_format": "# ###,##"
+    },
+    {
+      "currency_name": "Oakmont Trading",
+      "enabled": 0,
+      "fraction": "Oakmont Trading",
+      "fraction_units": 5,
+      "smallest_currency_fraction_value": 79,
+      "symbol": "OTR",
+      "symbol_on_right": 0,
+      "number_format": "#'###.##"
+    },
+    {
+      "currency_name": "Brookfield Trading",
+      "enabled": 0,
+      "fraction": "Brookfield Trading",
+      "fraction_units": 6,
+      "smallest_currency_fraction_value": 89,
+      "symbol": "BTR",
+      "symbol_on_right": 0,
+      "number_format": "#, ###.##"
+    },
+    {
+      "currency_name": "Summit Trading",
+      "enabled": 0,
+      "fraction": "Summit Trading",
+      "fraction_units": 7,
+      "smallest_currency_fraction_value": 98,
+      "symbol": "STR",
+      "symbol_on_right": 0,
+      "number_format": "#,##,###.##"
+    },
+    {
+      "currency_name": "Kingsport Trading",
+      "enabled": 0,
+      "fraction": "Kingsport Trading",
+      "fraction_units": 8,
+      "smallest_currency_fraction_value": 110,
+      "symbol": "KTR",
+      "symbol_on_right": 0,
+      "number_format": "#,###.###"
+    },
+    {
+      "currency_name": "Redwood Trading",
+      "enabled": 0,
+      "fraction": "Redwood Trading",
+      "fraction_units": 9,
+      "smallest_currency_fraction_value": 120,
+      "symbol": "RTR",
+      "symbol_on_right": 0,
+      "number_format": "#.###"
+    },
+    {
+      "currency_name": "Harborview Trading",
+      "enabled": 0,
+      "fraction": "Harborview Trading",
+      "fraction_units": 10,
+      "smallest_currency_fraction_value": 130,
+      "symbol": "HTR",
+      "symbol_on_right": 0,
+      "number_format": "#,###"
+    },
+    {
+      "currency_name": "Stonebridge Trading",
+      "enabled": 0,
+      "fraction": "Stonebridge Trading",
+      "fraction_units": 11,
+      "smallest_currency_fraction_value": 140,
+      "symbol": "STR",
+      "symbol_on_right": 0,
+      "number_format": "#,###.##"
+    },
+    {
+      "currency_name": "Ashford Trading",
+      "enabled": 0,
+      "fraction": "Ashford Trading",
+      "fraction_units": 12,
+      "smallest_currency_fraction_value": 150,
+      "symbol": "ATR",
+      "symbol_on_right": 0,
+      "number_format": "#.###,##"
+    },
+    {
+      "currency_name": "Clearwater Trading",
+      "enabled": 0,
+      "fraction": "Clearwater Trading",
+      "fraction_units": 13,
+      "smallest_currency_fraction_value": 160,
+      "symbol": "CTR",
+      "symbol_on_right": 0,
+      "number_format": "# ###.##"
+    },
+    {
+      "currency_name": "Northgate Trading",
+      "enabled": 0,
+      "fraction": "Northgate Trading",
+      "fraction_units": 14,
+      "smallest_currency_fraction_value": 170,
+      "symbol": "NTR",
+      "symbol_on_right": 0,
+      "number_format": "# ###,##"
+    },
+    {
+      "currency_name": "Silverlake Trading",
+      "enabled": 0,
+      "fraction": "Silverlake Trading",
+      "fraction_units": 15,
+      "smallest_currency_fraction_value": 180,
+      "symbol": "STR",
+      "symbol_on_right": 0,
+      "number_format": "#'###.##"
+    },
+    {
+      "currency_name": "Westbrook Trading",
+      "enabled": 0,
+      "fraction": "Westbrook Trading",
+      "fraction_units": 16,
+      "smallest_currency_fraction_value": 190,
+      "symbol": "WTR",
+      "symbol_on_right": 0,
+      "number_format": "#, ###.##"
+    },
+    {
+      "currency_name": "Granite Bay Trading",
+      "enabled": 0,
+      "fraction": "Granite Bay Trading",
+      "fraction_units": 17,
+      "smallest_currency_fraction_value": 200,
+      "symbol": "GBTR",
+      "symbol_on_right": 0,
+      "number_format": "#,##,###.##"
+    }
+  ],
+  "Customs Tariff Number": [
+    {
+      "tariff_number": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "tariff_number": "Lakeside Trading",
+      "description": "Lakeside Trading"
+    },
+    {
+      "tariff_number": "Fairview Trading",
+      "description": "Fairview Trading"
+    },
+    {
+      "tariff_number": "Riverton Trading",
+      "description": "Riverton Trading"
+    },
+    {
+      "tariff_number": "Oakmont Trading",
+      "description": "Oakmont Trading"
+    },
+    {
+      "tariff_number": "Brookfield Trading",
+      "description": "Brookfield Trading"
+    },
+    {
+      "tariff_number": "Summit Trading",
+      "description": "Summit Trading"
+    },
+    {
+      "tariff_number": "Kingsport Trading",
+      "description": "Kingsport Trading"
+    },
+    {
+      "tariff_number": "Redwood Trading",
+      "description": "Redwood Trading"
+    },
+    {
+      "tariff_number": "Harborview Trading",
+      "description": "Harborview Trading"
+    }
+  ],
+  "Department": [
+    {
+      "department_name": "Cedar Ridge Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Cedar Ridge Trading"
+    },
+    {
+      "department_name": "Lakeside Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Lakeside Trading"
+    },
+    {
+      "department_name": "Fairview Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Fairview Trading"
+    },
+    {
+      "department_name": "Riverton Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Riverton Trading"
+    },
+    {
+      "department_name": "Oakmont Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Oakmont Trading"
+    },
+    {
+      "department_name": "Brookfield Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Brookfield Trading"
+    },
+    {
+      "department_name": "Summit Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Summit Trading"
+    },
+    {
+      "department_name": "Kingsport Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Kingsport Trading"
+    },
+    {
+      "department_name": "Redwood Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Redwood Trading"
+    },
+    {
+      "department_name": "Harborview Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Harborview Trading"
+    },
+    {
+      "department_name": "Stonebridge Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Stonebridge Trading"
+    },
+    {
+      "department_name": "Ashford Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Ashford Trading"
+    },
+    {
+      "department_name": "Clearwater Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Clearwater Trading"
+    },
+    {
+      "department_name": "Northgate Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Northgate Trading"
+    },
+    {
+      "department_name": "Silverlake Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Silverlake Trading"
+    },
+    {
+      "department_name": "Westbrook Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Westbrook Trading"
+    },
+    {
+      "department_name": "Granite Bay Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Granite Bay Trading"
+    },
+    {
+      "department_name": "Maplewood Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Maplewood Trading"
+    },
+    {
+      "department_name": "Pinehurst Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Pinehurst Trading"
+    },
+    {
+      "department_name": "Belmont Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Belmont Trading"
+    }
+  ],
+  "Designation": [
+    {
+      "designation_name": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "designation_name": "Lakeside Trading",
+      "description": "Lakeside Trading"
+    },
+    {
+      "designation_name": "Fairview Trading",
+      "description": "Fairview Trading"
+    },
+    {
+      "designation_name": "Riverton Trading",
+      "description": "Riverton Trading"
+    },
+    {
+      "designation_name": "Oakmont Trading",
+      "description": "Oakmont Trading"
+    },
+    {
+      "designation_name": "Brookfield Trading",
+      "description": "Brookfield Trading"
+    },
+    {
+      "designation_name": "Summit Trading",
+      "description": "Summit Trading"
+    },
+    {
+      "designation_name": "Kingsport Trading",
+      "description": "Kingsport Trading"
+    },
+    {
+      "designation_name": "Redwood Trading",
+      "description": "Redwood Trading"
+    },
+    {
+      "designation_name": "Harborview Trading",
+      "description": "Harborview Trading"
+    },
+    {
+      "designation_name": "Stonebridge Trading",
+      "description": "Stonebridge Trading"
+    },
+    {
+      "designation_name": "Ashford Trading",
+      "description": "Ashford Trading"
+    },
+    {
+      "designation_name": "Clearwater Trading",
+      "description": "Clearwater Trading"
+    },
+    {
+      "designation_name": "Northgate Trading",
+      "description": "Northgate Trading"
+    },
+    {
+      "designation_name": "Silverlake Trading",
+      "description": "Silverlake Trading"
+    },
+    {
+      "designation_name": "Westbrook Trading",
+      "description": "Westbrook Trading"
+    },
+    {
+      "designation_name": "Granite Bay Trading",
+      "description": "Granite Bay Trading"
+    },
+    {
+      "designation_name": "Maplewood Trading",
+      "description": "Maplewood Trading"
+    }
+  ],
+  "Discussion Topic": [
+    {
+      "title": "Cedar Ridge Trading"
+    },
+    {
+      "title": "Lakeside Trading"
+    },
+    {
+      "title": "Fairview Trading"
+    },
+    {
+      "title": "Riverton Trading"
+    },
+    {
+      "title": "Oakmont Trading"
+    },
+    {
+      "title": "Brookfield Trading"
+    },
+    {
+      "title": "Summit Trading"
+    },
+    {
+      "title": "Kingsport Trading"
+    },
+    {
+      "title": "Redwood Trading"
+    },
+    {
+      "title": "Harborview Trading"
+    },
+    {
+      "title": "Stonebridge Trading"
+    },
+    {
+      "title": "Ashford Trading"
+    },
+    {
+      "title": "Clearwater Trading"
+    },
+    {
+      "title": "Northgate Trading"
+    },
+    {
+      "title": "Silverlake Trading"
+    },
+    {
+      "title": "Westbrook Trading"
+    },
+    {
+      "title": "Granite Bay Trading"
+    },
+    {
+      "title": "Maplewood Trading"
+    }
+  ],
+  "Downtime Entry": [
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "stop_reason": "Excessive machine set up time",
+      "remarks": "Cedar Ridge Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "stop_reason": "Unplanned machine maintenance",
+      "remarks": "Lakeside Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "stop_reason": "On-machine press checks",
+      "remarks": "Fairview Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine operator errors",
+      "remarks": "Riverton Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine malfunction",
+      "remarks": "Oakmont Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "stop_reason": "Electricity down",
+      "remarks": "Brookfield Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "stop_reason": "Other",
+      "remarks": "Summit Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "stop_reason": "Excessive machine set up time",
+      "remarks": "Kingsport Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "stop_reason": "Unplanned machine maintenance",
+      "remarks": "Redwood Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "stop_reason": "On-machine press checks",
+      "remarks": "Harborview Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine operator errors",
+      "remarks": "Stonebridge Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine malfunction",
+      "remarks": "Ashford Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "stop_reason": "Electricity down",
+      "remarks": "Clearwater Trading"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "stop_reason": "Other",
+      "remarks": "Northgate Trading"
+    }
+  ],
+  "Finance Book": [
+    {
+      "finance_book_name": "Cedar Ridge Trading"
+    },
+    {
+      "finance_book_name": "Lakeside Trading"
+    },
+    {
+      "finance_book_name": "Fairview Trading"
+    },
+    {
+      "finance_book_name": "Riverton Trading"
+    },
+    {
+      "finance_book_name": "Oakmont Trading"
+    },
+    {
+      "finance_book_name": "Brookfield Trading"
+    },
+    {
+      "finance_book_name": "Summit Trading"
+    },
+    {
+      "finance_book_name": "Kingsport Trading"
+    },
+    {
+      "finance_book_name": "Redwood Trading"
+    },
+    {
+      "finance_book_name": "Harborview Trading"
+    },
+    {
+      "finance_book_name": "Stonebridge Trading"
+    },
+    {
+      "finance_book_name": "Ashford Trading"
+    },
+    {
+      "finance_book_name": "Clearwater Trading"
+    },
+    {
+      "finance_book_name": "Northgate Trading"
+    },
+    {
+      "finance_book_name": "Silverlake Trading"
+    },
+    {
+      "finance_book_name": "Westbrook Trading"
+    },
+    {
+      "finance_book_name": "Granite Bay Trading"
+    },
+    {
+      "finance_book_name": "Maplewood Trading"
+    }
+  ],
+  "Help Article": [
+    {
+      "title": "Cedar Ridge Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Cedar Ridge Trading",
+      "level": "Beginner",
+      "content": "Cedar Ridge Trading",
+      "route": "Cedar Ridge Trading"
+    },
+    {
+      "title": "Lakeside Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Lakeside Trading",
+      "level": "Intermediate",
+      "content": "Lakeside Trading",
+      "route": "Lakeside Trading"
+    },
+    {
+      "title": "Fairview Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Fairview Trading",
+      "level": "Expert",
+      "content": "Fairview Trading",
+      "route": "Fairview Trading"
+    },
+    {
+      "title": "Riverton Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Riverton Trading",
+      "level": "Beginner",
+      "content": "Riverton Trading",
+      "route": "Riverton Trading"
+    },
+    {
+      "title": "Oakmont Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Oakmont Trading",
+      "level": "Intermediate",
+      "content": "Oakmont Trading",
+      "route": "Oakmont Trading"
+    },
+    {
+      "title": "Brookfield Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Brookfield Trading",
+      "level": "Expert",
+      "content": "Brookfield Trading",
+      "route": "Brookfield Trading"
+    },
+    {
+      "title": "Summit Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Summit Trading",
+      "level": "Beginner",
+      "content": "Summit Trading",
+      "route": "Summit Trading"
+    },
+    {
+      "title": "Kingsport Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Kingsport Trading",
+      "level": "Intermediate",
+      "content": "Kingsport Trading",
+      "route": "Kingsport Trading"
+    },
+    {
+      "title": "Redwood Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Redwood Trading",
+      "level": "Expert",
+      "content": "Redwood Trading",
+      "route": "Redwood Trading"
+    },
+    {
+      "title": "Harborview Trading",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Harborview Trading",
+      "level": "Beginner",
+      "content": "Harborview Trading",
+      "route": "Harborview Trading"
+    }
+  ],
+  "Help Category": [
+    {
+      "category_name": "Cedar Ridge Trading",
+      "category_description": "Cedar Ridge Trading",
+      "published": 0,
+      "route": "Cedar Ridge Trading"
+    },
+    {
+      "category_name": "Lakeside Trading",
+      "category_description": "Lakeside Trading",
+      "published": 0,
+      "route": "Lakeside Trading"
+    },
+    {
+      "category_name": "Fairview Trading",
+      "category_description": "Fairview Trading",
+      "published": 0,
+      "route": "Fairview Trading"
+    },
+    {
+      "category_name": "Riverton Trading",
+      "category_description": "Riverton Trading",
+      "published": 0,
+      "route": "Riverton Trading"
+    },
+    {
+      "category_name": "Oakmont Trading",
+      "category_description": "Oakmont Trading",
+      "published": 0,
+      "route": "Oakmont Trading"
+    },
+    {
+      "category_name": "Brookfield Trading",
+      "category_description": "Brookfield Trading",
+      "published": 0,
+      "route": "Brookfield Trading"
+    },
+    {
+      "category_name": "Summit Trading",
+      "category_description": "Summit Trading",
+      "published": 0,
+      "route": "Summit Trading"
+    },
+    {
+      "category_name": "Kingsport Trading",
+      "category_description": "Kingsport Trading",
+      "published": 0,
+      "route": "Kingsport Trading"
+    },
+    {
+      "category_name": "Redwood Trading",
+      "category_description": "Redwood Trading",
+      "published": 0,
+      "route": "Redwood Trading"
+    },
+    {
+      "category_name": "Harborview Trading",
+      "category_description": "Harborview Trading",
+      "published": 0,
+      "route": "Harborview Trading"
+    },
+    {
+      "category_name": "Stonebridge Trading",
+      "category_description": "Stonebridge Trading",
+      "published": 0,
+      "route": "Stonebridge Trading"
+    }
+  ],
+  "Incoterm": [
+    {
+      "code": "CRT",
+      "title": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "code": "LTR",
+      "title": "Lakeside Trading",
+      "description": "Lakeside Trading"
+    },
+    {
+      "code": "FTR",
+      "title": "Fairview Trading",
+      "description": "Fairview Trading"
+    },
+    {
+      "code": "RTR",
+      "title": "Riverton Trading",
+      "description": "Riverton Trading"
+    },
+    {
+      "code": "OTR",
+      "title": "Oakmont Trading",
+      "description": "Oakmont Trading"
+    },
+    {
+      "code": "BTR",
+      "title": "Brookfield Trading",
+      "description": "Brookfield Trading"
+    },
+    {
+      "code": "STR",
+      "title": "Summit Trading",
+      "description": "Summit Trading"
+    },
+    {
+      "code": "KTR",
+      "title": "Kingsport Trading",
+      "description": "Kingsport Trading"
+    },
+    {
+      "code": "HTR",
+      "title": "Harborview Trading",
+      "description": "Harborview Trading"
+    },
+    {
+      "code": "ATR",
+      "title": "Ashford Trading",
+      "description": "Ashford Trading"
+    },
+    {
+      "code": "CTR",
+      "title": "Clearwater Trading",
+      "description": "Clearwater Trading"
+    },
+    {
+      "code": "NTR",
+      "title": "Northgate Trading",
+      "description": "Northgate Trading"
+    },
+    {
+      "code": "WTR",
+      "title": "Westbrook Trading",
+      "description": "Westbrook Trading"
+    },
+    {
+      "code": "GBT",
+      "title": "Granite Bay Trading",
+      "description": "Granite Bay Trading"
+    },
+    {
+      "code": "MTR",
+      "title": "Maplewood Trading",
+      "description": "Maplewood Trading"
+    }
+  ],
+  "Industry Type": [
+    {
+      "industry": "Cedar Ridge Trading"
+    },
+    {
+      "industry": "Lakeside Trading"
+    },
+    {
+      "industry": "Fairview Trading"
+    },
+    {
+      "industry": "Riverton Trading"
+    },
+    {
+      "industry": "Oakmont Trading"
+    },
+    {
+      "industry": "Brookfield Trading"
+    },
+    {
+      "industry": "Summit Trading"
+    },
+    {
+      "industry": "Kingsport Trading"
+    },
+    {
+      "industry": "Redwood Trading"
+    },
+    {
+      "industry": "Harborview Trading"
+    },
+    {
+      "industry": "Stonebridge Trading"
+    },
+    {
+      "industry": "Ashford Trading"
+    },
+    {
+      "industry": "Clearwater Trading"
+    },
+    {
+      "industry": "Northgate Trading"
+    },
+    {
+      "industry": "Silverlake Trading"
+    },
+    {
+      "industry": "Westbrook Trading"
+    },
+    {
+      "industry": "Granite Bay Trading"
+    }
+  ],
+  "Issue": [
+    {
+      "subject": "Cedar Ridge Trading",
+      "status": "Open",
+      "description": "Cedar Ridge Trading",
+      "first_responded_on": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Cedar Ridge Trading"
+    },
+    {
+      "subject": "Lakeside Trading",
+      "status": "Open",
+      "description": "Lakeside Trading",
+      "first_responded_on": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Lakeside Trading"
+    },
+    {
+      "subject": "Fairview Trading",
+      "status": "Open",
+      "description": "Fairview Trading",
+      "first_responded_on": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Fairview Trading"
+    },
+    {
+      "subject": "Riverton Trading",
+      "status": "Open",
+      "description": "Riverton Trading",
+      "first_responded_on": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Riverton Trading"
+    },
+    {
+      "subject": "Oakmont Trading",
+      "status": "Open",
+      "description": "Oakmont Trading",
+      "first_responded_on": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Oakmont Trading"
+    },
+    {
+      "subject": "Brookfield Trading",
+      "status": "Open",
+      "description": "Brookfield Trading",
+      "first_responded_on": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Brookfield Trading"
+    },
+    {
+      "subject": "Summit Trading",
+      "status": "Open",
+      "description": "Summit Trading",
+      "first_responded_on": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Summit Trading"
+    },
+    {
+      "subject": "Kingsport Trading",
+      "status": "Open",
+      "description": "Kingsport Trading",
+      "first_responded_on": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Kingsport Trading"
+    },
+    {
+      "subject": "Redwood Trading",
+      "status": "Open",
+      "description": "Redwood Trading",
+      "first_responded_on": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Redwood Trading"
+    },
+    {
+      "subject": "Harborview Trading",
+      "status": "Open",
+      "description": "Harborview Trading",
+      "first_responded_on": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Harborview Trading"
+    },
+    {
+      "subject": "Stonebridge Trading",
+      "status": "Open",
+      "description": "Stonebridge Trading",
+      "first_responded_on": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Stonebridge Trading"
+    },
+    {
+      "subject": "Ashford Trading",
+      "status": "Open",
+      "description": "Ashford Trading",
+      "first_responded_on": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Ashford Trading"
+    },
+    {
+      "subject": "Clearwater Trading",
+      "status": "Open",
+      "description": "Clearwater Trading",
+      "first_responded_on": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Clearwater Trading"
+    },
+    {
+      "subject": "Northgate Trading",
+      "status": "Open",
+      "description": "Northgate Trading",
+      "first_responded_on": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Northgate Trading"
+    }
+  ],
+  "Issue Priority": [
+    {
+      "description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "description": "Harborview Trading",
+      "name": "Harborview Trading"
+    }
+  ],
+  "Issue Type": [
+    {
+      "description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "description": "Harborview Trading",
+      "name": "Harborview Trading"
+    },
+    {
+      "description": "Stonebridge Trading",
+      "name": "Stonebridge Trading"
+    },
+    {
+      "description": "Ashford Trading",
+      "name": "Ashford Trading"
+    },
+    {
+      "description": "Clearwater Trading",
+      "name": "Clearwater Trading"
+    }
+  ],
+  "Item Lead Time": [
+    {
+      "shift_time_in_hours": 1,
+      "no_of_workstations": 1,
+      "no_of_shift": 1,
+      "total_workstation_time": 1,
+      "manufacturing_time_in_mins": 1,
+      "no_of_units_produced": 1,
+      "daily_yield": 1.0,
+      "capacity_per_day": 1,
+      "purchase_time": 1,
+      "buffer_time": 1,
+      "item_code": {
+        "__link__": "Item"
+      }
+    }
+  ],
+  "Location": [
+    {
+      "location_name": "Cedar Ridge Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 1.0,
+      "longitude": 1.0
+    },
+    {
+      "location_name": "Lakeside Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 2.0,
+      "longitude": 2.0
+    },
+    {
+      "location_name": "Fairview Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 3.0,
+      "longitude": 3.0
+    },
+    {
+      "location_name": "Riverton Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 4.0,
+      "longitude": 4.0
+    },
+    {
+      "location_name": "Oakmont Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 5.0,
+      "longitude": 5.0
+    },
+    {
+      "location_name": "Brookfield Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 6.0,
+      "longitude": 6.0
+    },
+    {
+      "location_name": "Summit Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 7.0,
+      "longitude": 7.0
+    },
+    {
+      "location_name": "Kingsport Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 8.0,
+      "longitude": 8.0
+    },
+    {
+      "location_name": "Redwood Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 9.0,
+      "longitude": 9.0
+    },
+    {
+      "location_name": "Harborview Trading",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 10.0,
+      "longitude": 10.0
+    }
+  ],
+  "Manufacturer": [
+    {
+      "short_name": "CRTR",
+      "full_name": "Alice Anderson",
+      "website": "https://demo01.example.com",
+      "notes": "Cedar Ridge Trading"
+    },
+    {
+      "short_name": "LTR",
+      "full_name": "Alice Bennett",
+      "website": "https://demo02.example.com",
+      "notes": "Lakeside Trading"
+    },
+    {
+      "short_name": "FTR",
+      "full_name": "Alice Carter",
+      "website": "https://demo03.example.com",
+      "notes": "Fairview Trading"
+    },
+    {
+      "short_name": "RTR",
+      "full_name": "Alice Dawson",
+      "website": "https://demo04.example.com",
+      "notes": "Riverton Trading"
+    },
+    {
+      "short_name": "OTR",
+      "full_name": "Alice Ellis",
+      "website": "https://demo05.example.com",
+      "notes": "Oakmont Trading"
+    },
+    {
+      "short_name": "BTR",
+      "full_name": "Alice Foster",
+      "website": "https://demo06.example.com",
+      "notes": "Brookfield Trading"
+    },
+    {
+      "short_name": "STR",
+      "full_name": "Alice Grant",
+      "website": "https://demo07.example.com",
+      "notes": "Summit Trading"
+    },
+    {
+      "short_name": "KTR",
+      "full_name": "Alice Harper",
+      "website": "https://demo08.example.com",
+      "notes": "Kingsport Trading"
+    },
+    {
+      "short_name": "HTR",
+      "full_name": "Alice Jenkins",
+      "website": "https://demo10.example.com",
+      "notes": "Harborview Trading"
+    },
+    {
+      "short_name": "ATR",
+      "full_name": "Brian Bennett",
+      "website": "https://demo12.example.com",
+      "notes": "Ashford Trading"
+    },
+    {
+      "short_name": "CTR",
+      "full_name": "Brian Carter",
+      "website": "https://demo13.example.com",
+      "notes": "Clearwater Trading"
+    },
+    {
+      "short_name": "NTR",
+      "full_name": "Brian Dawson",
+      "website": "https://demo14.example.com",
+      "notes": "Northgate Trading"
+    },
+    {
+      "short_name": "WTR",
+      "full_name": "Brian Foster",
+      "website": "https://demo16.example.com",
+      "notes": "Westbrook Trading"
+    },
+    {
+      "short_name": "GBTR",
+      "full_name": "Brian Grant",
+      "website": "https://demo17.example.com",
+      "notes": "Granite Bay Trading"
+    }
+  ],
+  "Market Segment": [
+    {
+      "market_segment": "Cedar Ridge Trading"
+    },
+    {
+      "market_segment": "Lakeside Trading"
+    },
+    {
+      "market_segment": "Fairview Trading"
+    },
+    {
+      "market_segment": "Riverton Trading"
+    },
+    {
+      "market_segment": "Oakmont Trading"
+    },
+    {
+      "market_segment": "Brookfield Trading"
+    },
+    {
+      "market_segment": "Summit Trading"
+    },
+    {
+      "market_segment": "Kingsport Trading"
+    },
+    {
+      "market_segment": "Redwood Trading"
+    },
+    {
+      "market_segment": "Harborview Trading"
+    },
+    {
+      "market_segment": "Stonebridge Trading"
+    },
+    {
+      "market_segment": "Ashford Trading"
+    },
+    {
+      "market_segment": "Clearwater Trading"
+    }
+  ],
+  "Non Conformance": [
+    {
+      "subject": "Cedar Ridge Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Cedar Ridge Trading",
+      "corrective_action": "Cedar Ridge Trading",
+      "preventive_action": "Cedar Ridge Trading"
+    },
+    {
+      "subject": "Lakeside Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Lakeside Trading",
+      "corrective_action": "Lakeside Trading",
+      "preventive_action": "Lakeside Trading"
+    },
+    {
+      "subject": "Fairview Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Fairview Trading",
+      "corrective_action": "Fairview Trading",
+      "preventive_action": "Fairview Trading"
+    },
+    {
+      "subject": "Riverton Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Riverton Trading",
+      "corrective_action": "Riverton Trading",
+      "preventive_action": "Riverton Trading"
+    },
+    {
+      "subject": "Oakmont Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Oakmont Trading",
+      "corrective_action": "Oakmont Trading",
+      "preventive_action": "Oakmont Trading"
+    },
+    {
+      "subject": "Brookfield Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Brookfield Trading",
+      "corrective_action": "Brookfield Trading",
+      "preventive_action": "Brookfield Trading"
+    },
+    {
+      "subject": "Summit Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Summit Trading",
+      "corrective_action": "Summit Trading",
+      "preventive_action": "Summit Trading"
+    },
+    {
+      "subject": "Kingsport Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Kingsport Trading",
+      "corrective_action": "Kingsport Trading",
+      "preventive_action": "Kingsport Trading"
+    },
+    {
+      "subject": "Redwood Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Redwood Trading",
+      "corrective_action": "Redwood Trading",
+      "preventive_action": "Redwood Trading"
+    },
+    {
+      "subject": "Harborview Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Harborview Trading",
+      "corrective_action": "Harborview Trading",
+      "preventive_action": "Harborview Trading"
+    },
+    {
+      "subject": "Stonebridge Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Stonebridge Trading",
+      "corrective_action": "Stonebridge Trading",
+      "preventive_action": "Stonebridge Trading"
+    },
+    {
+      "subject": "Ashford Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Ashford Trading",
+      "corrective_action": "Ashford Trading",
+      "preventive_action": "Ashford Trading"
+    },
+    {
+      "subject": "Clearwater Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Clearwater Trading",
+      "corrective_action": "Clearwater Trading",
+      "preventive_action": "Clearwater Trading"
+    },
+    {
+      "subject": "Northgate Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Northgate Trading",
+      "corrective_action": "Northgate Trading",
+      "preventive_action": "Northgate Trading"
+    },
+    {
+      "subject": "Silverlake Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Silverlake Trading",
+      "corrective_action": "Silverlake Trading",
+      "preventive_action": "Silverlake Trading"
+    },
+    {
+      "subject": "Westbrook Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Westbrook Trading",
+      "corrective_action": "Westbrook Trading",
+      "preventive_action": "Westbrook Trading"
+    },
+    {
+      "subject": "Granite Bay Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Granite Bay Trading",
+      "corrective_action": "Granite Bay Trading",
+      "preventive_action": "Granite Bay Trading"
+    },
+    {
+      "subject": "Maplewood Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Maplewood Trading",
+      "corrective_action": "Maplewood Trading",
+      "preventive_action": "Maplewood Trading"
+    },
+    {
+      "subject": "Pinehurst Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Pinehurst Trading",
+      "corrective_action": "Pinehurst Trading",
+      "preventive_action": "Pinehurst Trading"
+    },
+    {
+      "subject": "Belmont Trading",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Belmont Trading",
+      "corrective_action": "Belmont Trading",
+      "preventive_action": "Belmont Trading"
+    }
+  ],
+  "Onboarding Step": [
+    {
+      "title": "Cedar Ridge Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Cedar Ridge Trading",
+      "intro_video_url": "https://demo01.example.com",
+      "action": "Create Entry",
+      "action_label": "Cedar Ridge Trading",
+      "route_options": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "title": "Lakeside Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Lakeside Trading",
+      "intro_video_url": "https://demo02.example.com",
+      "action": "Update Settings",
+      "action_label": "Lakeside Trading",
+      "route_options": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "title": "Fairview Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Fairview Trading",
+      "intro_video_url": "https://demo03.example.com",
+      "action": "Show Form Tour",
+      "action_label": "Fairview Trading",
+      "route_options": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "title": "Riverton Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Riverton Trading",
+      "intro_video_url": "https://demo04.example.com",
+      "action": "View Report",
+      "action_label": "Riverton Trading",
+      "route_options": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "title": "Oakmont Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Oakmont Trading",
+      "intro_video_url": "https://demo05.example.com",
+      "action": "Go to Page",
+      "action_label": "Oakmont Trading",
+      "route_options": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "title": "Brookfield Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Brookfield Trading",
+      "intro_video_url": "https://demo06.example.com",
+      "action": "View Docs",
+      "action_label": "Brookfield Trading",
+      "route_options": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "title": "Summit Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Summit Trading",
+      "intro_video_url": "https://demo07.example.com",
+      "action": "Create Entry",
+      "action_label": "Summit Trading",
+      "route_options": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "title": "Kingsport Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Kingsport Trading",
+      "intro_video_url": "https://demo08.example.com",
+      "action": "Update Settings",
+      "action_label": "Kingsport Trading",
+      "route_options": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "title": "Redwood Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Redwood Trading",
+      "intro_video_url": "https://demo09.example.com",
+      "action": "Show Form Tour",
+      "action_label": "Redwood Trading",
+      "route_options": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "title": "Harborview Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Harborview Trading",
+      "intro_video_url": "https://demo10.example.com",
+      "action": "View Report",
+      "action_label": "Harborview Trading",
+      "route_options": "Harborview Trading",
+      "name": "Harborview Trading"
+    },
+    {
+      "title": "Stonebridge Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Stonebridge Trading",
+      "intro_video_url": "https://demo11.example.com",
+      "action": "Go to Page",
+      "action_label": "Stonebridge Trading",
+      "route_options": "Stonebridge Trading",
+      "name": "Stonebridge Trading"
+    },
+    {
+      "title": "Ashford Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Ashford Trading",
+      "intro_video_url": "https://demo12.example.com",
+      "action": "View Docs",
+      "action_label": "Ashford Trading",
+      "route_options": "Ashford Trading",
+      "name": "Ashford Trading"
+    },
+    {
+      "title": "Clearwater Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Clearwater Trading",
+      "intro_video_url": "https://demo13.example.com",
+      "action": "Create Entry",
+      "action_label": "Clearwater Trading",
+      "route_options": "Clearwater Trading",
+      "name": "Clearwater Trading"
+    },
+    {
+      "title": "Northgate Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Northgate Trading",
+      "intro_video_url": "https://demo14.example.com",
+      "action": "Update Settings",
+      "action_label": "Northgate Trading",
+      "route_options": "Northgate Trading",
+      "name": "Northgate Trading"
+    },
+    {
+      "title": "Silverlake Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Silverlake Trading",
+      "intro_video_url": "https://demo15.example.com",
+      "action": "Show Form Tour",
+      "action_label": "Silverlake Trading",
+      "route_options": "Silverlake Trading",
+      "name": "Silverlake Trading"
+    },
+    {
+      "title": "Westbrook Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Westbrook Trading",
+      "intro_video_url": "https://demo16.example.com",
+      "action": "View Report",
+      "action_label": "Westbrook Trading",
+      "route_options": "Westbrook Trading",
+      "name": "Westbrook Trading"
+    },
+    {
+      "title": "Granite Bay Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Granite Bay Trading",
+      "intro_video_url": "https://demo17.example.com",
+      "action": "Go to Page",
+      "action_label": "Granite Bay Trading",
+      "route_options": "Granite Bay Trading",
+      "name": "Granite Bay Trading"
+    },
+    {
+      "title": "Maplewood Trading",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Maplewood Trading",
+      "intro_video_url": "https://demo18.example.com",
+      "action": "View Docs",
+      "action_label": "Maplewood Trading",
+      "route_options": "Maplewood Trading",
+      "name": "Maplewood Trading"
+    }
+  ],
+  "Opportunity Lost Reason": [
+    {
+      "lost_reason": "Cedar Ridge Trading"
+    },
+    {
+      "lost_reason": "Lakeside Trading"
+    },
+    {
+      "lost_reason": "Fairview Trading"
+    },
+    {
+      "lost_reason": "Riverton Trading"
+    },
+    {
+      "lost_reason": "Oakmont Trading"
+    },
+    {
+      "lost_reason": "Brookfield Trading"
+    },
+    {
+      "lost_reason": "Summit Trading"
+    },
+    {
+      "lost_reason": "Kingsport Trading"
+    },
+    {
+      "lost_reason": "Redwood Trading"
+    },
+    {
+      "lost_reason": "Harborview Trading"
+    },
+    {
+      "lost_reason": "Stonebridge Trading"
+    }
+  ],
+  "Opportunity Type": [
+    {
+      "description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "description": "Harborview Trading",
+      "name": "Harborview Trading"
+    },
+    {
+      "description": "Stonebridge Trading",
+      "name": "Stonebridge Trading"
+    },
+    {
+      "description": "Ashford Trading",
+      "name": "Ashford Trading"
+    }
+  ],
+  "Payment Term": [
+    {
+      "payment_term_name": "Cedar Ridge Trading",
+      "invoice_portion": 1.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 1.0,
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "payment_term_name": "Lakeside Trading",
+      "invoice_portion": 2.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 2.0,
+      "description": "Lakeside Trading"
+    },
+    {
+      "payment_term_name": "Fairview Trading",
+      "invoice_portion": 3.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 3.0,
+      "description": "Fairview Trading"
+    },
+    {
+      "payment_term_name": "Riverton Trading",
+      "invoice_portion": 4.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 4.0,
+      "description": "Riverton Trading"
+    },
+    {
+      "payment_term_name": "Oakmont Trading",
+      "invoice_portion": 5.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 5.0,
+      "description": "Oakmont Trading"
+    },
+    {
+      "payment_term_name": "Brookfield Trading",
+      "invoice_portion": 6.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 6.0,
+      "description": "Brookfield Trading"
+    },
+    {
+      "payment_term_name": "Summit Trading",
+      "invoice_portion": 7.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 7.0,
+      "description": "Summit Trading"
+    },
+    {
+      "payment_term_name": "Kingsport Trading",
+      "invoice_portion": 8.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 8.0,
+      "description": "Kingsport Trading"
+    },
+    {
+      "payment_term_name": "Redwood Trading",
+      "invoice_portion": 9.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 9.0,
+      "description": "Redwood Trading"
+    },
+    {
+      "payment_term_name": "Harborview Trading",
+      "invoice_portion": 10.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 10.0,
+      "description": "Harborview Trading"
+    },
+    {
+      "payment_term_name": "Stonebridge Trading",
+      "invoice_portion": 11.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 11.0,
+      "description": "Stonebridge Trading"
+    },
+    {
+      "payment_term_name": "Ashford Trading",
+      "invoice_portion": 12.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 12.0,
+      "description": "Ashford Trading"
+    },
+    {
+      "payment_term_name": "Clearwater Trading",
+      "invoice_portion": 13.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 13.0,
+      "description": "Clearwater Trading"
+    },
+    {
+      "payment_term_name": "Northgate Trading",
+      "invoice_portion": 14.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 14.0,
+      "description": "Northgate Trading"
+    },
+    {
+      "payment_term_name": "Silverlake Trading",
+      "invoice_portion": 15.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 15.0,
+      "description": "Silverlake Trading"
+    },
+    {
+      "payment_term_name": "Westbrook Trading",
+      "invoice_portion": 16.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 16.0,
+      "description": "Westbrook Trading"
+    },
+    {
+      "payment_term_name": "Granite Bay Trading",
+      "invoice_portion": 17.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 17.0,
+      "description": "Granite Bay Trading"
+    },
+    {
+      "payment_term_name": "Maplewood Trading",
+      "invoice_portion": 18.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 18.0,
+      "description": "Maplewood Trading"
+    }
+  ],
+  "Plant Floor": [
+    {
+      "floor_name": "Cedar Ridge Trading"
+    },
+    {
+      "floor_name": "Lakeside Trading"
+    },
+    {
+      "floor_name": "Fairview Trading"
+    },
+    {
+      "floor_name": "Riverton Trading"
+    },
+    {
+      "floor_name": "Oakmont Trading"
+    },
+    {
+      "floor_name": "Brookfield Trading"
+    },
+    {
+      "floor_name": "Summit Trading"
+    },
+    {
+      "floor_name": "Kingsport Trading"
+    },
+    {
+      "floor_name": "Redwood Trading"
+    },
+    {
+      "floor_name": "Harborview Trading"
+    },
+    {
+      "floor_name": "Stonebridge Trading"
+    }
+  ],
+  "Process Deferred Accounting": [
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 3,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 6,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 9,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 12,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 15,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 18,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 21,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 24,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 27,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 30,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -33,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 33,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 33,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -36,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 36,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 36,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -39,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 39,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 39,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -42,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 42,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 42,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -45,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 45,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 45,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -48,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 48,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 48,
+        "t": "Date"
+      }
+    }
+  ],
+  "Project Type": [
+    {
+      "project_type": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "project_type": "Lakeside Trading",
+      "description": "Lakeside Trading"
+    },
+    {
+      "project_type": "Fairview Trading",
+      "description": "Fairview Trading"
+    },
+    {
+      "project_type": "Riverton Trading",
+      "description": "Riverton Trading"
+    },
+    {
+      "project_type": "Oakmont Trading",
+      "description": "Oakmont Trading"
+    },
+    {
+      "project_type": "Brookfield Trading",
+      "description": "Brookfield Trading"
+    },
+    {
+      "project_type": "Summit Trading",
+      "description": "Summit Trading"
+    },
+    {
+      "project_type": "Kingsport Trading",
+      "description": "Kingsport Trading"
+    },
+    {
+      "project_type": "Redwood Trading",
+      "description": "Redwood Trading"
+    },
+    {
+      "project_type": "Harborview Trading",
+      "description": "Harborview Trading"
+    }
+  ],
+  "Quality Inspection Parameter": [
+    {
+      "parameter": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "parameter": "Lakeside Trading",
+      "description": "Lakeside Trading"
+    },
+    {
+      "parameter": "Fairview Trading",
+      "description": "Fairview Trading"
+    },
+    {
+      "parameter": "Riverton Trading",
+      "description": "Riverton Trading"
+    },
+    {
+      "parameter": "Oakmont Trading",
+      "description": "Oakmont Trading"
+    },
+    {
+      "parameter": "Brookfield Trading",
+      "description": "Brookfield Trading"
+    },
+    {
+      "parameter": "Summit Trading",
+      "description": "Summit Trading"
+    },
+    {
+      "parameter": "Kingsport Trading",
+      "description": "Kingsport Trading"
+    },
+    {
+      "parameter": "Redwood Trading",
+      "description": "Redwood Trading"
+    },
+    {
+      "parameter": "Harborview Trading",
+      "description": "Harborview Trading"
+    },
+    {
+      "parameter": "Stonebridge Trading",
+      "description": "Stonebridge Trading"
+    },
+    {
+      "parameter": "Ashford Trading",
+      "description": "Ashford Trading"
+    },
+    {
+      "parameter": "Clearwater Trading",
+      "description": "Clearwater Trading"
+    },
+    {
+      "parameter": "Northgate Trading",
+      "description": "Northgate Trading"
+    },
+    {
+      "parameter": "Silverlake Trading",
+      "description": "Silverlake Trading"
+    },
+    {
+      "parameter": "Westbrook Trading",
+      "description": "Westbrook Trading"
+    },
+    {
+      "parameter": "Granite Bay Trading",
+      "description": "Granite Bay Trading"
+    }
+  ],
+  "Quality Inspection Parameter Group": [
+    {
+      "group_name": "Cedar Ridge Trading"
+    },
+    {
+      "group_name": "Lakeside Trading"
+    },
+    {
+      "group_name": "Fairview Trading"
+    },
+    {
+      "group_name": "Riverton Trading"
+    },
+    {
+      "group_name": "Oakmont Trading"
+    },
+    {
+      "group_name": "Brookfield Trading"
+    },
+    {
+      "group_name": "Summit Trading"
+    },
+    {
+      "group_name": "Kingsport Trading"
+    },
+    {
+      "group_name": "Redwood Trading"
+    },
+    {
+      "group_name": "Harborview Trading"
+    },
+    {
+      "group_name": "Stonebridge Trading"
+    },
+    {
+      "group_name": "Ashford Trading"
+    },
+    {
+      "group_name": "Clearwater Trading"
+    }
+  ],
+  "Quotation Lost Reason": [
+    {
+      "order_lost_reason": "Cedar Ridge Trading"
+    },
+    {
+      "order_lost_reason": "Lakeside Trading"
+    },
+    {
+      "order_lost_reason": "Fairview Trading"
+    },
+    {
+      "order_lost_reason": "Riverton Trading"
+    },
+    {
+      "order_lost_reason": "Oakmont Trading"
+    },
+    {
+      "order_lost_reason": "Brookfield Trading"
+    },
+    {
+      "order_lost_reason": "Summit Trading"
+    },
+    {
+      "order_lost_reason": "Kingsport Trading"
+    },
+    {
+      "order_lost_reason": "Redwood Trading"
+    },
+    {
+      "order_lost_reason": "Harborview Trading"
+    },
+    {
+      "order_lost_reason": "Stonebridge Trading"
+    },
+    {
+      "order_lost_reason": "Ashford Trading"
+    },
+    {
+      "order_lost_reason": "Clearwater Trading"
+    },
+    {
+      "order_lost_reason": "Northgate Trading"
+    },
+    {
+      "order_lost_reason": "Silverlake Trading"
+    }
+  ],
+  "Sales Partner Type": [
+    {
+      "sales_partner_type": "Cedar Ridge Trading"
+    },
+    {
+      "sales_partner_type": "Lakeside Trading"
+    },
+    {
+      "sales_partner_type": "Fairview Trading"
+    },
+    {
+      "sales_partner_type": "Riverton Trading"
+    },
+    {
+      "sales_partner_type": "Oakmont Trading"
+    },
+    {
+      "sales_partner_type": "Brookfield Trading"
+    },
+    {
+      "sales_partner_type": "Summit Trading"
+    },
+    {
+      "sales_partner_type": "Kingsport Trading"
+    },
+    {
+      "sales_partner_type": "Redwood Trading"
+    },
+    {
+      "sales_partner_type": "Harborview Trading"
+    },
+    {
+      "sales_partner_type": "Stonebridge Trading"
+    },
+    {
+      "sales_partner_type": "Ashford Trading"
+    }
+  ],
+  "Sales Stage": [
+    {
+      "stage_name": "Cedar Ridge Trading"
+    },
+    {
+      "stage_name": "Lakeside Trading"
+    },
+    {
+      "stage_name": "Fairview Trading"
+    },
+    {
+      "stage_name": "Riverton Trading"
+    },
+    {
+      "stage_name": "Oakmont Trading"
+    },
+    {
+      "stage_name": "Brookfield Trading"
+    },
+    {
+      "stage_name": "Summit Trading"
+    },
+    {
+      "stage_name": "Kingsport Trading"
+    },
+    {
+      "stage_name": "Redwood Trading"
+    },
+    {
+      "stage_name": "Harborview Trading"
+    },
+    {
+      "stage_name": "Stonebridge Trading"
+    },
+    {
+      "stage_name": "Ashford Trading"
+    }
+  ],
+  "Share Type": [
+    {
+      "title": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "title": "Lakeside Trading",
+      "description": "Lakeside Trading"
+    },
+    {
+      "title": "Fairview Trading",
+      "description": "Fairview Trading"
+    },
+    {
+      "title": "Riverton Trading",
+      "description": "Riverton Trading"
+    },
+    {
+      "title": "Oakmont Trading",
+      "description": "Oakmont Trading"
+    },
+    {
+      "title": "Brookfield Trading",
+      "description": "Brookfield Trading"
+    },
+    {
+      "title": "Summit Trading",
+      "description": "Summit Trading"
+    },
+    {
+      "title": "Kingsport Trading",
+      "description": "Kingsport Trading"
+    },
+    {
+      "title": "Redwood Trading",
+      "description": "Redwood Trading"
+    },
+    {
+      "title": "Harborview Trading",
+      "description": "Harborview Trading"
+    },
+    {
+      "title": "Stonebridge Trading",
+      "description": "Stonebridge Trading"
+    },
+    {
+      "title": "Ashford Trading",
+      "description": "Ashford Trading"
+    },
+    {
+      "title": "Clearwater Trading",
+      "description": "Clearwater Trading"
+    }
+  ],
+  "Shipment Parcel Template": [
+    {
+      "parcel_template_name": "Cedar Ridge Trading",
+      "length": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "weight": 1.0
+    },
+    {
+      "parcel_template_name": "Lakeside Trading",
+      "length": 2.0,
+      "width": 2.0,
+      "height": 2.0,
+      "weight": 2.0
+    },
+    {
+      "parcel_template_name": "Fairview Trading",
+      "length": 3.0,
+      "width": 3.0,
+      "height": 3.0,
+      "weight": 3.0
+    },
+    {
+      "parcel_template_name": "Riverton Trading",
+      "length": 4.0,
+      "width": 4.0,
+      "height": 4.0,
+      "weight": 4.0
+    },
+    {
+      "parcel_template_name": "Oakmont Trading",
+      "length": 5.0,
+      "width": 5.0,
+      "height": 5.0,
+      "weight": 5.0
+    },
+    {
+      "parcel_template_name": "Brookfield Trading",
+      "length": 6.0,
+      "width": 6.0,
+      "height": 6.0,
+      "weight": 6.0
+    },
+    {
+      "parcel_template_name": "Summit Trading",
+      "length": 7.0,
+      "width": 7.0,
+      "height": 7.0,
+      "weight": 7.0
+    },
+    {
+      "parcel_template_name": "Kingsport Trading",
+      "length": 8.0,
+      "width": 8.0,
+      "height": 8.0,
+      "weight": 8.0
+    },
+    {
+      "parcel_template_name": "Redwood Trading",
+      "length": 9.0,
+      "width": 9.0,
+      "height": 9.0,
+      "weight": 9.0
+    },
+    {
+      "parcel_template_name": "Harborview Trading",
+      "length": 10.0,
+      "width": 10.0,
+      "height": 10.0,
+      "weight": 10.0
+    },
+    {
+      "parcel_template_name": "Stonebridge Trading",
+      "length": 11.0,
+      "width": 11.0,
+      "height": 11.0,
+      "weight": 11.0
+    },
+    {
+      "parcel_template_name": "Ashford Trading",
+      "length": 12.0,
+      "width": 12.0,
+      "height": 12.0,
+      "weight": 12.0
+    },
+    {
+      "parcel_template_name": "Clearwater Trading",
+      "length": 13.0,
+      "width": 13.0,
+      "height": 13.0,
+      "weight": 13.0
+    },
+    {
+      "parcel_template_name": "Northgate Trading",
+      "length": 14.0,
+      "width": 14.0,
+      "height": 14.0,
+      "weight": 14.0
+    },
+    {
+      "parcel_template_name": "Silverlake Trading",
+      "length": 15.0,
+      "width": 15.0,
+      "height": 15.0,
+      "weight": 15.0
+    },
+    {
+      "parcel_template_name": "Westbrook Trading",
+      "length": 16.0,
+      "width": 16.0,
+      "height": 16.0,
+      "weight": 16.0
+    },
+    {
+      "parcel_template_name": "Granite Bay Trading",
+      "length": 17.0,
+      "width": 17.0,
+      "height": 17.0,
+      "weight": 17.0
+    },
+    {
+      "parcel_template_name": "Maplewood Trading",
+      "length": 18.0,
+      "width": 18.0,
+      "height": 18.0,
+      "weight": 18.0
+    },
+    {
+      "parcel_template_name": "Pinehurst Trading",
+      "length": 19.0,
+      "width": 19.0,
+      "height": 19.0,
+      "weight": 19.0
+    },
+    {
+      "parcel_template_name": "Belmont Trading",
+      "length": 20.0,
+      "width": 20.0,
+      "height": 20.0,
+      "weight": 20.0
+    }
+  ],
+  "Stock Entry Type": [
+    {
+      "purpose": "Material Issue",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Lakeside Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Fairview Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Riverton Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Oakmont Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Brookfield Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Summit Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Kingsport Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Redwood Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Harborview Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Stonebridge Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Ashford Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Clearwater Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Northgate Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Silverlake Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Westbrook Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Granite Bay Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Maplewood Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Pinehurst Trading"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Belmont Trading"
+    }
+  ],
+  "Subscription Plan": [
+    {
+      "plan_name": "Cedar Ridge Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 1,
+      "product_price_id": "Cedar Ridge Trading"
+    },
+    {
+      "plan_name": "Lakeside Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 2,
+      "product_price_id": "Lakeside Trading"
+    },
+    {
+      "plan_name": "Fairview Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 3,
+      "product_price_id": "Fairview Trading"
+    },
+    {
+      "plan_name": "Riverton Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 4,
+      "product_price_id": "Riverton Trading"
+    },
+    {
+      "plan_name": "Oakmont Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 5,
+      "product_price_id": "Oakmont Trading"
+    },
+    {
+      "plan_name": "Brookfield Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 6,
+      "product_price_id": "Brookfield Trading"
+    },
+    {
+      "plan_name": "Summit Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 7,
+      "product_price_id": "Summit Trading"
+    },
+    {
+      "plan_name": "Kingsport Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 8,
+      "product_price_id": "Kingsport Trading"
+    },
+    {
+      "plan_name": "Redwood Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 9,
+      "product_price_id": "Redwood Trading"
+    },
+    {
+      "plan_name": "Harborview Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 10,
+      "product_price_id": "Harborview Trading"
+    },
+    {
+      "plan_name": "Stonebridge Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 11,
+      "product_price_id": "Stonebridge Trading"
+    },
+    {
+      "plan_name": "Ashford Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 12,
+      "product_price_id": "Ashford Trading"
+    },
+    {
+      "plan_name": "Clearwater Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 13,
+      "product_price_id": "Clearwater Trading"
+    },
+    {
+      "plan_name": "Northgate Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 14,
+      "product_price_id": "Northgate Trading"
+    },
+    {
+      "plan_name": "Silverlake Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 15,
+      "product_price_id": "Silverlake Trading"
+    },
+    {
+      "plan_name": "Westbrook Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 16,
+      "product_price_id": "Westbrook Trading"
+    },
+    {
+      "plan_name": "Granite Bay Trading",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 17,
+      "product_price_id": "Granite Bay Trading"
+    }
+  ],
+  "Supplier Scorecard Standing": [
+    {
+      "standing_name": "Cedar Ridge Trading",
+      "standing_color": "Blue",
+      "min_grade": 1.0,
+      "max_grade": 1.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Lakeside Trading",
+      "standing_color": "Purple",
+      "min_grade": 2.0,
+      "max_grade": 2.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Fairview Trading",
+      "standing_color": "Green",
+      "min_grade": 3.0,
+      "max_grade": 3.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Riverton Trading",
+      "standing_color": "Yellow",
+      "min_grade": 4.0,
+      "max_grade": 4.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Oakmont Trading",
+      "standing_color": "Orange",
+      "min_grade": 5.0,
+      "max_grade": 5.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Brookfield Trading",
+      "standing_color": "Red",
+      "min_grade": 6.0,
+      "max_grade": 6.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Summit Trading",
+      "standing_color": "Blue",
+      "min_grade": 7.0,
+      "max_grade": 7.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Kingsport Trading",
+      "standing_color": "Purple",
+      "min_grade": 8.0,
+      "max_grade": 8.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Redwood Trading",
+      "standing_color": "Green",
+      "min_grade": 9.0,
+      "max_grade": 9.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Harborview Trading",
+      "standing_color": "Yellow",
+      "min_grade": 10.0,
+      "max_grade": 10.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Stonebridge Trading",
+      "standing_color": "Orange",
+      "min_grade": 11.0,
+      "max_grade": 11.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Ashford Trading",
+      "standing_color": "Red",
+      "min_grade": 12.0,
+      "max_grade": 12.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Clearwater Trading",
+      "standing_color": "Blue",
+      "min_grade": 13.0,
+      "max_grade": 13.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Northgate Trading",
+      "standing_color": "Purple",
+      "min_grade": 14.0,
+      "max_grade": 14.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Silverlake Trading",
+      "standing_color": "Green",
+      "min_grade": 15.0,
+      "max_grade": 15.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Westbrook Trading",
+      "standing_color": "Yellow",
+      "min_grade": 16.0,
+      "max_grade": 16.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Granite Bay Trading",
+      "standing_color": "Orange",
+      "min_grade": 17.0,
+      "max_grade": 17.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    }
+  ],
+  "Task Type": [
+    {
+      "weight": 1.0,
+      "description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "weight": 2.0,
+      "description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "weight": 3.0,
+      "description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "weight": 4.0,
+      "description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "weight": 5.0,
+      "description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "weight": 6.0,
+      "description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "weight": 7.0,
+      "description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "weight": 8.0,
+      "description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "weight": 9.0,
+      "description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "weight": 10.0,
+      "description": "Harborview Trading",
+      "name": "Harborview Trading"
+    },
+    {
+      "weight": 11.0,
+      "description": "Stonebridge Trading",
+      "name": "Stonebridge Trading"
+    },
+    {
+      "weight": 12.0,
+      "description": "Ashford Trading",
+      "name": "Ashford Trading"
+    },
+    {
+      "weight": 13.0,
+      "description": "Clearwater Trading",
+      "name": "Clearwater Trading"
+    },
+    {
+      "weight": 14.0,
+      "description": "Northgate Trading",
+      "name": "Northgate Trading"
+    },
+    {
+      "weight": 15.0,
+      "description": "Silverlake Trading",
+      "name": "Silverlake Trading"
+    },
+    {
+      "weight": 16.0,
+      "description": "Westbrook Trading",
+      "name": "Westbrook Trading"
+    }
+  ],
+  "Tax Category": [
+    {
+      "title": "Cedar Ridge Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Lakeside Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Fairview Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Riverton Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Oakmont Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Brookfield Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Summit Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Kingsport Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Redwood Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Harborview Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Stonebridge Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Ashford Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Clearwater Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Northgate Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Silverlake Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Westbrook Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Granite Bay Trading",
+      "disabled": 0
+    },
+    {
+      "title": "Maplewood Trading",
+      "disabled": 0
+    }
+  ],
+  "Tax Withholding Group": [
+    {
+      "group_name": "Cedar Ridge Trading"
+    },
+    {
+      "group_name": "Lakeside Trading"
+    },
+    {
+      "group_name": "Fairview Trading"
+    },
+    {
+      "group_name": "Riverton Trading"
+    },
+    {
+      "group_name": "Oakmont Trading"
+    },
+    {
+      "group_name": "Brookfield Trading"
+    },
+    {
+      "group_name": "Summit Trading"
+    },
+    {
+      "group_name": "Kingsport Trading"
+    },
+    {
+      "group_name": "Redwood Trading"
+    },
+    {
+      "group_name": "Harborview Trading"
+    },
+    {
+      "group_name": "Stonebridge Trading"
+    },
+    {
+      "group_name": "Ashford Trading"
+    },
+    {
+      "group_name": "Clearwater Trading"
+    },
+    {
+      "group_name": "Northgate Trading"
+    },
+    {
+      "group_name": "Silverlake Trading"
+    },
+    {
+      "group_name": "Westbrook Trading"
+    },
+    {
+      "group_name": "Granite Bay Trading"
+    },
+    {
+      "group_name": "Maplewood Trading"
+    }
+  ],
+  "UOM Category": [
+    {
+      "category_name": "Cedar Ridge Trading"
+    },
+    {
+      "category_name": "Lakeside Trading"
+    },
+    {
+      "category_name": "Fairview Trading"
+    },
+    {
+      "category_name": "Riverton Trading"
+    },
+    {
+      "category_name": "Oakmont Trading"
+    },
+    {
+      "category_name": "Brookfield Trading"
+    },
+    {
+      "category_name": "Summit Trading"
+    },
+    {
+      "category_name": "Kingsport Trading"
+    },
+    {
+      "category_name": "Redwood Trading"
+    },
+    {
+      "category_name": "Harborview Trading"
+    },
+    {
+      "category_name": "Stonebridge Trading"
+    },
+    {
+      "category_name": "Ashford Trading"
+    },
+    {
+      "category_name": "Clearwater Trading"
+    }
+  ],
+  "UOM Conversion Factor": [
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 1.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 2.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 3.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 4.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 5.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 6.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 7.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 8.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 9.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 10.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 11.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 12.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 13.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 14.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 15.0
+    }
+  ],
+  "UTM Campaign": [
+    {
+      "slug": "Cedar Ridge Trading",
+      "campaign_description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "slug": "Lakeside Trading",
+      "campaign_description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "slug": "Fairview Trading",
+      "campaign_description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "slug": "Riverton Trading",
+      "campaign_description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "slug": "Oakmont Trading",
+      "campaign_description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "slug": "Brookfield Trading",
+      "campaign_description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "slug": "Summit Trading",
+      "campaign_description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "slug": "Kingsport Trading",
+      "campaign_description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "slug": "Redwood Trading",
+      "campaign_description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "slug": "Harborview Trading",
+      "campaign_description": "Harborview Trading",
+      "name": "Harborview Trading"
+    }
+  ],
+  "UTM Medium": [
+    {
+      "slug": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "slug": "Lakeside Trading",
+      "description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "slug": "Fairview Trading",
+      "description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "slug": "Riverton Trading",
+      "description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "slug": "Oakmont Trading",
+      "description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "slug": "Brookfield Trading",
+      "description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "slug": "Summit Trading",
+      "description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "slug": "Kingsport Trading",
+      "description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "slug": "Redwood Trading",
+      "description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "slug": "Harborview Trading",
+      "description": "Harborview Trading",
+      "name": "Harborview Trading"
+    },
+    {
+      "slug": "Stonebridge Trading",
+      "description": "Stonebridge Trading",
+      "name": "Stonebridge Trading"
+    },
+    {
+      "slug": "Ashford Trading",
+      "description": "Ashford Trading",
+      "name": "Ashford Trading"
+    },
+    {
+      "slug": "Clearwater Trading",
+      "description": "Clearwater Trading",
+      "name": "Clearwater Trading"
+    },
+    {
+      "slug": "Northgate Trading",
+      "description": "Northgate Trading",
+      "name": "Northgate Trading"
+    },
+    {
+      "slug": "Silverlake Trading",
+      "description": "Silverlake Trading",
+      "name": "Silverlake Trading"
+    },
+    {
+      "slug": "Westbrook Trading",
+      "description": "Westbrook Trading",
+      "name": "Westbrook Trading"
+    },
+    {
+      "slug": "Granite Bay Trading",
+      "description": "Granite Bay Trading",
+      "name": "Granite Bay Trading"
+    }
+  ],
+  "UTM Source": [
+    {
+      "slug": "Cedar Ridge Trading",
+      "description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "slug": "Lakeside Trading",
+      "description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "slug": "Fairview Trading",
+      "description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "slug": "Riverton Trading",
+      "description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "slug": "Oakmont Trading",
+      "description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "slug": "Brookfield Trading",
+      "description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "slug": "Summit Trading",
+      "description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "slug": "Kingsport Trading",
+      "description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "slug": "Redwood Trading",
+      "description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "slug": "Harborview Trading",
+      "description": "Harborview Trading",
+      "name": "Harborview Trading"
+    },
+    {
+      "slug": "Stonebridge Trading",
+      "description": "Stonebridge Trading",
+      "name": "Stonebridge Trading"
+    }
+  ],
+  "Vehicle": [
+    {
+      "license_plate": "Cedar Ridge Trading",
+      "make": "Cedar Ridge Trading",
+      "model": "Cedar Ridge Trading",
+      "last_odometer": 1,
+      "acquisition_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "location": "Cedar Ridge Trading",
+      "chassis_no": "Cedar Ridge Trading",
+      "vehicle_value": 39,
+      "insurance_company": "Cedar Ridge Trading",
+      "policy_no": "Cedar Ridge Trading",
+      "start_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "fuel_type": "Petrol",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "color": "Cedar Ridge Trading",
+      "wheels": 1,
+      "doors": 1
+    },
+    {
+      "license_plate": "Lakeside Trading",
+      "make": "Lakeside Trading",
+      "model": "Lakeside Trading",
+      "last_odometer": 2,
+      "acquisition_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "location": "Lakeside Trading",
+      "chassis_no": "Lakeside Trading",
+      "vehicle_value": 49,
+      "insurance_company": "Lakeside Trading",
+      "policy_no": "Lakeside Trading",
+      "start_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "fuel_type": "Diesel",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "color": "Lakeside Trading",
+      "wheels": 2,
+      "doors": 2
+    },
+    {
+      "license_plate": "Fairview Trading",
+      "make": "Fairview Trading",
+      "model": "Fairview Trading",
+      "last_odometer": 3,
+      "acquisition_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "location": "Fairview Trading",
+      "chassis_no": "Fairview Trading",
+      "vehicle_value": 59,
+      "insurance_company": "Fairview Trading",
+      "policy_no": "Fairview Trading",
+      "start_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "fuel_type": "Natural Gas",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "color": "Fairview Trading",
+      "wheels": 3,
+      "doors": 3
+    },
+    {
+      "license_plate": "Riverton Trading",
+      "make": "Riverton Trading",
+      "model": "Riverton Trading",
+      "last_odometer": 4,
+      "acquisition_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "location": "Riverton Trading",
+      "chassis_no": "Riverton Trading",
+      "vehicle_value": 69,
+      "insurance_company": "Riverton Trading",
+      "policy_no": "Riverton Trading",
+      "start_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "fuel_type": "Electric",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "color": "Riverton Trading",
+      "wheels": 4,
+      "doors": 4
+    },
+    {
+      "license_plate": "Oakmont Trading",
+      "make": "Oakmont Trading",
+      "model": "Oakmont Trading",
+      "last_odometer": 5,
+      "acquisition_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "location": "Oakmont Trading",
+      "chassis_no": "Oakmont Trading",
+      "vehicle_value": 79,
+      "insurance_company": "Oakmont Trading",
+      "policy_no": "Oakmont Trading",
+      "start_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "fuel_type": "Petrol",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "color": "Oakmont Trading",
+      "wheels": 5,
+      "doors": 5
+    },
+    {
+      "license_plate": "Brookfield Trading",
+      "make": "Brookfield Trading",
+      "model": "Brookfield Trading",
+      "last_odometer": 6,
+      "acquisition_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "location": "Brookfield Trading",
+      "chassis_no": "Brookfield Trading",
+      "vehicle_value": 89,
+      "insurance_company": "Brookfield Trading",
+      "policy_no": "Brookfield Trading",
+      "start_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "fuel_type": "Diesel",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "color": "Brookfield Trading",
+      "wheels": 6,
+      "doors": 6
+    },
+    {
+      "license_plate": "Summit Trading",
+      "make": "Summit Trading",
+      "model": "Summit Trading",
+      "last_odometer": 7,
+      "acquisition_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "location": "Summit Trading",
+      "chassis_no": "Summit Trading",
+      "vehicle_value": 98,
+      "insurance_company": "Summit Trading",
+      "policy_no": "Summit Trading",
+      "start_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "fuel_type": "Natural Gas",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "color": "Summit Trading",
+      "wheels": 7,
+      "doors": 7
+    },
+    {
+      "license_plate": "Kingsport Trading",
+      "make": "Kingsport Trading",
+      "model": "Kingsport Trading",
+      "last_odometer": 8,
+      "acquisition_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "location": "Kingsport Trading",
+      "chassis_no": "Kingsport Trading",
+      "vehicle_value": 110,
+      "insurance_company": "Kingsport Trading",
+      "policy_no": "Kingsport Trading",
+      "start_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "fuel_type": "Electric",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "color": "Kingsport Trading",
+      "wheels": 8,
+      "doors": 8
+    },
+    {
+      "license_plate": "Redwood Trading",
+      "make": "Redwood Trading",
+      "model": "Redwood Trading",
+      "last_odometer": 9,
+      "acquisition_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "location": "Redwood Trading",
+      "chassis_no": "Redwood Trading",
+      "vehicle_value": 120,
+      "insurance_company": "Redwood Trading",
+      "policy_no": "Redwood Trading",
+      "start_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "fuel_type": "Petrol",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "color": "Redwood Trading",
+      "wheels": 9,
+      "doors": 9
+    },
+    {
+      "license_plate": "Harborview Trading",
+      "make": "Harborview Trading",
+      "model": "Harborview Trading",
+      "last_odometer": 10,
+      "acquisition_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "location": "Harborview Trading",
+      "chassis_no": "Harborview Trading",
+      "vehicle_value": 130,
+      "insurance_company": "Harborview Trading",
+      "policy_no": "Harborview Trading",
+      "start_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "fuel_type": "Diesel",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "color": "Harborview Trading",
+      "wheels": 10,
+      "doors": 10
+    }
+  ],
+  "Video": [
+    {
+      "title": "Cedar Ridge Trading",
+      "provider": "YouTube",
+      "url": "https://demo01.example.com",
+      "publish_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "duration": 1.0,
+      "description": "Cedar Ridge Trading"
+    },
+    {
+      "title": "Lakeside Trading",
+      "provider": "Vimeo",
+      "url": "https://demo02.example.com",
+      "publish_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "duration": 2.0,
+      "description": "Lakeside Trading"
+    },
+    {
+      "title": "Fairview Trading",
+      "provider": "YouTube",
+      "url": "https://demo03.example.com",
+      "publish_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "duration": 3.0,
+      "description": "Fairview Trading"
+    },
+    {
+      "title": "Riverton Trading",
+      "provider": "Vimeo",
+      "url": "https://demo04.example.com",
+      "publish_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "duration": 4.0,
+      "description": "Riverton Trading"
+    },
+    {
+      "title": "Oakmont Trading",
+      "provider": "YouTube",
+      "url": "https://demo05.example.com",
+      "publish_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "duration": 5.0,
+      "description": "Oakmont Trading"
+    },
+    {
+      "title": "Brookfield Trading",
+      "provider": "Vimeo",
+      "url": "https://demo06.example.com",
+      "publish_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "duration": 6.0,
+      "description": "Brookfield Trading"
+    },
+    {
+      "title": "Summit Trading",
+      "provider": "YouTube",
+      "url": "https://demo07.example.com",
+      "publish_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "duration": 7.0,
+      "description": "Summit Trading"
+    },
+    {
+      "title": "Kingsport Trading",
+      "provider": "Vimeo",
+      "url": "https://demo08.example.com",
+      "publish_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "duration": 8.0,
+      "description": "Kingsport Trading"
+    },
+    {
+      "title": "Redwood Trading",
+      "provider": "YouTube",
+      "url": "https://demo09.example.com",
+      "publish_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "duration": 9.0,
+      "description": "Redwood Trading"
+    },
+    {
+      "title": "Harborview Trading",
+      "provider": "Vimeo",
+      "url": "https://demo10.example.com",
+      "publish_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "duration": 10.0,
+      "description": "Harborview Trading"
+    },
+    {
+      "title": "Stonebridge Trading",
+      "provider": "YouTube",
+      "url": "https://demo11.example.com",
+      "publish_date": {
+        "__date__": -33,
+        "t": "Date"
+      },
+      "duration": 11.0,
+      "description": "Stonebridge Trading"
+    },
+    {
+      "title": "Ashford Trading",
+      "provider": "Vimeo",
+      "url": "https://demo12.example.com",
+      "publish_date": {
+        "__date__": -36,
+        "t": "Date"
+      },
+      "duration": 12.0,
+      "description": "Ashford Trading"
+    },
+    {
+      "title": "Clearwater Trading",
+      "provider": "YouTube",
+      "url": "https://demo13.example.com",
+      "publish_date": {
+        "__date__": -39,
+        "t": "Date"
+      },
+      "duration": 13.0,
+      "description": "Clearwater Trading"
+    },
+    {
+      "title": "Northgate Trading",
+      "provider": "Vimeo",
+      "url": "https://demo14.example.com",
+      "publish_date": {
+        "__date__": -42,
+        "t": "Date"
+      },
+      "duration": 14.0,
+      "description": "Northgate Trading"
+    },
+    {
+      "title": "Silverlake Trading",
+      "provider": "YouTube",
+      "url": "https://demo15.example.com",
+      "publish_date": {
+        "__date__": -45,
+        "t": "Date"
+      },
+      "duration": 15.0,
+      "description": "Silverlake Trading"
+    },
+    {
+      "title": "Westbrook Trading",
+      "provider": "Vimeo",
+      "url": "https://demo16.example.com",
+      "publish_date": {
+        "__date__": -48,
+        "t": "Date"
+      },
+      "duration": 16.0,
+      "description": "Westbrook Trading"
+    },
+    {
+      "title": "Granite Bay Trading",
+      "provider": "YouTube",
+      "url": "https://demo17.example.com",
+      "publish_date": {
+        "__date__": -51,
+        "t": "Date"
+      },
+      "duration": 17.0,
+      "description": "Granite Bay Trading"
+    },
+    {
+      "title": "Maplewood Trading",
+      "provider": "Vimeo",
+      "url": "https://demo18.example.com",
+      "publish_date": {
+        "__date__": -54,
+        "t": "Date"
+      },
+      "duration": 18.0,
+      "description": "Maplewood Trading"
+    }
+  ],
+  "Warehouse Type": [
+    {
+      "description": "Cedar Ridge Trading",
+      "name": "Cedar Ridge Trading"
+    },
+    {
+      "description": "Lakeside Trading",
+      "name": "Lakeside Trading"
+    },
+    {
+      "description": "Fairview Trading",
+      "name": "Fairview Trading"
+    },
+    {
+      "description": "Riverton Trading",
+      "name": "Riverton Trading"
+    },
+    {
+      "description": "Oakmont Trading",
+      "name": "Oakmont Trading"
+    },
+    {
+      "description": "Brookfield Trading",
+      "name": "Brookfield Trading"
+    },
+    {
+      "description": "Summit Trading",
+      "name": "Summit Trading"
+    },
+    {
+      "description": "Kingsport Trading",
+      "name": "Kingsport Trading"
+    },
+    {
+      "description": "Redwood Trading",
+      "name": "Redwood Trading"
+    },
+    {
+      "description": "Harborview Trading",
+      "name": "Harborview Trading"
+    }
+  ],
+  "Warranty Claim": [
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Cedar Ridge Trading",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "resolution_details": "Cedar Ridge Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Cedar Ridge Trading",
+      "from_company": "Cedar Ridge Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Lakeside Trading",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "resolution_details": "Lakeside Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Lakeside Trading",
+      "from_company": "Lakeside Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Fairview Trading",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "resolution_details": "Fairview Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Fairview Trading",
+      "from_company": "Fairview Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Riverton Trading",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "resolution_details": "Riverton Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Riverton Trading",
+      "from_company": "Riverton Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Oakmont Trading",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "resolution_details": "Oakmont Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Oakmont Trading",
+      "from_company": "Oakmont Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Brookfield Trading",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "resolution_details": "Brookfield Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Brookfield Trading",
+      "from_company": "Brookfield Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Summit Trading",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "resolution_details": "Summit Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Summit Trading",
+      "from_company": "Summit Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Kingsport Trading",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "resolution_details": "Kingsport Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Kingsport Trading",
+      "from_company": "Kingsport Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Redwood Trading",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "resolution_details": "Redwood Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Redwood Trading",
+      "from_company": "Redwood Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Harborview Trading",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "resolution_details": "Harborview Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Harborview Trading",
+      "from_company": "Harborview Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -33,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Stonebridge Trading",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 33,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 33,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "resolution_details": "Stonebridge Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Stonebridge Trading",
+      "from_company": "Stonebridge Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -36,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Ashford Trading",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 36,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 36,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "resolution_details": "Ashford Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Ashford Trading",
+      "from_company": "Ashford Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -39,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Clearwater Trading",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 39,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 39,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "resolution_details": "Clearwater Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Clearwater Trading",
+      "from_company": "Clearwater Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -42,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Northgate Trading",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 42,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 42,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "resolution_details": "Northgate Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Northgate Trading",
+      "from_company": "Northgate Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -45,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Silverlake Trading",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 45,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 45,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -45,
+        "t": "Datetime"
+      },
+      "resolution_details": "Silverlake Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Silverlake Trading",
+      "from_company": "Silverlake Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -48,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Westbrook Trading",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 48,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 48,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -48,
+        "t": "Datetime"
+      },
+      "resolution_details": "Westbrook Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Westbrook Trading",
+      "from_company": "Westbrook Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -51,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Granite Bay Trading",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 51,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 51,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -51,
+        "t": "Datetime"
+      },
+      "resolution_details": "Granite Bay Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Granite Bay Trading",
+      "from_company": "Granite Bay Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -54,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Maplewood Trading",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 54,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 54,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -54,
+        "t": "Datetime"
+      },
+      "resolution_details": "Maplewood Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Maplewood Trading",
+      "from_company": "Maplewood Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -57,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Pinehurst Trading",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 57,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 57,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -57,
+        "t": "Datetime"
+      },
+      "resolution_details": "Pinehurst Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Pinehurst Trading",
+      "from_company": "Pinehurst Trading"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -60,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Belmont Trading",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 60,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 60,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -60,
+        "t": "Datetime"
+      },
+      "resolution_details": "Belmont Trading",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Belmont Trading",
+      "from_company": "Belmont Trading"
+    }
+  ]
+}

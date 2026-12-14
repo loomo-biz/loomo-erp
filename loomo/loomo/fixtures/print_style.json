@@ -1,0 +1,13 @@
+[
+ {
+  "css": ".print-heading {\n\tcolor: #4F46E5;\n\tborder-bottom: 2px solid #4F46E5;\n\tpadding-bottom: 12px;\n\tmargin-bottom: 20px;\n}\n.print-heading h2 {\n\tfont-size: 22px;\n\tcolor: #29323D;\n}\n.print-format {\n\tcolor: #29323D;\n\tfont-family: Helvetica Neue, Arial, sans-serif;\n}\n.print-format th {\n\tbackground-color: #F7F9FB !important;\n\tcolor: #29323D !important;\n\tborder-bottom: 1px solid #E6EBF1 !important;\n}\n.print-format td {\n\tborder-bottom: 1px solid #E6EBF1;\n}\n.print-format a {\n\tcolor: #4F46E5;\n}\n\n\n/* ==========================================================================\n   Override erpnext's shared \"with Item Image\" / Standard print-format\n   templates (Sales Order, Purchase Invoice, Sales Invoice — all 4 default\n   print formats share this exact embedded <style> block, verified by\n   grepping each Print Format's own `html` field). These are STANDARD\n   erpnext-shipped print formats (DB records, not files we can edit — never\n   touching apps/erpnext) whose own <style> block is embedded in the format's\n   HTML body, AFTER this Print Style's <head> block in the final document and\n   using !important — position + !important alone would make erpnext's colors\n   win regardless of what's written here. Fix: match with HIGHER specificity\n   (\".print-format .text-muted\" = 2 classes beats erpnext's \".text-muted\" = 1\n   class, even though both use !important — specificity is compared before\n   source order). \".print-format\" is the real, always-present wrapper div\n   from every one of these print formats (verified in their html field). */\n.print-format .text-muted,\n.print-format .title,\n.print-format .info-card,\n.print-format .items-table thead td,\n.print-format .tax-table thead td {\n\tcolor: #7C8996 !important; /* --gray-500 */\n}\n.print-format .text-dark,\n.print-format .in-words,\n.print-format.invoice-page,\n.print-format .invoice-page {\n\tcolor: #29323D !important; /* --gray-800 */\n}\n.print-format.print-format,\n.print-format .print-format {\n\tcolor: #29323D;\n\tfont-family: Inter, Helvetica Neue, Arial, sans-serif;\n}\n.print-format .highlight-bg {\n\tbackground: #F7F9FB !important; /* --gray-50 */\n}\n",
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Print Style",
+  "modified": "2026-07-23 03:49:41.497451",
+  "name": "Loomo",
+  "preview": null,
+  "print_style_name": "Loomo",
+  "standard": 0
+ }
+]

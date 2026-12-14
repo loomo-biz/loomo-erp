@@ -1,0 +1,317 @@
+/* ==========================================================================
+   LOOMO DESK · Form Layout, Form Tabs & Content Cards
+   ========================================================================== */
+
+/* Form controls & outer input wrappers */
+.form-control {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 6px 8px;
+  height: var(--control-height-sm);
+  /* DS spacing.css: 32px — was hardcoded 34px */
+  line-height: 1.4;
+  box-sizing: border-box;
+}
+
+/* Child-table grid inline inputs (e.g. the Workspace "Link Cards" grid): the
+   base --radius-input (18px) above is meant for full-width standalone inputs;
+   on the short inputs inside a grid it renders as a full pill/oval. Grid inputs
+   live inside `.form-grid` (frappe grid.js: .form-grid > .grid-heading-row +
+   .grid-body) — give them a compact radius and their natural cell height so
+   they read as normal grid cells. `.form-grid .form-control` (2 classes) beats
+   the 1-class base without !important. */
+.form-grid .form-control {
+  border-radius: var(--radius-sm);
+  // height: auto;
+}
+
+/* Child-table grid heading row — clean white surface background & soft text color */
+.grid-heading-row,
+.grid-heading-row .grid-row,
+.form-grid .grid-heading-row,
+.form-grid .grid-heading-row .grid-row {
+  // background-color: var(--surface, #ffffff) !important;
+  color: var(--text-muted) !important;
+  border-bottom: 1px solid var(--border-soft) !important;
+
+  .col,
+  .row-index,
+  .row-check,
+  .grid-static-col {
+    background-color: var(--surface, #ffffff) !important;
+    color: var(--text-muted) !important;
+    font-weight: var(--fw-medium, 500) !important;
+  }
+}
+
+// .data-row.filter-row {
+//   >.row-check.col.search {
+//     >input.form-control.input-xs.text-center.invisible {
+//       width: 26px;
+//     }
+//   }
+// }
+
+.grid-heading-row .filter-row {
+  background-color: var(--fg-color) !important;
+}
+
+.frappe-control .control-inpu t-wrapper,
+.frappe-control .control-input {
+  position: relative;
+}
+
+/* Form Select field placeholder and dropdown icon centering */
+.frappe-control[data-fieldtype="Select"] .control-input .placeholder,
+.frappe-control[data-fieldtype="Select"] .control-input .select-icon,
+.frappe-control[data-fieldtype="Select"].form-group .placeholder,
+.frappe-control[data-fieldtype="Select"].form-group .select-icon,
+.filter-selector .select-icon {
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  margin-top: 0 !important;
+  line-height: 1 !important;
+}
+
+/* Password field eye icon (toggle-password) — exact same root cause as the
+   Select fix above: common/controls.scss hardcodes `.toggle-password {
+   position: absolute; top: 0; right: 8px }`, a fixed offset calibrated for
+   Frappe's stock 28px input. Since .form-control is now var(--control-height-sm)
+   (32px, see the base rule above), a fixed top:0 no longer centers the icon —
+   it sits high (visible on any Password field, e.g. New Email Account's
+   Authentication section). Re-center the same way, height-agnostic.
+
+   The `right: 8px` was ALSO always this tight in stock Frappe (verified —
+   Password never reserves padding-right for the icon at all, unlike Select's
+   own 28px reservation) — just unnoticed while the icon sat top-left-ish.
+   Once vertically centered next to Loomo's now-visible input border (stock
+   Frappe's .form-control has none — `border: none` by design), the tight gap
+   reads as the icon crowding the edge. Move it out to match the Select icon's
+   own real 12px inset (global.scss: `right: 12px`) for visual consistency,
+   and reserve real estate on the input so typed text never runs under it. */
+.frappe-control[data-fieldtype="Password"] .control-input-wrapper .toggle-password {
+  top: 50% !important;
+  right: var(--space-3) !important;
+  transform: translateY(-50%) !important;
+}
+
+.frappe-control[data-fieldtype="Password"] .control-input-wrapper input.form-control {
+  padding-right: var(--space-8) !important;
+}
+
+/* Form Page & Main Layout Section outer wrapper — background color matching Loomo theme bg-color */
+.layout-main-section,
+[data-page-route="Workspaces"] .layout-main-section,
+.std-form-layout>.form-layout>.form-page,
+.form-page,
+.form-layout {
+  background-color: var(--bg-color) !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Form Footer padding alignment (22px matching page head & form tabs) */
+.form-footer {
+  padding: 0 22px !important;
+}
+
+/* Form Header Tabs Bar */
+.form-tabs-list {
+  background-color: var(--bg-color) !important;
+  border-bottom: 1px solid var(--border-soft) !important;
+  padding: 0 22px !important;
+  margin-bottom: 14px !important;
+  box-shadow: none !important;
+
+  .form-tabs {
+    border-bottom: none !important;
+    gap: 20px !important;
+    align-items: center !important;
+
+    .nav-item {
+      white-space: nowrap !important;
+
+      .nav-link {
+        color: var(--text-muted) !important;
+        background-color: transparent !important;
+        font-size: 14px !important;
+        font-weight: 500 !important;
+        padding: 8px 4px !important;
+        margin: 0 !important;
+        border: none !important;
+        border-bottom: 2px solid transparent !important;
+        border-radius: 0 !important;
+        transition: color var(--dur-fast) var(--ease-standard), border-color var(--dur-fast) var(--ease-standard);
+
+        &:hover {
+          color: var(--text-heading) !important;
+          border-bottom: 2px solid var(--border-color) !important;
+        }
+
+        &.active {
+          color: var(--primary) !important;
+          font-weight: 600 !important;
+          border-bottom: 2px solid var(--primary) !important;
+          background-color: transparent !important;
+        }
+      }
+    }
+  }
+}
+
+/* Main Form Content Card — floating white card with 20px radius & soft border */
+.form-tab-content,
+.form-page .form-body {
+  background-color: var(--surface) !important;
+  border-radius: var(--radius-card) !important;
+  border: 1px solid var(--border-soft) !important;
+  box-shadow: var(--shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.04)) !important;
+  padding: 28px 0px !important;
+  margin: 0 24px !important;
+}
+
+/* Form sections inside white card — clean spacing & soft horizontal dividers */
+.form-tab-content .form-section,
+.form-page .form-body .form-section {
+  background-color: transparent !important;
+  border-bottom: 1px solid var(--border-soft) !important;
+
+  &:last-child {
+    border-bottom: none !important;
+  }
+}
+
+/* ==========================================================================
+   Dashboard Widgets & Cards
+   ========================================================================== */
+
+/* Hide spacer widgets so they don't render as white line cards */
+.widget.spacer,
+.spacer-widget {
+  display: none !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Dashboard Widget Cards — Card shadow (var(--card-shadow)), radius & border styling */
+.widget:not(.spacer),
+.widget-card,
+.number-card-widget,
+.chart-widget,
+.shortcut-widget,
+.links-widget,
+.onboarding-widget,
+.dashboard-widget,
+.frappe-card {
+  box-shadow: var(--card-shadow, 0 4px 20px rgba(0, 0, 0, 0.05)) !important;
+  border: 1px solid var(--border-soft, #e2e8f0) !important;
+  border-radius: var(--radius-card, 16px) !important;
+  background-color: var(--surface, #ffffff) !important;
+  transition: transform var(--dur-fast), box-shadow var(--dur-fast) !important;
+
+  &:hover {
+    box-shadow: var(--card-shadow-hover, 0 8px 30px rgba(0, 0, 0, 0.08)) !important;
+  }
+}
+
+/* Workspace & Codex Editor Content Padding — reduce stock 7px padding to var(--space-5px, 5px) */
+[data-page-route="Workspaces"] .codex-editor .codex-editor__redactor .ce-block .ce-block__content,
+.codex-editor .ce-block .ce-block__content {
+  padding: var(--space-5px, 5px) !important;
+}
+
+/* Workspace edit-mode block-settings (⋮) gear — stock frappe hardcodes #388ae5
+   (desk/desktop.scss), not a CSS variable, so it never picked up the Loomo
+   palette on its own. */
+.cdx-settings-button--active {
+  color: var(--primary, #4f46e5) !important;
+}
+
+.cdx-settings-sidebar {
+  border-radius: var(--radius-md, 8px);
+  box-shadow: var(--shadow-md, 0 3px 15px -3px rgba(13, 20, 33, 0.13));
+}
+
+/* Form Sidebar (right panel: Assign/Attachments/Tags/Share, Last Edited/Created By, top
+   icon-button row) — `.layout-side-section` is the one wrapper every DocType's form sidebar
+   renders under (frappe/public/js/frappe/form/templates/form_sidebar.html), so this applies
+   everywhere the sidebar appears, not just one form. Labels/icons default to
+   var(--text-light)/var(--text-muted) (both light greys) and the "Last Edited/Created By"
+   block additionally sits inside a `.text-muted` wrapper — stacking two levels of muting is
+   what read as too faint to comfortably read. `--icon-stroke` is redeclared too: several of
+   frappe's own icons in this panel use `stroke: var(--icon-stroke)` instead of `currentColor`,
+   so a plain `color` override alone leaves those specific icons unaffected. */
+.layout-side-section {
+  --icon-stroke: var(--text-strong);
+
+  .form-sidebar-label,
+  .form-sidebar-items,
+  .sidebar-menu,
+  .sidebar-menu li,
+  .sidebar-menu a,
+  .text-muted,
+  .form-title-text,
+  .form-title-text span,
+  .form-name-container,
+  .form-name-container span {
+    color: var(--text-strong) !important;
+    font-weight: var(--weight-medium, 500) !important;
+  }
+
+  .icon,
+  svg {
+    color: var(--text-strong) !important;
+    opacity: 1 !important;
+  }
+
+  /* The `--icon-stroke` redeclaration above never reached these specific icons:
+     `.form-sidebar .sidebar-section .form-sidebar-items .icon`/`.es-icon` (desk.bundle.css)
+     sets `stroke`/`fill` DIRECTLY to `var(--text-light)`, bypassing the `--icon-stroke`
+     custom property entirely — confirmed live via DevTools. `color`/`opacity` above don't
+     touch `stroke`/`fill` either, so the Assign/Attachments/Tags/Share icons stayed faint
+     no matter what. Matching frappe's own selector (so specificity is a non-issue) and
+     setting `stroke`/`fill` directly with `!important` is the only way to actually win. */
+  .form-sidebar-items .icon,
+  .form-sidebar-items .es-icon {
+    stroke: var(--text-strong) !important;
+  }
+
+  /* es-icons are filled shapes, not stroke outlines ("es-icons need to be filled" —
+     common/icons.scss), so they need `fill` overridden too — but NOT the plain `.icon`
+     lucide-style ones, whose paths are authored `fill="none"`; forcing a solid fill on
+     those would turn a clean outline glyph into a filled blob. */
+  .form-sidebar-items .es-icon {
+    fill: var(--text-strong) !important;
+  }
+
+  .form-sidebar .sidebar-section .form-stats-likes {
+    align-items: start !important;
+
+  .btn-default {
+    width: 28px !important;
+    height: 28px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+  }
+}
+}
+
+/* Dashboard Widget Grid Spacing — Override stock Frappe gap with var(--widget-gap, 5px) token */
+.widget-group .grid-col-1,
+.widget-group .grid-col-2,
+.widget-group .grid-col-3,
+.widget-group .grid-col-4,
+.widget-group-body,
+.widget-group,
+.dashboard-graph,
+.dashboard-view .grid-col-1,
+.dashboard-view .grid-col-2,
+.dashboard-view .grid-col-3,
+.dashboard-view .grid-col-4 {
+  gap: 10px !important;
+  column-gap: 10px !important;
+  row-gap: 10px !important;
+  margin-bottom: 25px !important;
+}

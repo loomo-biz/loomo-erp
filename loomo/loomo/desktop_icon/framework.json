@@ -1,0 +1,19 @@
+{
+ "app": "loomo",
+ "creation": "2026-07-23 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "App",
+ "idx": 0,
+ "label": "Framework",
+ "link": "/desk/build",
+ "link_type": "External",
+ "logo_url": "/assets/loomo/icons/desktop_icons/solid/framework.svg",
+ "modified": "2026-07-23 00:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "Framework",
+ "owner": "Administrator",
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,19 @@
+/* Loomo Website/portal reskin — built-in, variable-first (see LOOMO_ARCHITECTURE.md).
+ * Compiled by `bench build --app loomo` -> loomo-web.bundle.css, loaded via
+ * loomo/hooks.py: web_include_css = "loomo-web.bundle.css".
+ *
+ * Reuses the same vendored tokens as the Desk bundle (loomo.bundle.scss) —
+ * do not duplicate token values here. One concern per file in ./loomo/*.scss
+ * (see erpnext-desk-theming skill's "File convention"); frappe-map stays last
+ * since it references vars the earlier imports define. Portal-only rules go
+ * directly below the imports, or in their own ./loomo-web/<name>.scss file
+ * if they grow past a handful of lines.
+ */
+@import "./loomo/fonts";
+@import "./loomo/light/colors";
+@import "./loomo/light/typography";
+@import "./loomo/light/spacing";
+@import "./loomo/light/elevation";
+@import "./loomo/light/frappe-map";
+@import "./loomo-web/login";
+
