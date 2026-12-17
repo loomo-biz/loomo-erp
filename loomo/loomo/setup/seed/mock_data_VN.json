@@ -1,0 +1,6353 @@
+{
+  "Account Category": [
+    {
+      "account_category_name": "Trường Sơn Thương Mại",
+      "root_type": "Asset",
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "account_category_name": "Bạch Đằng Thương Mại",
+      "root_type": "Liability",
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "account_category_name": "Hồng Hà Thương Mại",
+      "root_type": "Income",
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "account_category_name": "Cửu Long Thương Mại",
+      "root_type": "Expense",
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "account_category_name": "Lam Sơn Thương Mại",
+      "root_type": "Equity",
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "account_category_name": "Đông Đô Thương Mại",
+      "root_type": "Asset",
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "account_category_name": "Thăng Long Thương Mại",
+      "root_type": "Liability",
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "account_category_name": "Phú Mỹ Thương Mại",
+      "root_type": "Income",
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "account_category_name": "An Bình Thương Mại",
+      "root_type": "Expense",
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "account_category_name": "Tân Cảng Thương Mại",
+      "root_type": "Equity",
+      "description": "Tân Cảng Thương Mại"
+    },
+    {
+      "account_category_name": "Vạn Xuân Thương Mại",
+      "root_type": "Asset",
+      "description": "Vạn Xuân Thương Mại"
+    },
+    {
+      "account_category_name": "Kim Liên Thương Mại",
+      "root_type": "Liability",
+      "description": "Kim Liên Thương Mại"
+    },
+    {
+      "account_category_name": "Bến Nghé Thương Mại",
+      "root_type": "Income",
+      "description": "Bến Nghé Thương Mại"
+    },
+    {
+      "account_category_name": "Chí Linh Thương Mại",
+      "root_type": "Expense",
+      "description": "Chí Linh Thương Mại"
+    },
+    {
+      "account_category_name": "Hải Vân Thương Mại",
+      "root_type": "Equity",
+      "description": "Hải Vân Thương Mại"
+    },
+    {
+      "account_category_name": "Sông Đà Thương Mại",
+      "root_type": "Asset",
+      "description": "Sông Đà Thương Mại"
+    }
+  ],
+  "Activity Type": [
+    {
+      "activity_type": "Trường Sơn Thương Mại",
+      "costing_rate": 1000000,
+      "billing_rate": 1000000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Bạch Đằng Thương Mại",
+      "costing_rate": 1250000,
+      "billing_rate": 1250000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Hồng Hà Thương Mại",
+      "costing_rate": 1500000,
+      "billing_rate": 1500000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Cửu Long Thương Mại",
+      "costing_rate": 1750000,
+      "billing_rate": 1750000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Lam Sơn Thương Mại",
+      "costing_rate": 2000000,
+      "billing_rate": 2000000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Đông Đô Thương Mại",
+      "costing_rate": 2250000,
+      "billing_rate": 2250000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Thăng Long Thương Mại",
+      "costing_rate": 2500000,
+      "billing_rate": 2500000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Phú Mỹ Thương Mại",
+      "costing_rate": 2750000,
+      "billing_rate": 2750000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "An Bình Thương Mại",
+      "costing_rate": 3000000,
+      "billing_rate": 3000000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Tân Cảng Thương Mại",
+      "costing_rate": 3250000,
+      "billing_rate": 3250000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Vạn Xuân Thương Mại",
+      "costing_rate": 3500000,
+      "billing_rate": 3500000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Kim Liên Thương Mại",
+      "costing_rate": 3750000,
+      "billing_rate": 3750000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Bến Nghé Thương Mại",
+      "costing_rate": 4000000,
+      "billing_rate": 4000000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Chí Linh Thương Mại",
+      "costing_rate": 4250000,
+      "billing_rate": 4250000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Hải Vân Thương Mại",
+      "costing_rate": 4500000,
+      "billing_rate": 4500000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Sông Đà Thương Mại",
+      "costing_rate": 4750000,
+      "billing_rate": 4750000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Ba Đình Thương Mại",
+      "costing_rate": 5000000,
+      "billing_rate": 5000000,
+      "disabled": 0
+    },
+    {
+      "activity_type": "Mê Linh Thương Mại",
+      "costing_rate": 5250000,
+      "billing_rate": 5250000,
+      "disabled": 0
+    }
+  ],
+  "Asset Shift Factor": [
+    {
+      "shift_name": "Trường Sơn Thương Mại",
+      "shift_factor": 1.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Bạch Đằng Thương Mại",
+      "shift_factor": 2.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Hồng Hà Thương Mại",
+      "shift_factor": 3.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Cửu Long Thương Mại",
+      "shift_factor": 4.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Lam Sơn Thương Mại",
+      "shift_factor": 5.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Đông Đô Thương Mại",
+      "shift_factor": 6.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Thăng Long Thương Mại",
+      "shift_factor": 7.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Phú Mỹ Thương Mại",
+      "shift_factor": 8.0,
+      "default": 0
+    },
+    {
+      "shift_name": "An Bình Thương Mại",
+      "shift_factor": 9.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Tân Cảng Thương Mại",
+      "shift_factor": 10.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Vạn Xuân Thương Mại",
+      "shift_factor": 11.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Kim Liên Thương Mại",
+      "shift_factor": 12.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Bến Nghé Thương Mại",
+      "shift_factor": 13.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Chí Linh Thương Mại",
+      "shift_factor": 14.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Hải Vân Thương Mại",
+      "shift_factor": 15.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Sông Đà Thương Mại",
+      "shift_factor": 16.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Ba Đình Thương Mại",
+      "shift_factor": 17.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Mê Linh Thương Mại",
+      "shift_factor": 18.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Nhật Tân Thương Mại",
+      "shift_factor": 19.0,
+      "default": 0
+    },
+    {
+      "shift_name": "Yên Bái Thương Mại",
+      "shift_factor": 20.0,
+      "default": 0
+    }
+  ],
+  "Bank Account Subtype": [
+    {
+      "account_subtype": "Trường Sơn Thương Mại"
+    },
+    {
+      "account_subtype": "Bạch Đằng Thương Mại"
+    },
+    {
+      "account_subtype": "Hồng Hà Thương Mại"
+    },
+    {
+      "account_subtype": "Cửu Long Thương Mại"
+    },
+    {
+      "account_subtype": "Lam Sơn Thương Mại"
+    },
+    {
+      "account_subtype": "Đông Đô Thương Mại"
+    },
+    {
+      "account_subtype": "Thăng Long Thương Mại"
+    },
+    {
+      "account_subtype": "Phú Mỹ Thương Mại"
+    },
+    {
+      "account_subtype": "An Bình Thương Mại"
+    },
+    {
+      "account_subtype": "Tân Cảng Thương Mại"
+    },
+    {
+      "account_subtype": "Vạn Xuân Thương Mại"
+    },
+    {
+      "account_subtype": "Kim Liên Thương Mại"
+    },
+    {
+      "account_subtype": "Bến Nghé Thương Mại"
+    },
+    {
+      "account_subtype": "Chí Linh Thương Mại"
+    },
+    {
+      "account_subtype": "Hải Vân Thương Mại"
+    },
+    {
+      "account_subtype": "Sông Đà Thương Mại"
+    }
+  ],
+  "Bank Account Type": [
+    {
+      "account_type": "Trường Sơn Thương Mại"
+    },
+    {
+      "account_type": "Bạch Đằng Thương Mại"
+    },
+    {
+      "account_type": "Hồng Hà Thương Mại"
+    },
+    {
+      "account_type": "Cửu Long Thương Mại"
+    },
+    {
+      "account_type": "Lam Sơn Thương Mại"
+    },
+    {
+      "account_type": "Đông Đô Thương Mại"
+    },
+    {
+      "account_type": "Thăng Long Thương Mại"
+    },
+    {
+      "account_type": "Phú Mỹ Thương Mại"
+    },
+    {
+      "account_type": "An Bình Thương Mại"
+    },
+    {
+      "account_type": "Tân Cảng Thương Mại"
+    },
+    {
+      "account_type": "Vạn Xuân Thương Mại"
+    },
+    {
+      "account_type": "Kim Liên Thương Mại"
+    },
+    {
+      "account_type": "Bến Nghé Thương Mại"
+    },
+    {
+      "account_type": "Chí Linh Thương Mại"
+    },
+    {
+      "account_type": "Hải Vân Thương Mại"
+    },
+    {
+      "account_type": "Sông Đà Thương Mại"
+    }
+  ],
+  "Branch": [
+    {
+      "branch": "Trường Sơn Thương Mại"
+    },
+    {
+      "branch": "Bạch Đằng Thương Mại"
+    },
+    {
+      "branch": "Hồng Hà Thương Mại"
+    },
+    {
+      "branch": "Cửu Long Thương Mại"
+    },
+    {
+      "branch": "Lam Sơn Thương Mại"
+    },
+    {
+      "branch": "Đông Đô Thương Mại"
+    },
+    {
+      "branch": "Thăng Long Thương Mại"
+    },
+    {
+      "branch": "Phú Mỹ Thương Mại"
+    },
+    {
+      "branch": "An Bình Thương Mại"
+    },
+    {
+      "branch": "Tân Cảng Thương Mại"
+    },
+    {
+      "branch": "Vạn Xuân Thương Mại"
+    },
+    {
+      "branch": "Kim Liên Thương Mại"
+    },
+    {
+      "branch": "Bến Nghé Thương Mại"
+    },
+    {
+      "branch": "Chí Linh Thương Mại"
+    },
+    {
+      "branch": "Hải Vân Thương Mại"
+    },
+    {
+      "branch": "Sông Đà Thương Mại"
+    },
+    {
+      "branch": "Ba Đình Thương Mại"
+    }
+  ],
+  "Cheque Print Template": [
+    {
+      "bank_name": "Trường Sơn Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 1.0,
+      "cheque_height": 1.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 1.0,
+      "date_dist_from_left_edge": 1.0,
+      "payer_name_from_top_edge": 1.0,
+      "payer_name_from_left_edge": 1.0,
+      "amt_in_words_from_top_edge": 1.0,
+      "amt_in_words_from_left_edge": 1.0,
+      "amt_in_word_width": 1.0,
+      "amt_in_words_line_spacing": 1.0,
+      "amt_in_figures_from_top_edge": 1.0,
+      "amt_in_figures_from_left_edge": 1.0,
+      "acc_no_dist_from_top_edge": 1.0,
+      "acc_no_dist_from_left_edge": 1.0,
+      "signatory_from_top_edge": 1.0,
+      "signatory_from_left_edge": 1.0
+    },
+    {
+      "bank_name": "Bạch Đằng Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 2.0,
+      "cheque_height": 2.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 2.0,
+      "date_dist_from_left_edge": 2.0,
+      "payer_name_from_top_edge": 2.0,
+      "payer_name_from_left_edge": 2.0,
+      "amt_in_words_from_top_edge": 2.0,
+      "amt_in_words_from_left_edge": 2.0,
+      "amt_in_word_width": 2.0,
+      "amt_in_words_line_spacing": 2.0,
+      "amt_in_figures_from_top_edge": 2.0,
+      "amt_in_figures_from_left_edge": 2.0,
+      "acc_no_dist_from_top_edge": 2.0,
+      "acc_no_dist_from_left_edge": 2.0,
+      "signatory_from_top_edge": 2.0,
+      "signatory_from_left_edge": 2.0
+    },
+    {
+      "bank_name": "Hồng Hà Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 3.0,
+      "cheque_height": 3.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 3.0,
+      "date_dist_from_left_edge": 3.0,
+      "payer_name_from_top_edge": 3.0,
+      "payer_name_from_left_edge": 3.0,
+      "amt_in_words_from_top_edge": 3.0,
+      "amt_in_words_from_left_edge": 3.0,
+      "amt_in_word_width": 3.0,
+      "amt_in_words_line_spacing": 3.0,
+      "amt_in_figures_from_top_edge": 3.0,
+      "amt_in_figures_from_left_edge": 3.0,
+      "acc_no_dist_from_top_edge": 3.0,
+      "acc_no_dist_from_left_edge": 3.0,
+      "signatory_from_top_edge": 3.0,
+      "signatory_from_left_edge": 3.0
+    },
+    {
+      "bank_name": "Cửu Long Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 4.0,
+      "cheque_height": 4.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 4.0,
+      "date_dist_from_left_edge": 4.0,
+      "payer_name_from_top_edge": 4.0,
+      "payer_name_from_left_edge": 4.0,
+      "amt_in_words_from_top_edge": 4.0,
+      "amt_in_words_from_left_edge": 4.0,
+      "amt_in_word_width": 4.0,
+      "amt_in_words_line_spacing": 4.0,
+      "amt_in_figures_from_top_edge": 4.0,
+      "amt_in_figures_from_left_edge": 4.0,
+      "acc_no_dist_from_top_edge": 4.0,
+      "acc_no_dist_from_left_edge": 4.0,
+      "signatory_from_top_edge": 4.0,
+      "signatory_from_left_edge": 4.0
+    },
+    {
+      "bank_name": "Lam Sơn Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 5.0,
+      "cheque_height": 5.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 5.0,
+      "date_dist_from_left_edge": 5.0,
+      "payer_name_from_top_edge": 5.0,
+      "payer_name_from_left_edge": 5.0,
+      "amt_in_words_from_top_edge": 5.0,
+      "amt_in_words_from_left_edge": 5.0,
+      "amt_in_word_width": 5.0,
+      "amt_in_words_line_spacing": 5.0,
+      "amt_in_figures_from_top_edge": 5.0,
+      "amt_in_figures_from_left_edge": 5.0,
+      "acc_no_dist_from_top_edge": 5.0,
+      "acc_no_dist_from_left_edge": 5.0,
+      "signatory_from_top_edge": 5.0,
+      "signatory_from_left_edge": 5.0
+    },
+    {
+      "bank_name": "Đông Đô Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 6.0,
+      "cheque_height": 6.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 6.0,
+      "date_dist_from_left_edge": 6.0,
+      "payer_name_from_top_edge": 6.0,
+      "payer_name_from_left_edge": 6.0,
+      "amt_in_words_from_top_edge": 6.0,
+      "amt_in_words_from_left_edge": 6.0,
+      "amt_in_word_width": 6.0,
+      "amt_in_words_line_spacing": 6.0,
+      "amt_in_figures_from_top_edge": 6.0,
+      "amt_in_figures_from_left_edge": 6.0,
+      "acc_no_dist_from_top_edge": 6.0,
+      "acc_no_dist_from_left_edge": 6.0,
+      "signatory_from_top_edge": 6.0,
+      "signatory_from_left_edge": 6.0
+    },
+    {
+      "bank_name": "Thăng Long Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 7.0,
+      "cheque_height": 7.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 7.0,
+      "date_dist_from_left_edge": 7.0,
+      "payer_name_from_top_edge": 7.0,
+      "payer_name_from_left_edge": 7.0,
+      "amt_in_words_from_top_edge": 7.0,
+      "amt_in_words_from_left_edge": 7.0,
+      "amt_in_word_width": 7.0,
+      "amt_in_words_line_spacing": 7.0,
+      "amt_in_figures_from_top_edge": 7.0,
+      "amt_in_figures_from_left_edge": 7.0,
+      "acc_no_dist_from_top_edge": 7.0,
+      "acc_no_dist_from_left_edge": 7.0,
+      "signatory_from_top_edge": 7.0,
+      "signatory_from_left_edge": 7.0
+    },
+    {
+      "bank_name": "Phú Mỹ Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 8.0,
+      "cheque_height": 8.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 8.0,
+      "date_dist_from_left_edge": 8.0,
+      "payer_name_from_top_edge": 8.0,
+      "payer_name_from_left_edge": 8.0,
+      "amt_in_words_from_top_edge": 8.0,
+      "amt_in_words_from_left_edge": 8.0,
+      "amt_in_word_width": 8.0,
+      "amt_in_words_line_spacing": 8.0,
+      "amt_in_figures_from_top_edge": 8.0,
+      "amt_in_figures_from_left_edge": 8.0,
+      "acc_no_dist_from_top_edge": 8.0,
+      "acc_no_dist_from_left_edge": 8.0,
+      "signatory_from_top_edge": 8.0,
+      "signatory_from_left_edge": 8.0
+    },
+    {
+      "bank_name": "An Bình Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 9.0,
+      "cheque_height": 9.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 9.0,
+      "date_dist_from_left_edge": 9.0,
+      "payer_name_from_top_edge": 9.0,
+      "payer_name_from_left_edge": 9.0,
+      "amt_in_words_from_top_edge": 9.0,
+      "amt_in_words_from_left_edge": 9.0,
+      "amt_in_word_width": 9.0,
+      "amt_in_words_line_spacing": 9.0,
+      "amt_in_figures_from_top_edge": 9.0,
+      "amt_in_figures_from_left_edge": 9.0,
+      "acc_no_dist_from_top_edge": 9.0,
+      "acc_no_dist_from_left_edge": 9.0,
+      "signatory_from_top_edge": 9.0,
+      "signatory_from_left_edge": 9.0
+    },
+    {
+      "bank_name": "Tân Cảng Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 10.0,
+      "cheque_height": 10.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 10.0,
+      "date_dist_from_left_edge": 10.0,
+      "payer_name_from_top_edge": 10.0,
+      "payer_name_from_left_edge": 10.0,
+      "amt_in_words_from_top_edge": 10.0,
+      "amt_in_words_from_left_edge": 10.0,
+      "amt_in_word_width": 10.0,
+      "amt_in_words_line_spacing": 10.0,
+      "amt_in_figures_from_top_edge": 10.0,
+      "amt_in_figures_from_left_edge": 10.0,
+      "acc_no_dist_from_top_edge": 10.0,
+      "acc_no_dist_from_left_edge": 10.0,
+      "signatory_from_top_edge": 10.0,
+      "signatory_from_left_edge": 10.0
+    },
+    {
+      "bank_name": "Vạn Xuân Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 11.0,
+      "cheque_height": 11.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 11.0,
+      "date_dist_from_left_edge": 11.0,
+      "payer_name_from_top_edge": 11.0,
+      "payer_name_from_left_edge": 11.0,
+      "amt_in_words_from_top_edge": 11.0,
+      "amt_in_words_from_left_edge": 11.0,
+      "amt_in_word_width": 11.0,
+      "amt_in_words_line_spacing": 11.0,
+      "amt_in_figures_from_top_edge": 11.0,
+      "amt_in_figures_from_left_edge": 11.0,
+      "acc_no_dist_from_top_edge": 11.0,
+      "acc_no_dist_from_left_edge": 11.0,
+      "signatory_from_top_edge": 11.0,
+      "signatory_from_left_edge": 11.0
+    },
+    {
+      "bank_name": "Kim Liên Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 12.0,
+      "cheque_height": 12.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 12.0,
+      "date_dist_from_left_edge": 12.0,
+      "payer_name_from_top_edge": 12.0,
+      "payer_name_from_left_edge": 12.0,
+      "amt_in_words_from_top_edge": 12.0,
+      "amt_in_words_from_left_edge": 12.0,
+      "amt_in_word_width": 12.0,
+      "amt_in_words_line_spacing": 12.0,
+      "amt_in_figures_from_top_edge": 12.0,
+      "amt_in_figures_from_left_edge": 12.0,
+      "acc_no_dist_from_top_edge": 12.0,
+      "acc_no_dist_from_left_edge": 12.0,
+      "signatory_from_top_edge": 12.0,
+      "signatory_from_left_edge": 12.0
+    },
+    {
+      "bank_name": "Bến Nghé Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 13.0,
+      "cheque_height": 13.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 13.0,
+      "date_dist_from_left_edge": 13.0,
+      "payer_name_from_top_edge": 13.0,
+      "payer_name_from_left_edge": 13.0,
+      "amt_in_words_from_top_edge": 13.0,
+      "amt_in_words_from_left_edge": 13.0,
+      "amt_in_word_width": 13.0,
+      "amt_in_words_line_spacing": 13.0,
+      "amt_in_figures_from_top_edge": 13.0,
+      "amt_in_figures_from_left_edge": 13.0,
+      "acc_no_dist_from_top_edge": 13.0,
+      "acc_no_dist_from_left_edge": 13.0,
+      "signatory_from_top_edge": 13.0,
+      "signatory_from_left_edge": 13.0
+    },
+    {
+      "bank_name": "Chí Linh Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 14.0,
+      "cheque_height": 14.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 14.0,
+      "date_dist_from_left_edge": 14.0,
+      "payer_name_from_top_edge": 14.0,
+      "payer_name_from_left_edge": 14.0,
+      "amt_in_words_from_top_edge": 14.0,
+      "amt_in_words_from_left_edge": 14.0,
+      "amt_in_word_width": 14.0,
+      "amt_in_words_line_spacing": 14.0,
+      "amt_in_figures_from_top_edge": 14.0,
+      "amt_in_figures_from_left_edge": 14.0,
+      "acc_no_dist_from_top_edge": 14.0,
+      "acc_no_dist_from_left_edge": 14.0,
+      "signatory_from_top_edge": 14.0,
+      "signatory_from_left_edge": 14.0
+    },
+    {
+      "bank_name": "Hải Vân Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 15.0,
+      "cheque_height": 15.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 15.0,
+      "date_dist_from_left_edge": 15.0,
+      "payer_name_from_top_edge": 15.0,
+      "payer_name_from_left_edge": 15.0,
+      "amt_in_words_from_top_edge": 15.0,
+      "amt_in_words_from_left_edge": 15.0,
+      "amt_in_word_width": 15.0,
+      "amt_in_words_line_spacing": 15.0,
+      "amt_in_figures_from_top_edge": 15.0,
+      "amt_in_figures_from_left_edge": 15.0,
+      "acc_no_dist_from_top_edge": 15.0,
+      "acc_no_dist_from_left_edge": 15.0,
+      "signatory_from_top_edge": 15.0,
+      "signatory_from_left_edge": 15.0
+    },
+    {
+      "bank_name": "Sông Đà Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 16.0,
+      "cheque_height": 16.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 16.0,
+      "date_dist_from_left_edge": 16.0,
+      "payer_name_from_top_edge": 16.0,
+      "payer_name_from_left_edge": 16.0,
+      "amt_in_words_from_top_edge": 16.0,
+      "amt_in_words_from_left_edge": 16.0,
+      "amt_in_word_width": 16.0,
+      "amt_in_words_line_spacing": 16.0,
+      "amt_in_figures_from_top_edge": 16.0,
+      "amt_in_figures_from_left_edge": 16.0,
+      "acc_no_dist_from_top_edge": 16.0,
+      "acc_no_dist_from_left_edge": 16.0,
+      "signatory_from_top_edge": 16.0,
+      "signatory_from_left_edge": 16.0
+    },
+    {
+      "bank_name": "Ba Đình Thương Mại",
+      "cheque_size": "Regular",
+      "cheque_width": 17.0,
+      "cheque_height": 17.0,
+      "is_account_payable": 0,
+      "date_dist_from_top_edge": 17.0,
+      "date_dist_from_left_edge": 17.0,
+      "payer_name_from_top_edge": 17.0,
+      "payer_name_from_left_edge": 17.0,
+      "amt_in_words_from_top_edge": 17.0,
+      "amt_in_words_from_left_edge": 17.0,
+      "amt_in_word_width": 17.0,
+      "amt_in_words_line_spacing": 17.0,
+      "amt_in_figures_from_top_edge": 17.0,
+      "amt_in_figures_from_left_edge": 17.0,
+      "acc_no_dist_from_top_edge": 17.0,
+      "acc_no_dist_from_left_edge": 17.0,
+      "signatory_from_top_edge": 17.0,
+      "signatory_from_left_edge": 17.0
+    }
+  ],
+  "Color": [
+    {
+      "color": "#4F46E5",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Kim Liên Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Bến Nghé Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Chí Linh Thương Mại"
+    },
+    {
+      "color": "#4F46E5",
+      "name": "Hải Vân Thương Mại"
+    }
+  ],
+  "Competitor": [
+    {
+      "competitor_name": "Trường Sơn Thương Mại",
+      "website": "https://demo01.example.com"
+    },
+    {
+      "competitor_name": "Bạch Đằng Thương Mại",
+      "website": "https://demo02.example.com"
+    },
+    {
+      "competitor_name": "Hồng Hà Thương Mại",
+      "website": "https://demo03.example.com"
+    },
+    {
+      "competitor_name": "Cửu Long Thương Mại",
+      "website": "https://demo04.example.com"
+    },
+    {
+      "competitor_name": "Lam Sơn Thương Mại",
+      "website": "https://demo05.example.com"
+    },
+    {
+      "competitor_name": "Đông Đô Thương Mại",
+      "website": "https://demo06.example.com"
+    },
+    {
+      "competitor_name": "Thăng Long Thương Mại",
+      "website": "https://demo07.example.com"
+    },
+    {
+      "competitor_name": "Phú Mỹ Thương Mại",
+      "website": "https://demo08.example.com"
+    },
+    {
+      "competitor_name": "An Bình Thương Mại",
+      "website": "https://demo09.example.com"
+    },
+    {
+      "competitor_name": "Tân Cảng Thương Mại",
+      "website": "https://demo10.example.com"
+    },
+    {
+      "competitor_name": "Vạn Xuân Thương Mại",
+      "website": "https://demo11.example.com"
+    },
+    {
+      "competitor_name": "Kim Liên Thương Mại",
+      "website": "https://demo12.example.com"
+    },
+    {
+      "competitor_name": "Bến Nghé Thương Mại",
+      "website": "https://demo13.example.com"
+    },
+    {
+      "competitor_name": "Chí Linh Thương Mại",
+      "website": "https://demo14.example.com"
+    },
+    {
+      "competitor_name": "Hải Vân Thương Mại",
+      "website": "https://demo15.example.com"
+    },
+    {
+      "competitor_name": "Sông Đà Thương Mại",
+      "website": "https://demo16.example.com"
+    }
+  ],
+  "Currency": [
+    {
+      "currency_name": "Trường Sơn Thương Mại",
+      "enabled": 0,
+      "fraction": "Trường Sơn Thương Mại",
+      "fraction_units": 1,
+      "smallest_currency_fraction_value": 1000000,
+      "symbol": "TSTH",
+      "symbol_on_right": 0,
+      "number_format": "#,###.##"
+    },
+    {
+      "currency_name": "Bạch Đằng Thương Mại",
+      "enabled": 0,
+      "fraction": "Bạch Đằng Thương Mại",
+      "fraction_units": 2,
+      "smallest_currency_fraction_value": 1250000,
+      "symbol": "BĐTH",
+      "symbol_on_right": 0,
+      "number_format": "#.###,##"
+    },
+    {
+      "currency_name": "Hồng Hà Thương Mại",
+      "enabled": 0,
+      "fraction": "Hồng Hà Thương Mại",
+      "fraction_units": 3,
+      "smallest_currency_fraction_value": 1500000,
+      "symbol": "HHTH",
+      "symbol_on_right": 0,
+      "number_format": "# ###.##"
+    },
+    {
+      "currency_name": "Cửu Long Thương Mại",
+      "enabled": 0,
+      "fraction": "Cửu Long Thương Mại",
+      "fraction_units": 4,
+      "smallest_currency_fraction_value": 1750000,
+      "symbol": "CLTH",
+      "symbol_on_right": 0,
+      "number_format": "# ###,##"
+    },
+    {
+      "currency_name": "Lam Sơn Thương Mại",
+      "enabled": 0,
+      "fraction": "Lam Sơn Thương Mại",
+      "fraction_units": 5,
+      "smallest_currency_fraction_value": 2000000,
+      "symbol": "LSTH",
+      "symbol_on_right": 0,
+      "number_format": "#'###.##"
+    },
+    {
+      "currency_name": "Đông Đô Thương Mại",
+      "enabled": 0,
+      "fraction": "Đông Đô Thương Mại",
+      "fraction_units": 6,
+      "smallest_currency_fraction_value": 2250000,
+      "symbol": "ĐĐTH",
+      "symbol_on_right": 0,
+      "number_format": "#, ###.##"
+    },
+    {
+      "currency_name": "Thăng Long Thương Mại",
+      "enabled": 0,
+      "fraction": "Thăng Long Thương Mại",
+      "fraction_units": 7,
+      "smallest_currency_fraction_value": 2500000,
+      "symbol": "TLTH",
+      "symbol_on_right": 0,
+      "number_format": "#,##,###.##"
+    },
+    {
+      "currency_name": "Phú Mỹ Thương Mại",
+      "enabled": 0,
+      "fraction": "Phú Mỹ Thương Mại",
+      "fraction_units": 8,
+      "smallest_currency_fraction_value": 2750000,
+      "symbol": "PMTH",
+      "symbol_on_right": 0,
+      "number_format": "#,###.###"
+    },
+    {
+      "currency_name": "An Bình Thương Mại",
+      "enabled": 0,
+      "fraction": "An Bình Thương Mại",
+      "fraction_units": 9,
+      "smallest_currency_fraction_value": 3000000,
+      "symbol": "ABTH",
+      "symbol_on_right": 0,
+      "number_format": "#.###"
+    },
+    {
+      "currency_name": "Tân Cảng Thương Mại",
+      "enabled": 0,
+      "fraction": "Tân Cảng Thương Mại",
+      "fraction_units": 10,
+      "smallest_currency_fraction_value": 3250000,
+      "symbol": "TCTH",
+      "symbol_on_right": 0,
+      "number_format": "#,###"
+    },
+    {
+      "currency_name": "Vạn Xuân Thương Mại",
+      "enabled": 0,
+      "fraction": "Vạn Xuân Thương Mại",
+      "fraction_units": 11,
+      "smallest_currency_fraction_value": 3500000,
+      "symbol": "VXTH",
+      "symbol_on_right": 0,
+      "number_format": "#,###.##"
+    },
+    {
+      "currency_name": "Kim Liên Thương Mại",
+      "enabled": 0,
+      "fraction": "Kim Liên Thương Mại",
+      "fraction_units": 12,
+      "smallest_currency_fraction_value": 3750000,
+      "symbol": "KLTH",
+      "symbol_on_right": 0,
+      "number_format": "#.###,##"
+    },
+    {
+      "currency_name": "Bến Nghé Thương Mại",
+      "enabled": 0,
+      "fraction": "Bến Nghé Thương Mại",
+      "fraction_units": 13,
+      "smallest_currency_fraction_value": 4000000,
+      "symbol": "BNTH",
+      "symbol_on_right": 0,
+      "number_format": "# ###.##"
+    },
+    {
+      "currency_name": "Chí Linh Thương Mại",
+      "enabled": 0,
+      "fraction": "Chí Linh Thương Mại",
+      "fraction_units": 14,
+      "smallest_currency_fraction_value": 4250000,
+      "symbol": "CLTH",
+      "symbol_on_right": 0,
+      "number_format": "# ###,##"
+    },
+    {
+      "currency_name": "Hải Vân Thương Mại",
+      "enabled": 0,
+      "fraction": "Hải Vân Thương Mại",
+      "fraction_units": 15,
+      "smallest_currency_fraction_value": 4500000,
+      "symbol": "HVTH",
+      "symbol_on_right": 0,
+      "number_format": "#'###.##"
+    },
+    {
+      "currency_name": "Sông Đà Thương Mại",
+      "enabled": 0,
+      "fraction": "Sông Đà Thương Mại",
+      "fraction_units": 16,
+      "smallest_currency_fraction_value": 4750000,
+      "symbol": "SĐTH",
+      "symbol_on_right": 0,
+      "number_format": "#, ###.##"
+    },
+    {
+      "currency_name": "Ba Đình Thương Mại",
+      "enabled": 0,
+      "fraction": "Ba Đình Thương Mại",
+      "fraction_units": 17,
+      "smallest_currency_fraction_value": 5000000,
+      "symbol": "BĐTH",
+      "symbol_on_right": 0,
+      "number_format": "#,##,###.##"
+    }
+  ],
+  "Customs Tariff Number": [
+    {
+      "tariff_number": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "tariff_number": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "tariff_number": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "tariff_number": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "tariff_number": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "tariff_number": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "tariff_number": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "tariff_number": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "tariff_number": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "tariff_number": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại"
+    }
+  ],
+  "Department": [
+    {
+      "department_name": "Trường Sơn Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Trường Sơn Thương Mại"
+    },
+    {
+      "department_name": "Bạch Đằng Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Bạch Đằng Thương Mại"
+    },
+    {
+      "department_name": "Hồng Hà Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Hồng Hà Thương Mại"
+    },
+    {
+      "department_name": "Cửu Long Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Cửu Long Thương Mại"
+    },
+    {
+      "department_name": "Lam Sơn Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Lam Sơn Thương Mại"
+    },
+    {
+      "department_name": "Đông Đô Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Đông Đô Thương Mại"
+    },
+    {
+      "department_name": "Thăng Long Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Thăng Long Thương Mại"
+    },
+    {
+      "department_name": "Phú Mỹ Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Phú Mỹ Thương Mại"
+    },
+    {
+      "department_name": "An Bình Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "An Bình Thương Mại"
+    },
+    {
+      "department_name": "Tân Cảng Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Tân Cảng Thương Mại"
+    },
+    {
+      "department_name": "Vạn Xuân Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Vạn Xuân Thương Mại"
+    },
+    {
+      "department_name": "Kim Liên Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Kim Liên Thương Mại"
+    },
+    {
+      "department_name": "Bến Nghé Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Bến Nghé Thương Mại"
+    },
+    {
+      "department_name": "Chí Linh Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Chí Linh Thương Mại"
+    },
+    {
+      "department_name": "Hải Vân Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Hải Vân Thương Mại"
+    },
+    {
+      "department_name": "Sông Đà Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Sông Đà Thương Mại"
+    },
+    {
+      "department_name": "Ba Đình Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Ba Đình Thương Mại"
+    },
+    {
+      "department_name": "Mê Linh Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Mê Linh Thương Mại"
+    },
+    {
+      "department_name": "Nhật Tân Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Nhật Tân Thương Mại"
+    },
+    {
+      "department_name": "Yên Bái Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "is_group": 0,
+      "disabled": 0,
+      "old_parent": "Yên Bái Thương Mại"
+    }
+  ],
+  "Designation": [
+    {
+      "designation_name": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "designation_name": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "designation_name": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "designation_name": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "designation_name": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "designation_name": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "designation_name": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "designation_name": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "designation_name": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "designation_name": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại"
+    },
+    {
+      "designation_name": "Vạn Xuân Thương Mại",
+      "description": "Vạn Xuân Thương Mại"
+    },
+    {
+      "designation_name": "Kim Liên Thương Mại",
+      "description": "Kim Liên Thương Mại"
+    },
+    {
+      "designation_name": "Bến Nghé Thương Mại",
+      "description": "Bến Nghé Thương Mại"
+    },
+    {
+      "designation_name": "Chí Linh Thương Mại",
+      "description": "Chí Linh Thương Mại"
+    },
+    {
+      "designation_name": "Hải Vân Thương Mại",
+      "description": "Hải Vân Thương Mại"
+    },
+    {
+      "designation_name": "Sông Đà Thương Mại",
+      "description": "Sông Đà Thương Mại"
+    },
+    {
+      "designation_name": "Ba Đình Thương Mại",
+      "description": "Ba Đình Thương Mại"
+    },
+    {
+      "designation_name": "Mê Linh Thương Mại",
+      "description": "Mê Linh Thương Mại"
+    }
+  ],
+  "Discussion Topic": [
+    {
+      "title": "Trường Sơn Thương Mại"
+    },
+    {
+      "title": "Bạch Đằng Thương Mại"
+    },
+    {
+      "title": "Hồng Hà Thương Mại"
+    },
+    {
+      "title": "Cửu Long Thương Mại"
+    },
+    {
+      "title": "Lam Sơn Thương Mại"
+    },
+    {
+      "title": "Đông Đô Thương Mại"
+    },
+    {
+      "title": "Thăng Long Thương Mại"
+    },
+    {
+      "title": "Phú Mỹ Thương Mại"
+    },
+    {
+      "title": "An Bình Thương Mại"
+    },
+    {
+      "title": "Tân Cảng Thương Mại"
+    },
+    {
+      "title": "Vạn Xuân Thương Mại"
+    },
+    {
+      "title": "Kim Liên Thương Mại"
+    },
+    {
+      "title": "Bến Nghé Thương Mại"
+    },
+    {
+      "title": "Chí Linh Thương Mại"
+    },
+    {
+      "title": "Hải Vân Thương Mại"
+    },
+    {
+      "title": "Sông Đà Thương Mại"
+    },
+    {
+      "title": "Ba Đình Thương Mại"
+    },
+    {
+      "title": "Mê Linh Thương Mại"
+    }
+  ],
+  "Downtime Entry": [
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "stop_reason": "Excessive machine set up time",
+      "remarks": "Trường Sơn Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "stop_reason": "Unplanned machine maintenance",
+      "remarks": "Bạch Đằng Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "stop_reason": "On-machine press checks",
+      "remarks": "Hồng Hà Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine operator errors",
+      "remarks": "Cửu Long Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine malfunction",
+      "remarks": "Lam Sơn Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "stop_reason": "Electricity down",
+      "remarks": "Đông Đô Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "stop_reason": "Other",
+      "remarks": "Thăng Long Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "stop_reason": "Excessive machine set up time",
+      "remarks": "Phú Mỹ Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "stop_reason": "Unplanned machine maintenance",
+      "remarks": "An Bình Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "stop_reason": "On-machine press checks",
+      "remarks": "Tân Cảng Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine operator errors",
+      "remarks": "Vạn Xuân Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "stop_reason": "Machine malfunction",
+      "remarks": "Kim Liên Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "stop_reason": "Electricity down",
+      "remarks": "Bến Nghé Thương Mại"
+    },
+    {
+      "naming_series": "DT-",
+      "workstation": {
+        "__link__": "Workstation"
+      },
+      "operator": {
+        "__link__": "Employee"
+      },
+      "from_time": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "to_time": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "stop_reason": "Other",
+      "remarks": "Chí Linh Thương Mại"
+    }
+  ],
+  "Finance Book": [
+    {
+      "finance_book_name": "Trường Sơn Thương Mại"
+    },
+    {
+      "finance_book_name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "finance_book_name": "Hồng Hà Thương Mại"
+    },
+    {
+      "finance_book_name": "Cửu Long Thương Mại"
+    },
+    {
+      "finance_book_name": "Lam Sơn Thương Mại"
+    },
+    {
+      "finance_book_name": "Đông Đô Thương Mại"
+    },
+    {
+      "finance_book_name": "Thăng Long Thương Mại"
+    },
+    {
+      "finance_book_name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "finance_book_name": "An Bình Thương Mại"
+    },
+    {
+      "finance_book_name": "Tân Cảng Thương Mại"
+    },
+    {
+      "finance_book_name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "finance_book_name": "Kim Liên Thương Mại"
+    },
+    {
+      "finance_book_name": "Bến Nghé Thương Mại"
+    },
+    {
+      "finance_book_name": "Chí Linh Thương Mại"
+    },
+    {
+      "finance_book_name": "Hải Vân Thương Mại"
+    },
+    {
+      "finance_book_name": "Sông Đà Thương Mại"
+    },
+    {
+      "finance_book_name": "Ba Đình Thương Mại"
+    },
+    {
+      "finance_book_name": "Mê Linh Thương Mại"
+    }
+  ],
+  "Help Article": [
+    {
+      "title": "Trường Sơn Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Trường Sơn Thương Mại",
+      "level": "Beginner",
+      "content": "Trường Sơn Thương Mại",
+      "route": "Trường Sơn Thương Mại"
+    },
+    {
+      "title": "Bạch Đằng Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Bạch Đằng Thương Mại",
+      "level": "Intermediate",
+      "content": "Bạch Đằng Thương Mại",
+      "route": "Bạch Đằng Thương Mại"
+    },
+    {
+      "title": "Hồng Hà Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Hồng Hà Thương Mại",
+      "level": "Expert",
+      "content": "Hồng Hà Thương Mại",
+      "route": "Hồng Hà Thương Mại"
+    },
+    {
+      "title": "Cửu Long Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Cửu Long Thương Mại",
+      "level": "Beginner",
+      "content": "Cửu Long Thương Mại",
+      "route": "Cửu Long Thương Mại"
+    },
+    {
+      "title": "Lam Sơn Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Lam Sơn Thương Mại",
+      "level": "Intermediate",
+      "content": "Lam Sơn Thương Mại",
+      "route": "Lam Sơn Thương Mại"
+    },
+    {
+      "title": "Đông Đô Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Đông Đô Thương Mại",
+      "level": "Expert",
+      "content": "Đông Đô Thương Mại",
+      "route": "Đông Đô Thương Mại"
+    },
+    {
+      "title": "Thăng Long Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Thăng Long Thương Mại",
+      "level": "Beginner",
+      "content": "Thăng Long Thương Mại",
+      "route": "Thăng Long Thương Mại"
+    },
+    {
+      "title": "Phú Mỹ Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Phú Mỹ Thương Mại",
+      "level": "Intermediate",
+      "content": "Phú Mỹ Thương Mại",
+      "route": "Phú Mỹ Thương Mại"
+    },
+    {
+      "title": "An Bình Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "An Bình Thương Mại",
+      "level": "Expert",
+      "content": "An Bình Thương Mại",
+      "route": "An Bình Thương Mại"
+    },
+    {
+      "title": "Tân Cảng Thương Mại",
+      "category": {
+        "__link__": "Help Category"
+      },
+      "published": 0,
+      "author": "Tân Cảng Thương Mại",
+      "level": "Beginner",
+      "content": "Tân Cảng Thương Mại",
+      "route": "Tân Cảng Thương Mại"
+    }
+  ],
+  "Help Category": [
+    {
+      "category_name": "Trường Sơn Thương Mại",
+      "category_description": "Trường Sơn Thương Mại",
+      "published": 0,
+      "route": "Trường Sơn Thương Mại"
+    },
+    {
+      "category_name": "Bạch Đằng Thương Mại",
+      "category_description": "Bạch Đằng Thương Mại",
+      "published": 0,
+      "route": "Bạch Đằng Thương Mại"
+    },
+    {
+      "category_name": "Hồng Hà Thương Mại",
+      "category_description": "Hồng Hà Thương Mại",
+      "published": 0,
+      "route": "Hồng Hà Thương Mại"
+    },
+    {
+      "category_name": "Cửu Long Thương Mại",
+      "category_description": "Cửu Long Thương Mại",
+      "published": 0,
+      "route": "Cửu Long Thương Mại"
+    },
+    {
+      "category_name": "Lam Sơn Thương Mại",
+      "category_description": "Lam Sơn Thương Mại",
+      "published": 0,
+      "route": "Lam Sơn Thương Mại"
+    },
+    {
+      "category_name": "Đông Đô Thương Mại",
+      "category_description": "Đông Đô Thương Mại",
+      "published": 0,
+      "route": "Đông Đô Thương Mại"
+    },
+    {
+      "category_name": "Thăng Long Thương Mại",
+      "category_description": "Thăng Long Thương Mại",
+      "published": 0,
+      "route": "Thăng Long Thương Mại"
+    },
+    {
+      "category_name": "Phú Mỹ Thương Mại",
+      "category_description": "Phú Mỹ Thương Mại",
+      "published": 0,
+      "route": "Phú Mỹ Thương Mại"
+    },
+    {
+      "category_name": "An Bình Thương Mại",
+      "category_description": "An Bình Thương Mại",
+      "published": 0,
+      "route": "An Bình Thương Mại"
+    },
+    {
+      "category_name": "Tân Cảng Thương Mại",
+      "category_description": "Tân Cảng Thương Mại",
+      "published": 0,
+      "route": "Tân Cảng Thương Mại"
+    },
+    {
+      "category_name": "Vạn Xuân Thương Mại",
+      "category_description": "Vạn Xuân Thương Mại",
+      "published": 0,
+      "route": "Vạn Xuân Thương Mại"
+    }
+  ],
+  "Incoterm": [
+    {
+      "code": "TST",
+      "title": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "code": "BĐT",
+      "title": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "code": "HHT",
+      "title": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "code": "CLT",
+      "title": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "code": "LST",
+      "title": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "code": "ĐĐT",
+      "title": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "code": "TLT",
+      "title": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "code": "PMT",
+      "title": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "code": "ABT",
+      "title": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "code": "TCT",
+      "title": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại"
+    },
+    {
+      "code": "VXT",
+      "title": "Vạn Xuân Thương Mại",
+      "description": "Vạn Xuân Thương Mại"
+    },
+    {
+      "code": "KLT",
+      "title": "Kim Liên Thương Mại",
+      "description": "Kim Liên Thương Mại"
+    },
+    {
+      "code": "BNT",
+      "title": "Bến Nghé Thương Mại",
+      "description": "Bến Nghé Thương Mại"
+    },
+    {
+      "code": "HVT",
+      "title": "Hải Vân Thương Mại",
+      "description": "Hải Vân Thương Mại"
+    },
+    {
+      "code": "SĐT",
+      "title": "Sông Đà Thương Mại",
+      "description": "Sông Đà Thương Mại"
+    },
+    {
+      "code": "MLT",
+      "title": "Mê Linh Thương Mại",
+      "description": "Mê Linh Thương Mại"
+    }
+  ],
+  "Industry Type": [
+    {
+      "industry": "Trường Sơn Thương Mại"
+    },
+    {
+      "industry": "Bạch Đằng Thương Mại"
+    },
+    {
+      "industry": "Hồng Hà Thương Mại"
+    },
+    {
+      "industry": "Cửu Long Thương Mại"
+    },
+    {
+      "industry": "Lam Sơn Thương Mại"
+    },
+    {
+      "industry": "Đông Đô Thương Mại"
+    },
+    {
+      "industry": "Thăng Long Thương Mại"
+    },
+    {
+      "industry": "Phú Mỹ Thương Mại"
+    },
+    {
+      "industry": "An Bình Thương Mại"
+    },
+    {
+      "industry": "Tân Cảng Thương Mại"
+    },
+    {
+      "industry": "Vạn Xuân Thương Mại"
+    },
+    {
+      "industry": "Kim Liên Thương Mại"
+    },
+    {
+      "industry": "Bến Nghé Thương Mại"
+    },
+    {
+      "industry": "Chí Linh Thương Mại"
+    },
+    {
+      "industry": "Hải Vân Thương Mại"
+    },
+    {
+      "industry": "Sông Đà Thương Mại"
+    },
+    {
+      "industry": "Ba Đình Thương Mại"
+    }
+  ],
+  "Issue": [
+    {
+      "subject": "Trường Sơn Thương Mại",
+      "status": "Open",
+      "description": "Trường Sơn Thương Mại",
+      "first_responded_on": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Trường Sơn Thương Mại"
+    },
+    {
+      "subject": "Bạch Đằng Thương Mại",
+      "status": "Open",
+      "description": "Bạch Đằng Thương Mại",
+      "first_responded_on": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Bạch Đằng Thương Mại"
+    },
+    {
+      "subject": "Hồng Hà Thương Mại",
+      "status": "Open",
+      "description": "Hồng Hà Thương Mại",
+      "first_responded_on": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Hồng Hà Thương Mại"
+    },
+    {
+      "subject": "Cửu Long Thương Mại",
+      "status": "Open",
+      "description": "Cửu Long Thương Mại",
+      "first_responded_on": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Cửu Long Thương Mại"
+    },
+    {
+      "subject": "Lam Sơn Thương Mại",
+      "status": "Open",
+      "description": "Lam Sơn Thương Mại",
+      "first_responded_on": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Lam Sơn Thương Mại"
+    },
+    {
+      "subject": "Đông Đô Thương Mại",
+      "status": "Open",
+      "description": "Đông Đô Thương Mại",
+      "first_responded_on": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Đông Đô Thương Mại"
+    },
+    {
+      "subject": "Thăng Long Thương Mại",
+      "status": "Open",
+      "description": "Thăng Long Thương Mại",
+      "first_responded_on": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Thăng Long Thương Mại"
+    },
+    {
+      "subject": "Phú Mỹ Thương Mại",
+      "status": "Open",
+      "description": "Phú Mỹ Thương Mại",
+      "first_responded_on": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Phú Mỹ Thương Mại"
+    },
+    {
+      "subject": "An Bình Thương Mại",
+      "status": "Open",
+      "description": "An Bình Thương Mại",
+      "first_responded_on": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "An Bình Thương Mại"
+    },
+    {
+      "subject": "Tân Cảng Thương Mại",
+      "status": "Open",
+      "description": "Tân Cảng Thương Mại",
+      "first_responded_on": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Tân Cảng Thương Mại"
+    },
+    {
+      "subject": "Vạn Xuân Thương Mại",
+      "status": "Open",
+      "description": "Vạn Xuân Thương Mại",
+      "first_responded_on": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Vạn Xuân Thương Mại"
+    },
+    {
+      "subject": "Kim Liên Thương Mại",
+      "status": "Open",
+      "description": "Kim Liên Thương Mại",
+      "first_responded_on": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Kim Liên Thương Mại"
+    },
+    {
+      "subject": "Bến Nghé Thương Mại",
+      "status": "Open",
+      "description": "Bến Nghé Thương Mại",
+      "first_responded_on": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Bến Nghé Thương Mại"
+    },
+    {
+      "subject": "Chí Linh Thương Mại",
+      "status": "Open",
+      "description": "Chí Linh Thương Mại",
+      "first_responded_on": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "via_customer_portal": 0,
+      "content_type": "Chí Linh Thương Mại"
+    }
+  ],
+  "Issue Priority": [
+    {
+      "description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    }
+  ],
+  "Issue Type": [
+    {
+      "description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "description": "Vạn Xuân Thương Mại",
+      "name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "description": "Kim Liên Thương Mại",
+      "name": "Kim Liên Thương Mại"
+    },
+    {
+      "description": "Bến Nghé Thương Mại",
+      "name": "Bến Nghé Thương Mại"
+    }
+  ],
+  "Item Lead Time": [
+    {
+      "shift_time_in_hours": 1,
+      "no_of_workstations": 1,
+      "no_of_shift": 1,
+      "total_workstation_time": 1,
+      "manufacturing_time_in_mins": 1,
+      "no_of_units_produced": 1,
+      "daily_yield": 1.0,
+      "capacity_per_day": 1,
+      "purchase_time": 1,
+      "buffer_time": 1,
+      "item_code": {
+        "__link__": "Item"
+      }
+    }
+  ],
+  "Location": [
+    {
+      "location_name": "Trường Sơn Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 1.0,
+      "longitude": 1.0
+    },
+    {
+      "location_name": "Bạch Đằng Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 2.0,
+      "longitude": 2.0
+    },
+    {
+      "location_name": "Hồng Hà Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 3.0,
+      "longitude": 3.0
+    },
+    {
+      "location_name": "Cửu Long Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 4.0,
+      "longitude": 4.0
+    },
+    {
+      "location_name": "Lam Sơn Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 5.0,
+      "longitude": 5.0
+    },
+    {
+      "location_name": "Đông Đô Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 6.0,
+      "longitude": 6.0
+    },
+    {
+      "location_name": "Thăng Long Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 7.0,
+      "longitude": 7.0
+    },
+    {
+      "location_name": "Phú Mỹ Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 8.0,
+      "longitude": 8.0
+    },
+    {
+      "location_name": "An Bình Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 9.0,
+      "longitude": 9.0
+    },
+    {
+      "location_name": "Tân Cảng Thương Mại",
+      "is_container": 0,
+      "is_group": 0,
+      "latitude": 10.0,
+      "longitude": 10.0
+    }
+  ],
+  "Manufacturer": [
+    {
+      "short_name": "TSTH",
+      "full_name": "Nguyễn An",
+      "website": "https://demo01.example.com",
+      "notes": "Trường Sơn Thương Mại"
+    },
+    {
+      "short_name": "BĐTH",
+      "full_name": "Trần An",
+      "website": "https://demo02.example.com",
+      "notes": "Bạch Đằng Thương Mại"
+    },
+    {
+      "short_name": "HHTH",
+      "full_name": "Lê An",
+      "website": "https://demo03.example.com",
+      "notes": "Hồng Hà Thương Mại"
+    },
+    {
+      "short_name": "CLTH",
+      "full_name": "Phạm An",
+      "website": "https://demo04.example.com",
+      "notes": "Cửu Long Thương Mại"
+    },
+    {
+      "short_name": "LSTH",
+      "full_name": "Hoàng An",
+      "website": "https://demo05.example.com",
+      "notes": "Lam Sơn Thương Mại"
+    },
+    {
+      "short_name": "ĐĐTH",
+      "full_name": "Vũ An",
+      "website": "https://demo06.example.com",
+      "notes": "Đông Đô Thương Mại"
+    },
+    {
+      "short_name": "TLTH",
+      "full_name": "Đặng An",
+      "website": "https://demo07.example.com",
+      "notes": "Thăng Long Thương Mại"
+    },
+    {
+      "short_name": "PMTH",
+      "full_name": "Bùi An",
+      "website": "https://demo08.example.com",
+      "notes": "Phú Mỹ Thương Mại"
+    },
+    {
+      "short_name": "ABTH",
+      "full_name": "Đỗ An",
+      "website": "https://demo09.example.com",
+      "notes": "An Bình Thương Mại"
+    },
+    {
+      "short_name": "TCTH",
+      "full_name": "Ngô An",
+      "website": "https://demo10.example.com",
+      "notes": "Tân Cảng Thương Mại"
+    },
+    {
+      "short_name": "VXTH",
+      "full_name": "Nguyễn Bình",
+      "website": "https://demo11.example.com",
+      "notes": "Vạn Xuân Thương Mại"
+    },
+    {
+      "short_name": "KLTH",
+      "full_name": "Trần Bình",
+      "website": "https://demo12.example.com",
+      "notes": "Kim Liên Thương Mại"
+    },
+    {
+      "short_name": "BNTH",
+      "full_name": "Lê Bình",
+      "website": "https://demo13.example.com",
+      "notes": "Bến Nghé Thương Mại"
+    },
+    {
+      "short_name": "HVTH",
+      "full_name": "Hoàng Bình",
+      "website": "https://demo15.example.com",
+      "notes": "Hải Vân Thương Mại"
+    },
+    {
+      "short_name": "SĐTH",
+      "full_name": "Vũ Bình",
+      "website": "https://demo16.example.com",
+      "notes": "Sông Đà Thương Mại"
+    }
+  ],
+  "Market Segment": [
+    {
+      "market_segment": "Trường Sơn Thương Mại"
+    },
+    {
+      "market_segment": "Bạch Đằng Thương Mại"
+    },
+    {
+      "market_segment": "Hồng Hà Thương Mại"
+    },
+    {
+      "market_segment": "Cửu Long Thương Mại"
+    },
+    {
+      "market_segment": "Lam Sơn Thương Mại"
+    },
+    {
+      "market_segment": "Đông Đô Thương Mại"
+    },
+    {
+      "market_segment": "Thăng Long Thương Mại"
+    },
+    {
+      "market_segment": "Phú Mỹ Thương Mại"
+    },
+    {
+      "market_segment": "An Bình Thương Mại"
+    },
+    {
+      "market_segment": "Tân Cảng Thương Mại"
+    },
+    {
+      "market_segment": "Vạn Xuân Thương Mại"
+    },
+    {
+      "market_segment": "Kim Liên Thương Mại"
+    },
+    {
+      "market_segment": "Bến Nghé Thương Mại"
+    }
+  ],
+  "Non Conformance": [
+    {
+      "subject": "Trường Sơn Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Trường Sơn Thương Mại",
+      "corrective_action": "Trường Sơn Thương Mại",
+      "preventive_action": "Trường Sơn Thương Mại"
+    },
+    {
+      "subject": "Bạch Đằng Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Bạch Đằng Thương Mại",
+      "corrective_action": "Bạch Đằng Thương Mại",
+      "preventive_action": "Bạch Đằng Thương Mại"
+    },
+    {
+      "subject": "Hồng Hà Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Hồng Hà Thương Mại",
+      "corrective_action": "Hồng Hà Thương Mại",
+      "preventive_action": "Hồng Hà Thương Mại"
+    },
+    {
+      "subject": "Cửu Long Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Cửu Long Thương Mại",
+      "corrective_action": "Cửu Long Thương Mại",
+      "preventive_action": "Cửu Long Thương Mại"
+    },
+    {
+      "subject": "Lam Sơn Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Lam Sơn Thương Mại",
+      "corrective_action": "Lam Sơn Thương Mại",
+      "preventive_action": "Lam Sơn Thương Mại"
+    },
+    {
+      "subject": "Đông Đô Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Đông Đô Thương Mại",
+      "corrective_action": "Đông Đô Thương Mại",
+      "preventive_action": "Đông Đô Thương Mại"
+    },
+    {
+      "subject": "Thăng Long Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Thăng Long Thương Mại",
+      "corrective_action": "Thăng Long Thương Mại",
+      "preventive_action": "Thăng Long Thương Mại"
+    },
+    {
+      "subject": "Phú Mỹ Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Phú Mỹ Thương Mại",
+      "corrective_action": "Phú Mỹ Thương Mại",
+      "preventive_action": "Phú Mỹ Thương Mại"
+    },
+    {
+      "subject": "An Bình Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "An Bình Thương Mại",
+      "corrective_action": "An Bình Thương Mại",
+      "preventive_action": "An Bình Thương Mại"
+    },
+    {
+      "subject": "Tân Cảng Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Tân Cảng Thương Mại",
+      "corrective_action": "Tân Cảng Thương Mại",
+      "preventive_action": "Tân Cảng Thương Mại"
+    },
+    {
+      "subject": "Vạn Xuân Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Vạn Xuân Thương Mại",
+      "corrective_action": "Vạn Xuân Thương Mại",
+      "preventive_action": "Vạn Xuân Thương Mại"
+    },
+    {
+      "subject": "Kim Liên Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Kim Liên Thương Mại",
+      "corrective_action": "Kim Liên Thương Mại",
+      "preventive_action": "Kim Liên Thương Mại"
+    },
+    {
+      "subject": "Bến Nghé Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Bến Nghé Thương Mại",
+      "corrective_action": "Bến Nghé Thương Mại",
+      "preventive_action": "Bến Nghé Thương Mại"
+    },
+    {
+      "subject": "Chí Linh Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Chí Linh Thương Mại",
+      "corrective_action": "Chí Linh Thương Mại",
+      "preventive_action": "Chí Linh Thương Mại"
+    },
+    {
+      "subject": "Hải Vân Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Hải Vân Thương Mại",
+      "corrective_action": "Hải Vân Thương Mại",
+      "preventive_action": "Hải Vân Thương Mại"
+    },
+    {
+      "subject": "Sông Đà Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Sông Đà Thương Mại",
+      "corrective_action": "Sông Đà Thương Mại",
+      "preventive_action": "Sông Đà Thương Mại"
+    },
+    {
+      "subject": "Ba Đình Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Ba Đình Thương Mại",
+      "corrective_action": "Ba Đình Thương Mại",
+      "preventive_action": "Ba Đình Thương Mại"
+    },
+    {
+      "subject": "Mê Linh Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Cancelled",
+      "details": "Mê Linh Thương Mại",
+      "corrective_action": "Mê Linh Thương Mại",
+      "preventive_action": "Mê Linh Thương Mại"
+    },
+    {
+      "subject": "Nhật Tân Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Open",
+      "details": "Nhật Tân Thương Mại",
+      "corrective_action": "Nhật Tân Thương Mại",
+      "preventive_action": "Nhật Tân Thương Mại"
+    },
+    {
+      "subject": "Yên Bái Thương Mại",
+      "procedure": {
+        "__link__": "Quality Procedure"
+      },
+      "status": "Resolved",
+      "details": "Yên Bái Thương Mại",
+      "corrective_action": "Yên Bái Thương Mại",
+      "preventive_action": "Yên Bái Thương Mại"
+    }
+  ],
+  "Onboarding Step": [
+    {
+      "title": "Trường Sơn Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Trường Sơn Thương Mại",
+      "intro_video_url": "https://demo01.example.com",
+      "action": "Create Entry",
+      "action_label": "Trường Sơn Thương Mại",
+      "route_options": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "title": "Bạch Đằng Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Bạch Đằng Thương Mại",
+      "intro_video_url": "https://demo02.example.com",
+      "action": "Update Settings",
+      "action_label": "Bạch Đằng Thương Mại",
+      "route_options": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "title": "Hồng Hà Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Hồng Hà Thương Mại",
+      "intro_video_url": "https://demo03.example.com",
+      "action": "Show Form Tour",
+      "action_label": "Hồng Hà Thương Mại",
+      "route_options": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "title": "Cửu Long Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Cửu Long Thương Mại",
+      "intro_video_url": "https://demo04.example.com",
+      "action": "View Report",
+      "action_label": "Cửu Long Thương Mại",
+      "route_options": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "title": "Lam Sơn Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Lam Sơn Thương Mại",
+      "intro_video_url": "https://demo05.example.com",
+      "action": "Go to Page",
+      "action_label": "Lam Sơn Thương Mại",
+      "route_options": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "title": "Đông Đô Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Đông Đô Thương Mại",
+      "intro_video_url": "https://demo06.example.com",
+      "action": "View Docs",
+      "action_label": "Đông Đô Thương Mại",
+      "route_options": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "title": "Thăng Long Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Thăng Long Thương Mại",
+      "intro_video_url": "https://demo07.example.com",
+      "action": "Create Entry",
+      "action_label": "Thăng Long Thương Mại",
+      "route_options": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "title": "Phú Mỹ Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Phú Mỹ Thương Mại",
+      "intro_video_url": "https://demo08.example.com",
+      "action": "Update Settings",
+      "action_label": "Phú Mỹ Thương Mại",
+      "route_options": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "title": "An Bình Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "An Bình Thương Mại",
+      "intro_video_url": "https://demo09.example.com",
+      "action": "Show Form Tour",
+      "action_label": "An Bình Thương Mại",
+      "route_options": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "title": "Tân Cảng Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Tân Cảng Thương Mại",
+      "intro_video_url": "https://demo10.example.com",
+      "action": "View Report",
+      "action_label": "Tân Cảng Thương Mại",
+      "route_options": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "title": "Vạn Xuân Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Vạn Xuân Thương Mại",
+      "intro_video_url": "https://demo11.example.com",
+      "action": "Go to Page",
+      "action_label": "Vạn Xuân Thương Mại",
+      "route_options": "Vạn Xuân Thương Mại",
+      "name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "title": "Kim Liên Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Kim Liên Thương Mại",
+      "intro_video_url": "https://demo12.example.com",
+      "action": "View Docs",
+      "action_label": "Kim Liên Thương Mại",
+      "route_options": "Kim Liên Thương Mại",
+      "name": "Kim Liên Thương Mại"
+    },
+    {
+      "title": "Bến Nghé Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Bến Nghé Thương Mại",
+      "intro_video_url": "https://demo13.example.com",
+      "action": "Create Entry",
+      "action_label": "Bến Nghé Thương Mại",
+      "route_options": "Bến Nghé Thương Mại",
+      "name": "Bến Nghé Thương Mại"
+    },
+    {
+      "title": "Chí Linh Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Chí Linh Thương Mại",
+      "intro_video_url": "https://demo14.example.com",
+      "action": "Update Settings",
+      "action_label": "Chí Linh Thương Mại",
+      "route_options": "Chí Linh Thương Mại",
+      "name": "Chí Linh Thương Mại"
+    },
+    {
+      "title": "Hải Vân Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Hải Vân Thương Mại",
+      "intro_video_url": "https://demo15.example.com",
+      "action": "Show Form Tour",
+      "action_label": "Hải Vân Thương Mại",
+      "route_options": "Hải Vân Thương Mại",
+      "name": "Hải Vân Thương Mại"
+    },
+    {
+      "title": "Sông Đà Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Sông Đà Thương Mại",
+      "intro_video_url": "https://demo16.example.com",
+      "action": "View Report",
+      "action_label": "Sông Đà Thương Mại",
+      "route_options": "Sông Đà Thương Mại",
+      "name": "Sông Đà Thương Mại"
+    },
+    {
+      "title": "Ba Đình Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Ba Đình Thương Mại",
+      "intro_video_url": "https://demo17.example.com",
+      "action": "Go to Page",
+      "action_label": "Ba Đình Thương Mại",
+      "route_options": "Ba Đình Thương Mại",
+      "name": "Ba Đình Thương Mại"
+    },
+    {
+      "title": "Mê Linh Thương Mại",
+      "is_complete": 0,
+      "is_skipped": 0,
+      "description": "Mê Linh Thương Mại",
+      "intro_video_url": "https://demo18.example.com",
+      "action": "View Docs",
+      "action_label": "Mê Linh Thương Mại",
+      "route_options": "Mê Linh Thương Mại",
+      "name": "Mê Linh Thương Mại"
+    }
+  ],
+  "Opportunity Lost Reason": [
+    {
+      "lost_reason": "Trường Sơn Thương Mại"
+    },
+    {
+      "lost_reason": "Bạch Đằng Thương Mại"
+    },
+    {
+      "lost_reason": "Hồng Hà Thương Mại"
+    },
+    {
+      "lost_reason": "Cửu Long Thương Mại"
+    },
+    {
+      "lost_reason": "Lam Sơn Thương Mại"
+    },
+    {
+      "lost_reason": "Đông Đô Thương Mại"
+    },
+    {
+      "lost_reason": "Thăng Long Thương Mại"
+    },
+    {
+      "lost_reason": "Phú Mỹ Thương Mại"
+    },
+    {
+      "lost_reason": "An Bình Thương Mại"
+    },
+    {
+      "lost_reason": "Tân Cảng Thương Mại"
+    },
+    {
+      "lost_reason": "Vạn Xuân Thương Mại"
+    }
+  ],
+  "Opportunity Type": [
+    {
+      "description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "description": "Vạn Xuân Thương Mại",
+      "name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "description": "Kim Liên Thương Mại",
+      "name": "Kim Liên Thương Mại"
+    }
+  ],
+  "Payment Term": [
+    {
+      "payment_term_name": "Trường Sơn Thương Mại",
+      "invoice_portion": 1.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 1.0,
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "payment_term_name": "Bạch Đằng Thương Mại",
+      "invoice_portion": 2.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 2.0,
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "payment_term_name": "Hồng Hà Thương Mại",
+      "invoice_portion": 3.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 3.0,
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "payment_term_name": "Cửu Long Thương Mại",
+      "invoice_portion": 4.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 4.0,
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "payment_term_name": "Lam Sơn Thương Mại",
+      "invoice_portion": 5.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 5.0,
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "payment_term_name": "Đông Đô Thương Mại",
+      "invoice_portion": 6.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 6.0,
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "payment_term_name": "Thăng Long Thương Mại",
+      "invoice_portion": 7.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 7.0,
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "payment_term_name": "Phú Mỹ Thương Mại",
+      "invoice_portion": 8.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 8.0,
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "payment_term_name": "An Bình Thương Mại",
+      "invoice_portion": 9.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 9.0,
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "payment_term_name": "Tân Cảng Thương Mại",
+      "invoice_portion": 10.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 10.0,
+      "description": "Tân Cảng Thương Mại"
+    },
+    {
+      "payment_term_name": "Vạn Xuân Thương Mại",
+      "invoice_portion": 11.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 11.0,
+      "description": "Vạn Xuân Thương Mại"
+    },
+    {
+      "payment_term_name": "Kim Liên Thương Mại",
+      "invoice_portion": 12.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 12.0,
+      "description": "Kim Liên Thương Mại"
+    },
+    {
+      "payment_term_name": "Bến Nghé Thương Mại",
+      "invoice_portion": 13.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 13.0,
+      "description": "Bến Nghé Thương Mại"
+    },
+    {
+      "payment_term_name": "Chí Linh Thương Mại",
+      "invoice_portion": 14.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 14.0,
+      "description": "Chí Linh Thương Mại"
+    },
+    {
+      "payment_term_name": "Hải Vân Thương Mại",
+      "invoice_portion": 15.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 15.0,
+      "description": "Hải Vân Thương Mại"
+    },
+    {
+      "payment_term_name": "Sông Đà Thương Mại",
+      "invoice_portion": 16.0,
+      "due_date_based_on": "Day(s) after invoice date",
+      "discount_type": "Percentage",
+      "discount": 16.0,
+      "description": "Sông Đà Thương Mại"
+    },
+    {
+      "payment_term_name": "Ba Đình Thương Mại",
+      "invoice_portion": 17.0,
+      "due_date_based_on": "Day(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 17.0,
+      "description": "Ba Đình Thương Mại"
+    },
+    {
+      "payment_term_name": "Mê Linh Thương Mại",
+      "invoice_portion": 18.0,
+      "due_date_based_on": "Month(s) after the end of the invoice month",
+      "discount_type": "Percentage",
+      "discount": 18.0,
+      "description": "Mê Linh Thương Mại"
+    }
+  ],
+  "Plant Floor": [
+    {
+      "floor_name": "Trường Sơn Thương Mại"
+    },
+    {
+      "floor_name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "floor_name": "Hồng Hà Thương Mại"
+    },
+    {
+      "floor_name": "Cửu Long Thương Mại"
+    },
+    {
+      "floor_name": "Lam Sơn Thương Mại"
+    },
+    {
+      "floor_name": "Đông Đô Thương Mại"
+    },
+    {
+      "floor_name": "Thăng Long Thương Mại"
+    },
+    {
+      "floor_name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "floor_name": "An Bình Thương Mại"
+    },
+    {
+      "floor_name": "Tân Cảng Thương Mại"
+    },
+    {
+      "floor_name": "Vạn Xuân Thương Mại"
+    }
+  ],
+  "Process Deferred Accounting": [
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 3,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 6,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 9,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 12,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 15,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 18,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 21,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 24,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 27,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 30,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -33,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 33,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 33,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -36,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 36,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 36,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -39,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 39,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 39,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -42,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 42,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 42,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Income",
+      "posting_date": {
+        "__date__": -45,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 45,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 45,
+        "t": "Date"
+      }
+    },
+    {
+      "company": {
+        "__link__": "Company"
+      },
+      "type": "Expense",
+      "posting_date": {
+        "__date__": -48,
+        "t": "Date"
+      },
+      "start_date": {
+        "__date__": 48,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 48,
+        "t": "Date"
+      }
+    }
+  ],
+  "Project Type": [
+    {
+      "project_type": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "project_type": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "project_type": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "project_type": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "project_type": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "project_type": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "project_type": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "project_type": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "project_type": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "project_type": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại"
+    }
+  ],
+  "Quality Inspection Parameter": [
+    {
+      "parameter": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "parameter": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "parameter": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "parameter": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "parameter": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "parameter": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "parameter": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "parameter": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "parameter": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "parameter": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại"
+    },
+    {
+      "parameter": "Vạn Xuân Thương Mại",
+      "description": "Vạn Xuân Thương Mại"
+    },
+    {
+      "parameter": "Kim Liên Thương Mại",
+      "description": "Kim Liên Thương Mại"
+    },
+    {
+      "parameter": "Bến Nghé Thương Mại",
+      "description": "Bến Nghé Thương Mại"
+    },
+    {
+      "parameter": "Chí Linh Thương Mại",
+      "description": "Chí Linh Thương Mại"
+    },
+    {
+      "parameter": "Hải Vân Thương Mại",
+      "description": "Hải Vân Thương Mại"
+    },
+    {
+      "parameter": "Sông Đà Thương Mại",
+      "description": "Sông Đà Thương Mại"
+    },
+    {
+      "parameter": "Ba Đình Thương Mại",
+      "description": "Ba Đình Thương Mại"
+    }
+  ],
+  "Quality Inspection Parameter Group": [
+    {
+      "group_name": "Trường Sơn Thương Mại"
+    },
+    {
+      "group_name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "group_name": "Hồng Hà Thương Mại"
+    },
+    {
+      "group_name": "Cửu Long Thương Mại"
+    },
+    {
+      "group_name": "Lam Sơn Thương Mại"
+    },
+    {
+      "group_name": "Đông Đô Thương Mại"
+    },
+    {
+      "group_name": "Thăng Long Thương Mại"
+    },
+    {
+      "group_name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "group_name": "An Bình Thương Mại"
+    },
+    {
+      "group_name": "Tân Cảng Thương Mại"
+    },
+    {
+      "group_name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "group_name": "Kim Liên Thương Mại"
+    },
+    {
+      "group_name": "Bến Nghé Thương Mại"
+    }
+  ],
+  "Quotation Lost Reason": [
+    {
+      "order_lost_reason": "Trường Sơn Thương Mại"
+    },
+    {
+      "order_lost_reason": "Bạch Đằng Thương Mại"
+    },
+    {
+      "order_lost_reason": "Hồng Hà Thương Mại"
+    },
+    {
+      "order_lost_reason": "Cửu Long Thương Mại"
+    },
+    {
+      "order_lost_reason": "Lam Sơn Thương Mại"
+    },
+    {
+      "order_lost_reason": "Đông Đô Thương Mại"
+    },
+    {
+      "order_lost_reason": "Thăng Long Thương Mại"
+    },
+    {
+      "order_lost_reason": "Phú Mỹ Thương Mại"
+    },
+    {
+      "order_lost_reason": "An Bình Thương Mại"
+    },
+    {
+      "order_lost_reason": "Tân Cảng Thương Mại"
+    },
+    {
+      "order_lost_reason": "Vạn Xuân Thương Mại"
+    },
+    {
+      "order_lost_reason": "Kim Liên Thương Mại"
+    },
+    {
+      "order_lost_reason": "Bến Nghé Thương Mại"
+    },
+    {
+      "order_lost_reason": "Chí Linh Thương Mại"
+    },
+    {
+      "order_lost_reason": "Hải Vân Thương Mại"
+    }
+  ],
+  "Sales Partner Type": [
+    {
+      "sales_partner_type": "Trường Sơn Thương Mại"
+    },
+    {
+      "sales_partner_type": "Bạch Đằng Thương Mại"
+    },
+    {
+      "sales_partner_type": "Hồng Hà Thương Mại"
+    },
+    {
+      "sales_partner_type": "Cửu Long Thương Mại"
+    },
+    {
+      "sales_partner_type": "Lam Sơn Thương Mại"
+    },
+    {
+      "sales_partner_type": "Đông Đô Thương Mại"
+    },
+    {
+      "sales_partner_type": "Thăng Long Thương Mại"
+    },
+    {
+      "sales_partner_type": "Phú Mỹ Thương Mại"
+    },
+    {
+      "sales_partner_type": "An Bình Thương Mại"
+    },
+    {
+      "sales_partner_type": "Tân Cảng Thương Mại"
+    },
+    {
+      "sales_partner_type": "Vạn Xuân Thương Mại"
+    },
+    {
+      "sales_partner_type": "Kim Liên Thương Mại"
+    }
+  ],
+  "Sales Stage": [
+    {
+      "stage_name": "Trường Sơn Thương Mại"
+    },
+    {
+      "stage_name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "stage_name": "Hồng Hà Thương Mại"
+    },
+    {
+      "stage_name": "Cửu Long Thương Mại"
+    },
+    {
+      "stage_name": "Lam Sơn Thương Mại"
+    },
+    {
+      "stage_name": "Đông Đô Thương Mại"
+    },
+    {
+      "stage_name": "Thăng Long Thương Mại"
+    },
+    {
+      "stage_name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "stage_name": "An Bình Thương Mại"
+    },
+    {
+      "stage_name": "Tân Cảng Thương Mại"
+    },
+    {
+      "stage_name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "stage_name": "Kim Liên Thương Mại"
+    }
+  ],
+  "Share Type": [
+    {
+      "title": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "title": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "title": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "title": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "title": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "title": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "title": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "title": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "title": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "title": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại"
+    },
+    {
+      "title": "Vạn Xuân Thương Mại",
+      "description": "Vạn Xuân Thương Mại"
+    },
+    {
+      "title": "Kim Liên Thương Mại",
+      "description": "Kim Liên Thương Mại"
+    },
+    {
+      "title": "Bến Nghé Thương Mại",
+      "description": "Bến Nghé Thương Mại"
+    }
+  ],
+  "Shipment Parcel Template": [
+    {
+      "parcel_template_name": "Trường Sơn Thương Mại",
+      "length": 1.0,
+      "width": 1.0,
+      "height": 1.0,
+      "weight": 1.0
+    },
+    {
+      "parcel_template_name": "Bạch Đằng Thương Mại",
+      "length": 2.0,
+      "width": 2.0,
+      "height": 2.0,
+      "weight": 2.0
+    },
+    {
+      "parcel_template_name": "Hồng Hà Thương Mại",
+      "length": 3.0,
+      "width": 3.0,
+      "height": 3.0,
+      "weight": 3.0
+    },
+    {
+      "parcel_template_name": "Cửu Long Thương Mại",
+      "length": 4.0,
+      "width": 4.0,
+      "height": 4.0,
+      "weight": 4.0
+    },
+    {
+      "parcel_template_name": "Lam Sơn Thương Mại",
+      "length": 5.0,
+      "width": 5.0,
+      "height": 5.0,
+      "weight": 5.0
+    },
+    {
+      "parcel_template_name": "Đông Đô Thương Mại",
+      "length": 6.0,
+      "width": 6.0,
+      "height": 6.0,
+      "weight": 6.0
+    },
+    {
+      "parcel_template_name": "Thăng Long Thương Mại",
+      "length": 7.0,
+      "width": 7.0,
+      "height": 7.0,
+      "weight": 7.0
+    },
+    {
+      "parcel_template_name": "Phú Mỹ Thương Mại",
+      "length": 8.0,
+      "width": 8.0,
+      "height": 8.0,
+      "weight": 8.0
+    },
+    {
+      "parcel_template_name": "An Bình Thương Mại",
+      "length": 9.0,
+      "width": 9.0,
+      "height": 9.0,
+      "weight": 9.0
+    },
+    {
+      "parcel_template_name": "Tân Cảng Thương Mại",
+      "length": 10.0,
+      "width": 10.0,
+      "height": 10.0,
+      "weight": 10.0
+    },
+    {
+      "parcel_template_name": "Vạn Xuân Thương Mại",
+      "length": 11.0,
+      "width": 11.0,
+      "height": 11.0,
+      "weight": 11.0
+    },
+    {
+      "parcel_template_name": "Kim Liên Thương Mại",
+      "length": 12.0,
+      "width": 12.0,
+      "height": 12.0,
+      "weight": 12.0
+    },
+    {
+      "parcel_template_name": "Bến Nghé Thương Mại",
+      "length": 13.0,
+      "width": 13.0,
+      "height": 13.0,
+      "weight": 13.0
+    },
+    {
+      "parcel_template_name": "Chí Linh Thương Mại",
+      "length": 14.0,
+      "width": 14.0,
+      "height": 14.0,
+      "weight": 14.0
+    },
+    {
+      "parcel_template_name": "Hải Vân Thương Mại",
+      "length": 15.0,
+      "width": 15.0,
+      "height": 15.0,
+      "weight": 15.0
+    },
+    {
+      "parcel_template_name": "Sông Đà Thương Mại",
+      "length": 16.0,
+      "width": 16.0,
+      "height": 16.0,
+      "weight": 16.0
+    },
+    {
+      "parcel_template_name": "Ba Đình Thương Mại",
+      "length": 17.0,
+      "width": 17.0,
+      "height": 17.0,
+      "weight": 17.0
+    },
+    {
+      "parcel_template_name": "Mê Linh Thương Mại",
+      "length": 18.0,
+      "width": 18.0,
+      "height": 18.0,
+      "weight": 18.0
+    },
+    {
+      "parcel_template_name": "Nhật Tân Thương Mại",
+      "length": 19.0,
+      "width": 19.0,
+      "height": 19.0,
+      "weight": 19.0
+    },
+    {
+      "parcel_template_name": "Yên Bái Thương Mại",
+      "length": 20.0,
+      "width": 20.0,
+      "height": 20.0,
+      "weight": 20.0
+    }
+  ],
+  "Stock Entry Type": [
+    {
+      "purpose": "Material Issue",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Kim Liên Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Bến Nghé Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Chí Linh Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Hải Vân Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Sông Đà Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Ba Đình Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Mê Linh Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Nhật Tân Thương Mại"
+    },
+    {
+      "purpose": "Material Issue",
+      "name": "Yên Bái Thương Mại"
+    }
+  ],
+  "Subscription Plan": [
+    {
+      "plan_name": "Trường Sơn Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 1,
+      "product_price_id": "Trường Sơn Thương Mại"
+    },
+    {
+      "plan_name": "Bạch Đằng Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 2,
+      "product_price_id": "Bạch Đằng Thương Mại"
+    },
+    {
+      "plan_name": "Hồng Hà Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 3,
+      "product_price_id": "Hồng Hà Thương Mại"
+    },
+    {
+      "plan_name": "Cửu Long Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 4,
+      "product_price_id": "Cửu Long Thương Mại"
+    },
+    {
+      "plan_name": "Lam Sơn Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 5,
+      "product_price_id": "Lam Sơn Thương Mại"
+    },
+    {
+      "plan_name": "Đông Đô Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 6,
+      "product_price_id": "Đông Đô Thương Mại"
+    },
+    {
+      "plan_name": "Thăng Long Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 7,
+      "product_price_id": "Thăng Long Thương Mại"
+    },
+    {
+      "plan_name": "Phú Mỹ Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 8,
+      "product_price_id": "Phú Mỹ Thương Mại"
+    },
+    {
+      "plan_name": "An Bình Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 9,
+      "product_price_id": "An Bình Thương Mại"
+    },
+    {
+      "plan_name": "Tân Cảng Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 10,
+      "product_price_id": "Tân Cảng Thương Mại"
+    },
+    {
+      "plan_name": "Vạn Xuân Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 11,
+      "product_price_id": "Vạn Xuân Thương Mại"
+    },
+    {
+      "plan_name": "Kim Liên Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 12,
+      "product_price_id": "Kim Liên Thương Mại"
+    },
+    {
+      "plan_name": "Bến Nghé Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 13,
+      "product_price_id": "Bến Nghé Thương Mại"
+    },
+    {
+      "plan_name": "Chí Linh Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 14,
+      "product_price_id": "Chí Linh Thương Mại"
+    },
+    {
+      "plan_name": "Hải Vân Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Monthly Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 15,
+      "product_price_id": "Hải Vân Thương Mại"
+    },
+    {
+      "plan_name": "Sông Đà Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Fixed Rate",
+      "billing_interval": "Day",
+      "billing_interval_count": 16,
+      "product_price_id": "Sông Đà Thương Mại"
+    },
+    {
+      "plan_name": "Ba Đình Thương Mại",
+      "currency": {
+        "__link__": "Currency"
+      },
+      "item": {
+        "__link__": "Item"
+      },
+      "price_determination": "Based On Price List",
+      "billing_interval": "Day",
+      "billing_interval_count": 17,
+      "product_price_id": "Ba Đình Thương Mại"
+    }
+  ],
+  "Supplier Scorecard Standing": [
+    {
+      "standing_name": "Trường Sơn Thương Mại",
+      "standing_color": "Blue",
+      "min_grade": 1.0,
+      "max_grade": 1.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Bạch Đằng Thương Mại",
+      "standing_color": "Purple",
+      "min_grade": 2.0,
+      "max_grade": 2.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Hồng Hà Thương Mại",
+      "standing_color": "Green",
+      "min_grade": 3.0,
+      "max_grade": 3.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Cửu Long Thương Mại",
+      "standing_color": "Yellow",
+      "min_grade": 4.0,
+      "max_grade": 4.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Lam Sơn Thương Mại",
+      "standing_color": "Orange",
+      "min_grade": 5.0,
+      "max_grade": 5.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Đông Đô Thương Mại",
+      "standing_color": "Red",
+      "min_grade": 6.0,
+      "max_grade": 6.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Thăng Long Thương Mại",
+      "standing_color": "Blue",
+      "min_grade": 7.0,
+      "max_grade": 7.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Phú Mỹ Thương Mại",
+      "standing_color": "Purple",
+      "min_grade": 8.0,
+      "max_grade": 8.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "An Bình Thương Mại",
+      "standing_color": "Green",
+      "min_grade": 9.0,
+      "max_grade": 9.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Tân Cảng Thương Mại",
+      "standing_color": "Yellow",
+      "min_grade": 10.0,
+      "max_grade": 10.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Vạn Xuân Thương Mại",
+      "standing_color": "Orange",
+      "min_grade": 11.0,
+      "max_grade": 11.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Kim Liên Thương Mại",
+      "standing_color": "Red",
+      "min_grade": 12.0,
+      "max_grade": 12.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Bến Nghé Thương Mại",
+      "standing_color": "Blue",
+      "min_grade": 13.0,
+      "max_grade": 13.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Chí Linh Thương Mại",
+      "standing_color": "Purple",
+      "min_grade": 14.0,
+      "max_grade": 14.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Hải Vân Thương Mại",
+      "standing_color": "Green",
+      "min_grade": 15.0,
+      "max_grade": 15.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Sông Đà Thương Mại",
+      "standing_color": "Yellow",
+      "min_grade": 16.0,
+      "max_grade": 16.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    },
+    {
+      "standing_name": "Ba Đình Thương Mại",
+      "standing_color": "Orange",
+      "min_grade": 17.0,
+      "max_grade": 17.0,
+      "warn_rfqs": 0,
+      "warn_pos": 0,
+      "prevent_rfqs": 0,
+      "prevent_pos": 0,
+      "notify_supplier": 0,
+      "notify_employee": 0
+    }
+  ],
+  "Task Type": [
+    {
+      "weight": 1.0,
+      "description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "weight": 2.0,
+      "description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "weight": 3.0,
+      "description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "weight": 4.0,
+      "description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "weight": 5.0,
+      "description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "weight": 6.0,
+      "description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "weight": 7.0,
+      "description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "weight": 8.0,
+      "description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "weight": 9.0,
+      "description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "weight": 10.0,
+      "description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "weight": 11.0,
+      "description": "Vạn Xuân Thương Mại",
+      "name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "weight": 12.0,
+      "description": "Kim Liên Thương Mại",
+      "name": "Kim Liên Thương Mại"
+    },
+    {
+      "weight": 13.0,
+      "description": "Bến Nghé Thương Mại",
+      "name": "Bến Nghé Thương Mại"
+    },
+    {
+      "weight": 14.0,
+      "description": "Chí Linh Thương Mại",
+      "name": "Chí Linh Thương Mại"
+    },
+    {
+      "weight": 15.0,
+      "description": "Hải Vân Thương Mại",
+      "name": "Hải Vân Thương Mại"
+    },
+    {
+      "weight": 16.0,
+      "description": "Sông Đà Thương Mại",
+      "name": "Sông Đà Thương Mại"
+    }
+  ],
+  "Tax Category": [
+    {
+      "title": "Trường Sơn Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Bạch Đằng Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Hồng Hà Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Cửu Long Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Lam Sơn Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Đông Đô Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Thăng Long Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Phú Mỹ Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "An Bình Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Tân Cảng Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Vạn Xuân Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Kim Liên Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Bến Nghé Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Chí Linh Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Hải Vân Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Sông Đà Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Ba Đình Thương Mại",
+      "disabled": 0
+    },
+    {
+      "title": "Mê Linh Thương Mại",
+      "disabled": 0
+    }
+  ],
+  "Tax Withholding Group": [
+    {
+      "group_name": "Trường Sơn Thương Mại"
+    },
+    {
+      "group_name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "group_name": "Hồng Hà Thương Mại"
+    },
+    {
+      "group_name": "Cửu Long Thương Mại"
+    },
+    {
+      "group_name": "Lam Sơn Thương Mại"
+    },
+    {
+      "group_name": "Đông Đô Thương Mại"
+    },
+    {
+      "group_name": "Thăng Long Thương Mại"
+    },
+    {
+      "group_name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "group_name": "An Bình Thương Mại"
+    },
+    {
+      "group_name": "Tân Cảng Thương Mại"
+    },
+    {
+      "group_name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "group_name": "Kim Liên Thương Mại"
+    },
+    {
+      "group_name": "Bến Nghé Thương Mại"
+    },
+    {
+      "group_name": "Chí Linh Thương Mại"
+    },
+    {
+      "group_name": "Hải Vân Thương Mại"
+    },
+    {
+      "group_name": "Sông Đà Thương Mại"
+    },
+    {
+      "group_name": "Ba Đình Thương Mại"
+    },
+    {
+      "group_name": "Mê Linh Thương Mại"
+    }
+  ],
+  "UOM Category": [
+    {
+      "category_name": "Trường Sơn Thương Mại"
+    },
+    {
+      "category_name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "category_name": "Hồng Hà Thương Mại"
+    },
+    {
+      "category_name": "Cửu Long Thương Mại"
+    },
+    {
+      "category_name": "Lam Sơn Thương Mại"
+    },
+    {
+      "category_name": "Đông Đô Thương Mại"
+    },
+    {
+      "category_name": "Thăng Long Thương Mại"
+    },
+    {
+      "category_name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "category_name": "An Bình Thương Mại"
+    },
+    {
+      "category_name": "Tân Cảng Thương Mại"
+    },
+    {
+      "category_name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "category_name": "Kim Liên Thương Mại"
+    },
+    {
+      "category_name": "Bến Nghé Thương Mại"
+    }
+  ],
+  "UOM Conversion Factor": [
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 1.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 2.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 3.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 4.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 5.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 6.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 7.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 8.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 9.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 10.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 11.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 12.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 13.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 14.0
+    },
+    {
+      "category": {
+        "__link__": "UOM Category"
+      },
+      "from_uom": {
+        "__link__": "UOM"
+      },
+      "to_uom": {
+        "__link__": "UOM"
+      },
+      "value": 15.0
+    }
+  ],
+  "UTM Campaign": [
+    {
+      "slug": "Trường Sơn Thương Mại",
+      "campaign_description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "slug": "Bạch Đằng Thương Mại",
+      "campaign_description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "slug": "Hồng Hà Thương Mại",
+      "campaign_description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "slug": "Cửu Long Thương Mại",
+      "campaign_description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "slug": "Lam Sơn Thương Mại",
+      "campaign_description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "slug": "Đông Đô Thương Mại",
+      "campaign_description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "slug": "Thăng Long Thương Mại",
+      "campaign_description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "slug": "Phú Mỹ Thương Mại",
+      "campaign_description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "slug": "An Bình Thương Mại",
+      "campaign_description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "slug": "Tân Cảng Thương Mại",
+      "campaign_description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    }
+  ],
+  "UTM Medium": [
+    {
+      "slug": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "slug": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "slug": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "slug": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "slug": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "slug": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "slug": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "slug": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "slug": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "slug": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "slug": "Vạn Xuân Thương Mại",
+      "description": "Vạn Xuân Thương Mại",
+      "name": "Vạn Xuân Thương Mại"
+    },
+    {
+      "slug": "Kim Liên Thương Mại",
+      "description": "Kim Liên Thương Mại",
+      "name": "Kim Liên Thương Mại"
+    },
+    {
+      "slug": "Bến Nghé Thương Mại",
+      "description": "Bến Nghé Thương Mại",
+      "name": "Bến Nghé Thương Mại"
+    },
+    {
+      "slug": "Chí Linh Thương Mại",
+      "description": "Chí Linh Thương Mại",
+      "name": "Chí Linh Thương Mại"
+    },
+    {
+      "slug": "Hải Vân Thương Mại",
+      "description": "Hải Vân Thương Mại",
+      "name": "Hải Vân Thương Mại"
+    },
+    {
+      "slug": "Sông Đà Thương Mại",
+      "description": "Sông Đà Thương Mại",
+      "name": "Sông Đà Thương Mại"
+    },
+    {
+      "slug": "Ba Đình Thương Mại",
+      "description": "Ba Đình Thương Mại",
+      "name": "Ba Đình Thương Mại"
+    }
+  ],
+  "UTM Source": [
+    {
+      "slug": "Trường Sơn Thương Mại",
+      "description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "slug": "Bạch Đằng Thương Mại",
+      "description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "slug": "Hồng Hà Thương Mại",
+      "description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "slug": "Cửu Long Thương Mại",
+      "description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "slug": "Lam Sơn Thương Mại",
+      "description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "slug": "Đông Đô Thương Mại",
+      "description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "slug": "Thăng Long Thương Mại",
+      "description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "slug": "Phú Mỹ Thương Mại",
+      "description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "slug": "An Bình Thương Mại",
+      "description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "slug": "Tân Cảng Thương Mại",
+      "description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    },
+    {
+      "slug": "Vạn Xuân Thương Mại",
+      "description": "Vạn Xuân Thương Mại",
+      "name": "Vạn Xuân Thương Mại"
+    }
+  ],
+  "Vehicle": [
+    {
+      "license_plate": "Trường Sơn Thương Mại",
+      "make": "Trường Sơn Thương Mại",
+      "model": "Trường Sơn Thương Mại",
+      "last_odometer": 1,
+      "acquisition_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "location": "Trường Sơn Thương Mại",
+      "chassis_no": "Trường Sơn Thương Mại",
+      "vehicle_value": 1000000,
+      "insurance_company": "Trường Sơn Thương Mại",
+      "policy_no": "Trường Sơn Thương Mại",
+      "start_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "fuel_type": "Petrol",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "color": "Trường Sơn Thương Mại",
+      "wheels": 1,
+      "doors": 1
+    },
+    {
+      "license_plate": "Bạch Đằng Thương Mại",
+      "make": "Bạch Đằng Thương Mại",
+      "model": "Bạch Đằng Thương Mại",
+      "last_odometer": 2,
+      "acquisition_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "location": "Bạch Đằng Thương Mại",
+      "chassis_no": "Bạch Đằng Thương Mại",
+      "vehicle_value": 1250000,
+      "insurance_company": "Bạch Đằng Thương Mại",
+      "policy_no": "Bạch Đằng Thương Mại",
+      "start_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "fuel_type": "Diesel",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "color": "Bạch Đằng Thương Mại",
+      "wheels": 2,
+      "doors": 2
+    },
+    {
+      "license_plate": "Hồng Hà Thương Mại",
+      "make": "Hồng Hà Thương Mại",
+      "model": "Hồng Hà Thương Mại",
+      "last_odometer": 3,
+      "acquisition_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "location": "Hồng Hà Thương Mại",
+      "chassis_no": "Hồng Hà Thương Mại",
+      "vehicle_value": 1500000,
+      "insurance_company": "Hồng Hà Thương Mại",
+      "policy_no": "Hồng Hà Thương Mại",
+      "start_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "fuel_type": "Natural Gas",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "color": "Hồng Hà Thương Mại",
+      "wheels": 3,
+      "doors": 3
+    },
+    {
+      "license_plate": "Cửu Long Thương Mại",
+      "make": "Cửu Long Thương Mại",
+      "model": "Cửu Long Thương Mại",
+      "last_odometer": 4,
+      "acquisition_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "location": "Cửu Long Thương Mại",
+      "chassis_no": "Cửu Long Thương Mại",
+      "vehicle_value": 1750000,
+      "insurance_company": "Cửu Long Thương Mại",
+      "policy_no": "Cửu Long Thương Mại",
+      "start_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "fuel_type": "Electric",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "color": "Cửu Long Thương Mại",
+      "wheels": 4,
+      "doors": 4
+    },
+    {
+      "license_plate": "Lam Sơn Thương Mại",
+      "make": "Lam Sơn Thương Mại",
+      "model": "Lam Sơn Thương Mại",
+      "last_odometer": 5,
+      "acquisition_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "location": "Lam Sơn Thương Mại",
+      "chassis_no": "Lam Sơn Thương Mại",
+      "vehicle_value": 2000000,
+      "insurance_company": "Lam Sơn Thương Mại",
+      "policy_no": "Lam Sơn Thương Mại",
+      "start_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "fuel_type": "Petrol",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "color": "Lam Sơn Thương Mại",
+      "wheels": 5,
+      "doors": 5
+    },
+    {
+      "license_plate": "Đông Đô Thương Mại",
+      "make": "Đông Đô Thương Mại",
+      "model": "Đông Đô Thương Mại",
+      "last_odometer": 6,
+      "acquisition_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "location": "Đông Đô Thương Mại",
+      "chassis_no": "Đông Đô Thương Mại",
+      "vehicle_value": 2250000,
+      "insurance_company": "Đông Đô Thương Mại",
+      "policy_no": "Đông Đô Thương Mại",
+      "start_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "fuel_type": "Diesel",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "color": "Đông Đô Thương Mại",
+      "wheels": 6,
+      "doors": 6
+    },
+    {
+      "license_plate": "Thăng Long Thương Mại",
+      "make": "Thăng Long Thương Mại",
+      "model": "Thăng Long Thương Mại",
+      "last_odometer": 7,
+      "acquisition_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "location": "Thăng Long Thương Mại",
+      "chassis_no": "Thăng Long Thương Mại",
+      "vehicle_value": 2500000,
+      "insurance_company": "Thăng Long Thương Mại",
+      "policy_no": "Thăng Long Thương Mại",
+      "start_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "fuel_type": "Natural Gas",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "color": "Thăng Long Thương Mại",
+      "wheels": 7,
+      "doors": 7
+    },
+    {
+      "license_plate": "Phú Mỹ Thương Mại",
+      "make": "Phú Mỹ Thương Mại",
+      "model": "Phú Mỹ Thương Mại",
+      "last_odometer": 8,
+      "acquisition_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "location": "Phú Mỹ Thương Mại",
+      "chassis_no": "Phú Mỹ Thương Mại",
+      "vehicle_value": 2750000,
+      "insurance_company": "Phú Mỹ Thương Mại",
+      "policy_no": "Phú Mỹ Thương Mại",
+      "start_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "fuel_type": "Electric",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "color": "Phú Mỹ Thương Mại",
+      "wheels": 8,
+      "doors": 8
+    },
+    {
+      "license_plate": "An Bình Thương Mại",
+      "make": "An Bình Thương Mại",
+      "model": "An Bình Thương Mại",
+      "last_odometer": 9,
+      "acquisition_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "location": "An Bình Thương Mại",
+      "chassis_no": "An Bình Thương Mại",
+      "vehicle_value": 3000000,
+      "insurance_company": "An Bình Thương Mại",
+      "policy_no": "An Bình Thương Mại",
+      "start_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "fuel_type": "Petrol",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "color": "An Bình Thương Mại",
+      "wheels": 9,
+      "doors": 9
+    },
+    {
+      "license_plate": "Tân Cảng Thương Mại",
+      "make": "Tân Cảng Thương Mại",
+      "model": "Tân Cảng Thương Mại",
+      "last_odometer": 10,
+      "acquisition_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "location": "Tân Cảng Thương Mại",
+      "chassis_no": "Tân Cảng Thương Mại",
+      "vehicle_value": 3250000,
+      "insurance_company": "Tân Cảng Thương Mại",
+      "policy_no": "Tân Cảng Thương Mại",
+      "start_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "end_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "fuel_type": "Diesel",
+      "uom": {
+        "__link__": "UOM"
+      },
+      "carbon_check_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "color": "Tân Cảng Thương Mại",
+      "wheels": 10,
+      "doors": 10
+    }
+  ],
+  "Video": [
+    {
+      "title": "Trường Sơn Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo01.example.com",
+      "publish_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "duration": 1.0,
+      "description": "Trường Sơn Thương Mại"
+    },
+    {
+      "title": "Bạch Đằng Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo02.example.com",
+      "publish_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "duration": 2.0,
+      "description": "Bạch Đằng Thương Mại"
+    },
+    {
+      "title": "Hồng Hà Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo03.example.com",
+      "publish_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "duration": 3.0,
+      "description": "Hồng Hà Thương Mại"
+    },
+    {
+      "title": "Cửu Long Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo04.example.com",
+      "publish_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "duration": 4.0,
+      "description": "Cửu Long Thương Mại"
+    },
+    {
+      "title": "Lam Sơn Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo05.example.com",
+      "publish_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "duration": 5.0,
+      "description": "Lam Sơn Thương Mại"
+    },
+    {
+      "title": "Đông Đô Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo06.example.com",
+      "publish_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "duration": 6.0,
+      "description": "Đông Đô Thương Mại"
+    },
+    {
+      "title": "Thăng Long Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo07.example.com",
+      "publish_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "duration": 7.0,
+      "description": "Thăng Long Thương Mại"
+    },
+    {
+      "title": "Phú Mỹ Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo08.example.com",
+      "publish_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "duration": 8.0,
+      "description": "Phú Mỹ Thương Mại"
+    },
+    {
+      "title": "An Bình Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo09.example.com",
+      "publish_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "duration": 9.0,
+      "description": "An Bình Thương Mại"
+    },
+    {
+      "title": "Tân Cảng Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo10.example.com",
+      "publish_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "duration": 10.0,
+      "description": "Tân Cảng Thương Mại"
+    },
+    {
+      "title": "Vạn Xuân Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo11.example.com",
+      "publish_date": {
+        "__date__": -33,
+        "t": "Date"
+      },
+      "duration": 11.0,
+      "description": "Vạn Xuân Thương Mại"
+    },
+    {
+      "title": "Kim Liên Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo12.example.com",
+      "publish_date": {
+        "__date__": -36,
+        "t": "Date"
+      },
+      "duration": 12.0,
+      "description": "Kim Liên Thương Mại"
+    },
+    {
+      "title": "Bến Nghé Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo13.example.com",
+      "publish_date": {
+        "__date__": -39,
+        "t": "Date"
+      },
+      "duration": 13.0,
+      "description": "Bến Nghé Thương Mại"
+    },
+    {
+      "title": "Chí Linh Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo14.example.com",
+      "publish_date": {
+        "__date__": -42,
+        "t": "Date"
+      },
+      "duration": 14.0,
+      "description": "Chí Linh Thương Mại"
+    },
+    {
+      "title": "Hải Vân Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo15.example.com",
+      "publish_date": {
+        "__date__": -45,
+        "t": "Date"
+      },
+      "duration": 15.0,
+      "description": "Hải Vân Thương Mại"
+    },
+    {
+      "title": "Sông Đà Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo16.example.com",
+      "publish_date": {
+        "__date__": -48,
+        "t": "Date"
+      },
+      "duration": 16.0,
+      "description": "Sông Đà Thương Mại"
+    },
+    {
+      "title": "Ba Đình Thương Mại",
+      "provider": "YouTube",
+      "url": "https://demo17.example.com",
+      "publish_date": {
+        "__date__": -51,
+        "t": "Date"
+      },
+      "duration": 17.0,
+      "description": "Ba Đình Thương Mại"
+    },
+    {
+      "title": "Mê Linh Thương Mại",
+      "provider": "Vimeo",
+      "url": "https://demo18.example.com",
+      "publish_date": {
+        "__date__": -54,
+        "t": "Date"
+      },
+      "duration": 18.0,
+      "description": "Mê Linh Thương Mại"
+    }
+  ],
+  "Warehouse Type": [
+    {
+      "description": "Trường Sơn Thương Mại",
+      "name": "Trường Sơn Thương Mại"
+    },
+    {
+      "description": "Bạch Đằng Thương Mại",
+      "name": "Bạch Đằng Thương Mại"
+    },
+    {
+      "description": "Hồng Hà Thương Mại",
+      "name": "Hồng Hà Thương Mại"
+    },
+    {
+      "description": "Cửu Long Thương Mại",
+      "name": "Cửu Long Thương Mại"
+    },
+    {
+      "description": "Lam Sơn Thương Mại",
+      "name": "Lam Sơn Thương Mại"
+    },
+    {
+      "description": "Đông Đô Thương Mại",
+      "name": "Đông Đô Thương Mại"
+    },
+    {
+      "description": "Thăng Long Thương Mại",
+      "name": "Thăng Long Thương Mại"
+    },
+    {
+      "description": "Phú Mỹ Thương Mại",
+      "name": "Phú Mỹ Thương Mại"
+    },
+    {
+      "description": "An Bình Thương Mại",
+      "name": "An Bình Thương Mại"
+    },
+    {
+      "description": "Tân Cảng Thương Mại",
+      "name": "Tân Cảng Thương Mại"
+    }
+  ],
+  "Warranty Claim": [
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -3,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Trường Sơn Thương Mại",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 3,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -3,
+        "t": "Datetime"
+      },
+      "resolution_details": "Trường Sơn Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Trường Sơn Thương Mại",
+      "from_company": "Trường Sơn Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -6,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Bạch Đằng Thương Mại",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 6,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -6,
+        "t": "Datetime"
+      },
+      "resolution_details": "Bạch Đằng Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Bạch Đằng Thương Mại",
+      "from_company": "Bạch Đằng Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -9,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Hồng Hà Thương Mại",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 9,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -9,
+        "t": "Datetime"
+      },
+      "resolution_details": "Hồng Hà Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Hồng Hà Thương Mại",
+      "from_company": "Hồng Hà Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -12,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Cửu Long Thương Mại",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 12,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -12,
+        "t": "Datetime"
+      },
+      "resolution_details": "Cửu Long Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Cửu Long Thương Mại",
+      "from_company": "Cửu Long Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -15,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Lam Sơn Thương Mại",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 15,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -15,
+        "t": "Datetime"
+      },
+      "resolution_details": "Lam Sơn Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Lam Sơn Thương Mại",
+      "from_company": "Lam Sơn Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -18,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Đông Đô Thương Mại",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 18,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -18,
+        "t": "Datetime"
+      },
+      "resolution_details": "Đông Đô Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Đông Đô Thương Mại",
+      "from_company": "Đông Đô Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -21,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Thăng Long Thương Mại",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 21,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -21,
+        "t": "Datetime"
+      },
+      "resolution_details": "Thăng Long Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Thăng Long Thương Mại",
+      "from_company": "Thăng Long Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -24,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Phú Mỹ Thương Mại",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 24,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -24,
+        "t": "Datetime"
+      },
+      "resolution_details": "Phú Mỹ Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Phú Mỹ Thương Mại",
+      "from_company": "Phú Mỹ Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -27,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "An Bình Thương Mại",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 27,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -27,
+        "t": "Datetime"
+      },
+      "resolution_details": "An Bình Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "An Bình Thương Mại",
+      "from_company": "An Bình Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -30,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Tân Cảng Thương Mại",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 30,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -30,
+        "t": "Datetime"
+      },
+      "resolution_details": "Tân Cảng Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Tân Cảng Thương Mại",
+      "from_company": "Tân Cảng Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -33,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Vạn Xuân Thương Mại",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 33,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 33,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -33,
+        "t": "Datetime"
+      },
+      "resolution_details": "Vạn Xuân Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Vạn Xuân Thương Mại",
+      "from_company": "Vạn Xuân Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -36,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Kim Liên Thương Mại",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 36,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 36,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -36,
+        "t": "Datetime"
+      },
+      "resolution_details": "Kim Liên Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Kim Liên Thương Mại",
+      "from_company": "Kim Liên Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -39,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Bến Nghé Thương Mại",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 39,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 39,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -39,
+        "t": "Datetime"
+      },
+      "resolution_details": "Bến Nghé Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Bến Nghé Thương Mại",
+      "from_company": "Bến Nghé Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -42,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Chí Linh Thương Mại",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 42,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 42,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -42,
+        "t": "Datetime"
+      },
+      "resolution_details": "Chí Linh Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Chí Linh Thương Mại",
+      "from_company": "Chí Linh Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -45,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Hải Vân Thương Mại",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 45,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 45,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -45,
+        "t": "Datetime"
+      },
+      "resolution_details": "Hải Vân Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Hải Vân Thương Mại",
+      "from_company": "Hải Vân Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -48,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Sông Đà Thương Mại",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 48,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 48,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -48,
+        "t": "Datetime"
+      },
+      "resolution_details": "Sông Đà Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Sông Đà Thương Mại",
+      "from_company": "Sông Đà Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -51,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Ba Đình Thương Mại",
+      "warranty_amc_status": "Under Warranty",
+      "warranty_expiry_date": {
+        "__date__": 51,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 51,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -51,
+        "t": "Datetime"
+      },
+      "resolution_details": "Ba Đình Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Ba Đình Thương Mại",
+      "from_company": "Ba Đình Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -54,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Mê Linh Thương Mại",
+      "warranty_amc_status": "Out of Warranty",
+      "warranty_expiry_date": {
+        "__date__": 54,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 54,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -54,
+        "t": "Datetime"
+      },
+      "resolution_details": "Mê Linh Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Mê Linh Thương Mại",
+      "from_company": "Mê Linh Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -57,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Nhật Tân Thương Mại",
+      "warranty_amc_status": "Under AMC",
+      "warranty_expiry_date": {
+        "__date__": 57,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 57,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -57,
+        "t": "Datetime"
+      },
+      "resolution_details": "Nhật Tân Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Nhật Tân Thương Mại",
+      "from_company": "Nhật Tân Thương Mại"
+    },
+    {
+      "naming_series": "SER-WRN-.YYYY.-",
+      "status": "Open",
+      "complaint_date": {
+        "__date__": -60,
+        "t": "Date"
+      },
+      "customer": {
+        "__link__": "Customer"
+      },
+      "complaint": "Yên Bái Thương Mại",
+      "warranty_amc_status": "Out of AMC",
+      "warranty_expiry_date": {
+        "__date__": 60,
+        "t": "Date"
+      },
+      "amc_expiry_date": {
+        "__date__": 60,
+        "t": "Date"
+      },
+      "resolution_date": {
+        "__date__": -60,
+        "t": "Datetime"
+      },
+      "resolution_details": "Yên Bái Thương Mại",
+      "company": {
+        "__link__": "Company"
+      },
+      "complaint_raised_by": "Yên Bái Thương Mại",
+      "from_company": "Yên Bái Thương Mại"
+    }
+  ]
+}

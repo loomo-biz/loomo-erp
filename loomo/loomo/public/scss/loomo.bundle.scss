@@ -1,0 +1,18 @@
+/* Loomo Desk reskin — built-in, variable-first (see LOOMO_ARCHITECTURE.md).
+ * Compiled by `bench build --app loomo` -> loomo.bundle.css, loaded via
+ * loomo/hooks.py: app_include_css = "loomo.bundle.css".
+ *
+ * This file is imports ONLY — one concern per file in ./loomo/*.scss (see
+ * erpnext-desk-theming skill's "File convention" / "Adding a new token/CSS
+ * file"). Import order matters: fonts/tokens first, frappe-map next so its
+ * `:root` overrides land before the Desk-only component overrides that
+ * reference them. loomo-web.bundle.scss mirrors the token imports (not the
+ * loomo-desk one — that's Desk-only) — keep both in sync.
+ */
+@import "./loomo/fonts";
+@import "./loomo/light/colors";
+@import "./loomo/light/typography";
+@import "./loomo/light/spacing";
+@import "./loomo/light/elevation";
+@import "./loomo/light/frappe-map";
+@import "./loomo-desk/components";

@@ -1,0 +1,61 @@
+/* ==========================================================================
+   LOOMO · SPACING & RADIUS TOKENS
+   4px base grid — matches Frappe's padding/margin scale.
+   Pill radius on buttons echoes the rounded Loomo CTA.
+   ========================================================================== */
+
+[data-theme="loomo light"] {
+  /* ---- Spacing scale (4px grid) ------------------------------------------- */
+  --space-1: 4px;
+  --space-5px: 5px;
+  --space-2: 8px;
+  --space-10px: 10px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Gap & widget spacing tokens */
+  --widget-gap: 5px;
+  --gap-sm: 5px;
+
+  /* Frappe padding aliases */
+  --padding-xs: var(--space-1);
+  --padding-sm: var(--space-2);
+  --padding-md: var(--space-3);
+  --padding-lg: var(--space-4);
+  --padding-xl: var(--space-6);
+
+  /* ---- Radius (softer, airier language) ------------------------------------ */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  /* small controls, chips */
+  --radius-md: 12px;
+  /* controls, dropdowns, small cards */
+  --radius-lg: 20px;
+  /* cards, panels           */
+  --radius-xl: 24px;
+  /* large / hero cards, modals */
+  --radius-pill: 999px;
+  /* buttons, indicator pills */
+
+  /* Semantic radius aliases */
+  --radius-card: 20px;
+  /* floating white cards      */
+  --radius-input: 18px;
+  /* inputs, selects, controls (large, soft) */
+
+  /* ---- Control heights (spacious, airy) ----------------------------------- */
+  --control-height-sm: 32px;
+  --control-height: 44px;
+  /* roomy but tighter than before */
+  --control-height-lg: 52px;
+
+  --navbar-height: 58px;
+  --page-head-height: 58px;
+  --border-width: 1px;
+}

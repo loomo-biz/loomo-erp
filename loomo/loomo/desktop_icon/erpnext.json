@@ -1,0 +1,19 @@
+{
+ "app": "loomo",
+ "creation": "2026-07-23 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 1,
+ "icon_type": "App",
+ "idx": 100,
+ "label": "ERPNext",
+ "link": "/app/home",
+ "link_type": "External",
+ "logo_url": "/assets/loomo/icons/desktop_icons/solid/erpnext.svg",
+ "modified": "2026-07-23 00:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "ERPNext",
+ "owner": "Administrator",
+ "roles": [],
+ "standard": 1
+}

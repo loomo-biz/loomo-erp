@@ -1,0 +1,21 @@
+{
+ "app": "loomo",
+ "creation": "2026-10-29 00:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon": "tax_&_benefits",
+ "icon_type": "Link",
+ "idx": 1,
+ "label": "Tax & Benefits",
+ "link_to": "Tax & Benefits",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-10-29 00:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "Tax & Benefits",
+ "owner": "Administrator",
+ "parent_icon": "",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

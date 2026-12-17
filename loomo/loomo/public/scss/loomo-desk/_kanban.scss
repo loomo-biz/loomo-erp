@@ -1,0 +1,16 @@
+/* ==========================================================================
+   LOOMO · Kanban board view
+   Column/card backgrounds, borders, radii already inherit the Loomo palette
+   via frappe-map.scss's gray and border-radius remaps (desk/kanban.scss is
+   variable-driven) — only the CTA text color and card hover-lift needed an
+   explicit rule.
+   ========================================================================== */
+
+.kanban-column .add-card:hover,
+.kanban-column-title.compose-column:hover {
+  color: var(--primary, #4f46e5);
+}
+
+.kanban-card-wrapper:hover .kanban-card {
+  box-shadow: var(--card-shadow-hover, 0 8px 30px rgba(0, 0, 0, 0.08));
+}

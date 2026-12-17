@@ -1,0 +1,286 @@
+/* ==========================================================================
+   LOOMO · Desktop launcher (frappe's default "desktop" landing route)
+   The icon grid is replaced at runtime by loomo.bundle.js (see the
+   `desktop_screen` handler) with `.loomo-custom-workspace` markup, appended
+   INSIDE `.desktop-container` so the header search bar and the right-click
+   "Edit Layout" menu (both bound to elements outside/on this container) keep
+   working. `.desktop-container` itself is `display:flex; justify-content:
+   center` (frappe/desk/page/desktop/desktop.css), which centers and shrinks
+   our full-bleed layout — override that here rather than in the JS template
+   so this stays a single, greppable place for the fix.
+   ========================================================================== */
+
+/* Frappe 16.5x dropped the `.navbar` class from this header (desktop.html), so `.navbar`'s
+   `background: var(--navbar-bg)` no longer reaches it and its own rule sets none. The header
+   is `position: sticky`, so the hero and module cards scrolled up through it. */
+body.desktop-page .desktop-navbar {
+  background: var(--navbar-bg);
+}
+
+.desktop-container {
+  width: 100% !important;
+  justify-content: stretch !important;
+  align-items: stretch !important;
+
+  .loomo-custom-workspace {
+    width: 100% !important;
+  }
+}
+
+/* Module grid — cards built in JS from the REAL Desktop Icon list (see loomo.bundle.js
+   render_loomo_desktop_modules), one card per still-branded `.icon-container` clone. */
+.loomo-module-main {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+  position: relative;
+}
+
+.loomo-module-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.loomo-module-section-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-strong);
+  }
+}
+
+.loomo-module-section-bar {
+  width: 26px;
+  height: 3px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.loomo-module-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.loomo-module-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  box-shadow: rgba(31, 27, 80, 0.06) 0px 2px 8px;
+  text-decoration: none !important;
+  transition: box-shadow 160ms cubic-bezier(0.2, 0, 0, 1), border-color 160ms;
+
+  &:hover {
+    border-color: var(--primary) !important;
+    box-shadow: rgba(31, 27, 80, 0.12) 0px 4px 16px !important;
+  }
+
+  .loomo-module-icon {
+    display: block;
+    min-width: 46px;
+    min-height: 46px;
+
+    /* MUST be a direct-child (`>`) selector, not a descendant one: a Folder tile's
+       `.icon-container` (e.g. "Accounting") holds a NESTED mini-collage of its own
+       children, each ALSO wrapped in its own tiny `.icon-container` (frappe's
+       `.folder-icon` CSS sizes those via `--folder-thumbnail-icon-height`, ~16px). A
+       descendant selector here forced every one of those tiny nested boxes up to 46px
+       too, blowing the whole collage out past this card's bounds. */
+    >.icon-container {
+      border-radius: 14px !important;
+      display: grid !important;
+      place-items: center !important;
+
+      /* Everything EXCEPT a Folder's mini-collage gets forced to a uniform 46px square —
+         a single branded `<img>` scales cleanly to any box. The collage itself is left at
+         frappe's own native size (`--desktop-icon-dimension`, its own padding/gap math):
+         forcing IT into 46px too still came out visually broken (either the descendant
+         rule above blowing up its children, or clipping/squishing them via width+overflow
+         here) no matter how the constraint was applied — showing it undistorted, even at a
+         slightly different size than its neighbours, is the one option that reliably
+         isn't wrong. */
+      &:not(.folder-icon) {
+        width: 54px !important;
+        height: 54px !important;
+        overflow: hidden;
+
+        >img.app-icon {
+          width: 100% !important;
+          height: 100% !important;
+          object-fit: cover;
+          filter: drop-shadow(0 4px 10px rgba(79, 70, 229, 0.4));
+        }
+
+        /* Manufactured stand-in for Folder-type tiles (e.g. "Accounting" — see
+           build_loomo_module_card() in loomo.bundle.js for why). Same primary-gradient +
+           glow as the real `.icon-container:has(.desktop-alphabet)` letter-avatar rule in
+           _sidebar.scss, so all three non-branded tiles (Home / Accounting / Frappe
+           Framework) read as one family — reuses that rule's exact values rather than
+           inventing new ones, so the two stay in sync if it ever changes. 26px icon to
+           match a REAL branded icon's rendered size: 46px box, frappe's own stock
+           `.icon-container{padding:10px}` (desktop.css) leaves a 26px content area, and
+           `img.app-icon{width:100%}` above fills exactly that — not a separately chosen
+           number. */
+        &.loomo-folder-glyph {
+          background: var(--primary-gradient) !important;
+          filter: drop-shadow(0 4px 10px rgba(79, 70, 229, 0.4));
+
+          svg {
+            width: 26px !important;
+            height: 26px !important;
+          }
+        }
+      }
+    }
+  }
+
+  .loomo-module-icon>.icon-container {
+    &:has(>.loomo-folder-glyph) {
+      background: rgba(79, 70, 229, 0.01) !important;
+      filter: none !important;
+    }
+  }
+
+  .loomo-module-icon>.icon-container>.loomo-folder-glyph {
+    background: var(--primary-gradient) !important;
+    width: 34px;
+    height: 34px;
+    border-radius: 9.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 4px 10px rgba(79, 70, 229, .4)) !important;
+
+    >svg {
+      color: white !important;
+      height: 20px;
+      width: 20px;
+      font-weight: 900;
+    }
+
+    >.desktop-alphabet {
+      color: white !important;
+      font-size: 20px !important;
+      font-weight: 600 !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+  }
+
+  .loomo-module-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text-strong);
+  }
+
+  .loomo-module-desc {
+    margin-top: 3px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+}
+
+/* Edit Layout mode — this is frappe's OWN real tiles/DOM (`.desktop-icon`,
+   `.icons-container`, "Removed Icons" pane, Discard/Save buttons), shown as-is (see
+   watch_loomo_desktop_edit_mode() in loomo.bundle.js) while the card overlay is hidden, so
+   dragging/removing/re-adding icons keeps working exactly as upstream. Only cosmetic
+   overrides here — no structural changes. */
+.desktop-wrapper[data-mode="Edit"] {
+  .desktop-icon {
+    border-radius: 18px !important;
+    border-style: solid !important;
+    border-color: var(--border-color) !important;
+    background: var(--surface) !important;
+    box-shadow: rgba(31, 27, 80, 0.06) 0px 2px 8px !important;
+    transition: box-shadow 160ms, border-color 160ms, transform 160ms !important;
+
+    &:hover {
+      border-color: var(--primary) !important;
+      box-shadow: rgba(31, 27, 80, 0.12) 0px 4px 16px !important;
+      transform: translateY(-2px) !important;
+    }
+
+    &.desktop-edit-mode {
+      border-style: solid !important;
+      border-color: var(--border-color) !important;
+    }
+  }
+
+  .icon-container {
+    border-radius: 14px !important;
+  }
+
+  .hide-button {
+    background: var(--danger-gradient, #E24B4B) !important;
+    color: #fff !important;
+    box-shadow: rgba(31, 27, 80, 0.18) 0px 2px 6px !important;
+  }
+
+  .add-new-icon {
+    border-radius: 18px !important;
+    border-style: dashed !important;
+    border-color: var(--border-strong, var(--border-color)) !important;
+    color: var(--text-muted) !important;
+    background: transparent !important;
+
+    &:hover {
+      border-color: var(--primary) !important;
+      color: var(--primary) !important;
+    }
+  }
+
+  .edit-mode-buttons {
+    button {
+      border-radius: 999px !important;
+      height: 40px !important;
+      padding: 0 22px !important;
+      font-weight: var(--weight-semibold, 600) !important;
+      box-shadow: none !important;
+    }
+
+    .discard {
+      background: var(--surface) !important;
+      border: 1px solid var(--border-soft, var(--border-color)) !important;
+      color: var(--text-body) !important;
+    }
+
+    .save {
+      background: var(--primary-gradient) !important;
+      border: none !important;
+      color: #fff !important;
+      box-shadow: 0 8px 22px rgba(84, 46, 214, 0.32) !important;
+
+      &:hover {
+        background: var(--primary-gradient-hover) !important;
+      }
+    }
+  }
+}
+
+.desktop-pane {
+  border-left: 1px solid var(--border-color) !important;
+  background: var(--surface) !important;
+  box-shadow: rgba(31, 27, 80, 0.1) -4px 0px 24px !important;
+
+  .pane-header {
+    font-weight: var(--weight-semibold, 600) !important;
+    color: var(--text-strong) !important;
+  }
+}

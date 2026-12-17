@@ -1,0 +1,111 @@
+# LOOMO ERP with Docker Compose. Usage: docs/installation.md.
+#     cp docker/.env.example docker/.env   # then fill in every value
+#     docker compose -f docker/compose.yaml --env-file docker/.env up -d --build
+name: loomo-erp
+
+x-bench: &bench
+  image: loomo-erp:local
+  build:
+    context: ..
+    dockerfile: docker/Dockerfile
+  volumes:
+    - sites:/home/frappe/frappe-bench/sites
+    - logs:/home/frappe/frappe-bench/logs
+  restart: unless-stopped
+
+x-after-configure: &after-configure
+  depends_on:
+    configurator:
+      condition: service_completed_successfully
+
+services:
+  mariadb:
+    image: mariadb:10.6
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --skip-character-set-client-handshake
+      - --skip-innodb-read-only-compressed
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?set DB_ROOT_PASSWORD in docker/.env}
+    volumes:
+      - mariadb:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    restart: unless-stopped
+
+  # Redis 7.2: the last BSD-3-Clause release line (7.4 is RSALv2/SSPLv1).
+  redis-cache:
+    image: redis:7.2-alpine
+    command: ["redis-server", "--maxmemory", "512mb", "--maxmemory-policy", "allkeys-lru", "--save", ""]
+    restart: unless-stopped
+
+  redis-queue:
+    image: redis:7.2-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-queue:/data
+    restart: unless-stopped
+
+  # Creates the site on the first start, migrates it on later ones; then exits.
+  configurator:
+    <<: *bench
+    restart: "no"
+    working_dir: /home/frappe/frappe-bench
+    command: ["bash", "apps/docker/configure.sh"]
+    environment:
+      SITE_NAME: ${SITE_NAME:?set SITE_NAME in docker/.env}
+      DB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?set DB_ROOT_PASSWORD in docker/.env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      SOCKETIO_PORT: ${SOCKETIO_PORT:?set SOCKETIO_PORT in docker/.env}
+    depends_on:
+      mariadb:
+        condition: service_healthy
+      redis-cache:
+        condition: service_started
+      redis-queue:
+        condition: service_started
+
+  backend:
+    <<: [*bench, *after-configure]
+    working_dir: /home/frappe/frappe-bench/sites
+    command:
+      - gunicorn
+      - --bind=0.0.0.0:8000
+      - --worker-class=gthread
+      - --workers=2
+      - --threads=4
+      - --worker-tmp-dir=/dev/shm
+      - --timeout=180
+      - --pythonpath=/home/frappe/frappe-bench
+      - wsgi_statics:application
+    ports:
+      - "${WEB_BIND:?set WEB_BIND in docker/.env}:${WEB_PORT:?set WEB_PORT in docker/.env}:8000"
+
+  socketio:
+    <<: [*bench, *after-configure]
+    working_dir: /home/frappe/frappe-bench/sites
+    # socketio.js listens on socketio_port of common_site_config (SOCKETIO_PORT), the same port the
+    # browser connects to, so it is published unchanged.
+    command: ["node", "/home/frappe/frappe-bench/apps/frappe/socketio.js"]
+    ports:
+      - "${WEB_BIND:?set WEB_BIND in docker/.env}:${SOCKETIO_PORT:?set SOCKETIO_PORT in docker/.env}:${SOCKETIO_PORT}"
+
+  scheduler:
+    <<: [*bench, *after-configure]
+    working_dir: /home/frappe/frappe-bench
+    command: ["bench", "schedule"]
+
+  worker:
+    <<: [*bench, *after-configure]
+    working_dir: /home/frappe/frappe-bench
+    command: ["bench", "worker", "--queue", "default,short,long"]
+
+volumes:
+  sites:
+  logs:
+  mariadb:
+  redis-queue:

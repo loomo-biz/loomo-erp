@@ -1,0 +1,155 @@
+
+
+:root[data-theme="loomo light"] {
+   /* ---- Brand · Loomo gradient (identity + tiny accents ONLY) --------------
+     Extracted from the official logo. Reserve for the logo, brand moments,
+     and small highlights. Do NOT flood the data-dense UI with orange. */
+   --loomo-red: #FF500D;
+   /* gradient start (red-orange)  */
+   --loomo-orange: #FF8917;
+   /* gradient mid  (orange)       */
+   --loomo-amber: #FBB040;
+   /* gradient tail (amber highlight) */
+   --loomo-gradient: linear-gradient(135deg, #FF500D 0%, #FF8917 55%, #FBB040 100%);
+   --loomo-gradient-soft: linear-gradient(135deg, #FFF1E9 0%, #FFF6EC 100%);
+
+   /* ---- Brand · LOOMO rainbow (marketing wordmark + gradient headings) -----
+     The pink→purple→blue→cyan brand gradient used for the LOOMO wordmark and
+     the highlighted half of marketing headlines. Marketing surfaces only. */
+   --brand-pink: #E5308A;
+   --brand-violet: #8B5CF6;
+   --brand-indigo: #4F46E5;
+   --brand-blue: #2F7BF6;
+   --brand-cyan: #18B7E8;
+   --brand-rainbow: linear-gradient(100deg, #E5308A 0%, #9333EA 34%, #4F46E5 62%, #2F7BF6 82%, #18B7E8 100%);
+   --brand-rainbow-vivid: linear-gradient(115deg, #F0329A 0%, #8B5CF6 40%, #3B6FF6 72%, #16C0EC 100%);
+   /* Marketing CTA (Request Demo) — indigo → blue pill */
+   --brand-cta-gradient: linear-gradient(120deg, #6D28D9 0%, #2563EB 100%);
+   --brand-cta-gradient-hover: linear-gradient(120deg, #5B21B6 0%, #1D4ED8 100%);
+
+   /* ---- Blue ramp (kept — still used for info/links contexts outside primary) */
+   --blue-50: #EEF3FE;
+   --blue-100: #DCE6FD;
+   --blue-200: #BCCEFB;
+   --blue-300: #93AEF8;
+   --blue-400: #6389F4;
+   --blue-500: #3B6FF6;
+   --blue-600: #2F62E8;
+   --blue-700: #244FC4;
+   --blue-800: #1E42A6;
+   --blue-900: #17357F;
+
+   /* Indigo primary ramp (LOOMO product actions — matches the website CTA). */
+   --indigo-50: #EEF0FE;
+   --indigo-100: #E0E3FC;
+   --indigo-200: #C4C8FA;
+   --indigo-300: #A5A9F6;
+   --indigo-500: #635BFF;
+   --indigo-600: #4F46E5;
+   /* PRIMARY */
+   --indigo-700: #4338CA;
+   /* hover    */
+   --indigo-800: #3730A3;
+   /* pressed  */
+
+   /* Primary action gradient — LOOMO website CTA (indigo → blue pill). */
+   --primary-gradient: linear-gradient(120deg, #6D28D9 0%, #2563EB 100%);
+   --primary-gradient-hover: linear-gradient(120deg, #5B21B6 0%, #1D4ED8 100%);
+   /* Legacy alias — points at the primary gradient so existing usages follow. */
+   --cta-gradient: var(--primary-gradient);
+   --cta-gradient-hover: var(--primary-gradient-hover);
+
+   /* Soft danger gradient (Delete button) */
+   --danger-gradient: linear-gradient(135deg, #F2726E 0%, #E24B4B 100%);
+   --danger-gradient-hover: linear-gradient(135deg, #E75F5B 0%, #D13C3C 100%);
+
+   /* ---- Neutral gray ramp (maps onto Frappe --gray-*) ---------------------- */
+   --gray-50: #F7F9FB;
+   --gray-100: #F1F4F8;
+   --gray-200: #E6EBF1;
+   /* default borders / dividers */
+   --gray-300: #D5DDE6;
+   --gray-400: #AEB9C5;
+   --gray-500: #7C8996;
+   /* muted text */
+   --gray-600: #5A6673;
+   --gray-700: #3F4A57;
+   --gray-800: #29323D;
+   /* body text */
+   --gray-900: #161D26;
+   /* headings */
+
+   /* ---- Semantic · status ---------------------------------------------------
+     Danger is a cool crimson, deliberately distinct from the warm brand red
+     so "overdue / error" never reads as brand. */
+   --green-50: #E9F7EF;
+   --green-100: #CBEBD8;
+   --green-600: #16A34A;
+   --green-700: #12813B;
+   --amber-50: #FEF4E6;
+   --amber-100: #FCE6C2;
+   --amber-600: #D97706;
+   --amber-700: #B45309;
+   --red-50: #FDECEC;
+   --red-100: #F9D3D3;
+   --red-600: #DC2626;
+   --red-700: #B91C1C;
+   --sky-50: #E8F3FE;
+   --sky-100: #C9E2FC;
+   --sky-600: #2563EB;
+   --sky-700: #1D4ED8;
+
+   --success: var(--green-600);
+   --success-bg: var(--green-50);
+   --success-border: var(--green-100);
+   --warning: var(--amber-600);
+   --warning-bg: var(--amber-50);
+   --warning-border: var(--amber-100);
+   --danger: var(--red-600);
+   --danger-bg: var(--red-50);
+   --danger-border: var(--red-100);
+   --info: var(--sky-600);
+   --info-bg: var(--sky-50);
+   --info-border: var(--sky-100);
+
+   /* ---- Primary semantic aliases (indigo, per LOOMO website) --------------- */
+   --primary: var(--indigo-600);
+   --primary-hover: var(--indigo-700);
+   --primary-pressed: var(--indigo-800);
+   --primary-tint: var(--indigo-50);
+   /* selected rows, active nav bg */
+   --primary-tint-2: var(--indigo-100);
+   --primary-disabled: var(--indigo-200);
+   --link-color: var(--brand-indigo);
+
+   /* ---- Surfaces & text ----------------------------------------------------- */
+   --app-bg: #F7F6FC;
+   /* soft lavender-white (website wash base) */
+   --app-bg-2: #F1F4FE;
+   /* cool blue-tint zone */
+   --page-wash: linear-gradient(180deg, #FBFAFE 0%, #F4F8FF 100%);
+   --section-wash: linear-gradient(180deg, #F6F4FB 0%, #F4F8FE 40%, #FFFFFF 100%);
+   --surface: #FFFFFF;
+   /* cards / fg           */
+   --surface-muted: var(--gray-100);
+   /* subtle panels        */
+   --control-bg: #FCFBFF;
+   /* inputs (faint lavender-white) */
+   --sidebar-bg: #FFFFFF;
+   --navbar-bg: #FFFFFF;
+   --overlay: rgba(22, 29, 38, 0.45);
+
+   --text-strong: var(--gray-900);
+   --text-body: var(--gray-800);
+   --text-muted: var(--gray-500);
+   --text-light: var(--gray-400);
+   --text-on-primary: #FFFFFF;
+
+   --border-color: var(--gray-200);
+   --border-soft: #E0E0E3;
+   /* neutral gray border (deeper, minimal blue) */
+   --border-strong: var(--gray-300);
+   --focus-ring: rgba(99, 91, 255, 0.38);
+   /* indigo-500 @ 38% */
+   --focus-ring-solid: var(--indigo-500);
+}

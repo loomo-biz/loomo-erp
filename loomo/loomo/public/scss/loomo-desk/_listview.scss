@@ -1,0 +1,506 @@
+/* ==========================================================================
+   LOOMO DESK · List View, Tables, Datatable Grids & Status Indicators
+   ========================================================================== */
+
+/* List View table "card" + subject + checkbox — Loomo table CSS spec */
+.frappe-list {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.frappe-list .result-container {
+  flex: none !important;
+  min-height: auto !important;
+  height: auto !important;
+  padding: 10px;
+  /* NOT the scrolling element — see `.frappe-list .result` below. Its own scrollWidth stays
+     equal to clientWidth no matter how wide the rows get, because `.result` (its child)
+     absorbs the horizontal overflow into ITS OWN scroll box first. Measuring/scrolling this
+     element instead of `.result` was the actual bug behind the hint never triggering. */
+}
+
+/* "Scroll for more" chevron, next to the header's own "N of M ♡" count/like icons
+   (`.list-row-head .level-right` — see `list_scroll_hint.js`). Living there means it needs no
+   positioning of its own: same fixed spot, same row, same icon size as its neighbours.
+   Column widths above are a heuristic (`apply_column_widths()`) — some datasets will still
+   overflow a normal-width screen even when balanced, so rather than chase pixel-perfect
+   fitting forever, this surfaces an explicit, clickable hint that horizontal scroll is
+   available (clicking/Enter/Space scrolls the table forward — see `list_scroll_hint.js`'s
+   delegated click/keydown handlers). `list_scroll_hint.js` toggles `.has-more-right` on
+   `.result-container` based on actual scrollWidth vs clientWidth. */
+.loomo-list-scroll-hint {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  margin-right: var(--space-2);
+  padding: 2px;
+  border-radius: var(--radius-xs);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.loomo-list-scroll-hint:hover,
+.loomo-list-scroll-hint:focus-visible {
+  background-color: var(--gray-100);
+  color: var(--text-strong);
+  outline: none;
+}
+
+.loomo-list-scroll-hint:hover svg,
+.loomo-list-scroll-hint:focus-visible svg {
+  stroke: var(--text-strong);
+}
+
+.loomo-list-scroll-hint svg {
+  width: 14px;
+  height: 14px;
+  stroke: var(--text-muted);
+}
+
+.frappe-list .result-container.has-more-right .loomo-list-scroll-hint {
+  display: inline-flex;
+}
+
+.frappe-list .result {
+  background: var(--surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+  box-shadow: var(--card-shadow);
+  /* THIS is the element that actually scrolls horizontally — not `.result-container`
+     (frappe's own design put `overflow-x: auto` there instead; see that rule's comment).
+     Per the CSS overflow spec, an element with one axis set to anything other than
+     `visible` forces the OTHER axis to compute as `auto` instead of `visible` — so setting
+     `overflow-y: hidden` here (needed so `.result` doesn't grow an unwanted internal
+     vertical scrollbar) silently turned `overflow-x` into `auto` too, on THIS element,
+     regardless of what `.result-container` does. That's a real, spec-mandated browser
+     behavior, not a bug to fight — declared explicitly below so it's not accidentally
+     "simplified" away later. Consequence: `.result-container`'s own scrollWidth never
+     changes (its child intercepts the overflow first), so anything measuring/scrolling
+     "the list" — like `list_scroll_hint.js` — has to target `.result`, not
+     `.result-container`. `overflow-x: hidden` still returns at frappe's own mobile
+     breakpoint (`@media max-width: sm`), which stacks columns instead of scrolling. */
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex: none !important;
+  min-height: auto !important;
+  height: auto !important;
+}
+
+/* Frappe 16.5x makes `.result` `display: table` (list.scss, same selector chain as below).
+   A table box ignores `overflow`, so the rule above stopped clipping: the header background
+   and row separators painted over the card's rounded corners and `list_scroll_hint.js` had no
+   scroller to measure. Back to a block so `.result` is the scroll box again; `min-width: 100%`
+   keeps rows filling a narrow table, `width: auto` lets wide ones scroll. */
+.layout-main-section-wrapper:not(.disable-scrolling) .frappe-list .result-container .result {
+  display: block;
+  width: auto;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* List rows — zebra + hover + separator */
+.frappe-list .list-row {
+  border: none;
+  color: var(--text-body);
+}
+
+.frappe-list .list-row-container {
+  border-bottom: 1px solid var(--border-soft);
+  border-radius: 0;
+  transition: background-color var(--dur-base) var(--ease-standard);
+  padding-inline: 0 !important;
+}
+
+.frappe-list .list-row .level-left {
+  padding: 14px 10px;
+}
+
+.frappe-list .list-row .level-right {
+  padding: 14px 10px;
+}
+
+.frappe-list .list-row-container:last-child {
+  border-bottom: none;
+}
+
+.frappe-list .list-row-container:not(:has(.list-row-head)) {
+  background-color: var(--surface);
+}
+
+.frappe-list .list-row-container:hover,
+.frappe-list .list-row-container:focus,
+.frappe-list .list-row-container:focus-within,
+.frappe-list .list-row-container:active {
+  background-color: var(--gray-100) !important;
+}
+
+.frappe-list .list-row-container:focus .list-row,
+.frappe-list .list-row-container:focus-within .list-row,
+.frappe-list .list-row-container:active .list-row,
+.frappe-list .list-row .level-left {
+  background-color: transparent !important;
+}
+
+/* List header row */
+.frappe-list .list-row-head {
+  background-color: var(--surface);
+  font-size: var(--text-sm);
+  /* DS: 12px — was hardcoded */
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  color: var(--text-muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--border-soft);
+  height: auto;
+  border-radius: 0 !important;
+  border-bottom: none;
+}
+
+/* `.level-right` is `position: sticky; right: 0` (frappe core, list.scss) — it stays pinned
+   over the row's own content while the row scrolls horizontally underneath it, which only
+   reads correctly if its background is OPAQUE (masking the ID/subject text sliding behind
+   it). A transparent background here let the sticky icons float see-through on top of the
+   scrolling text — the "overlapping text" bug. Keep it opaque and in sync with whatever the
+   row's own background currently is (default surface, hover highlight, header surface). */
+.frappe-list .list-row-head .level-right,
+.frappe-list .list-row .level-right {
+  background-color: var(--surface) !important;
+  box-shadow: none !important;
+  border-left: none !important;
+  /* Match the container's own hover fade (below) so the two repaint in the same frame —
+     without this, the container's bg fades in over `--dur-base` while this sticky child's
+     bg (a separate box, painted independently) flips instantly, reading as a small patch
+     popping in ahead of the rest of the row. */
+  transition: background-color var(--dur-base) var(--ease-standard);
+}
+
+/* `:not(:has(.list-row-head))` keeps this OFF the header row: the header row's inner
+   `.list-row-head` box already paints an opaque `var(--surface)` over the whole container
+   (see rule above), so hovering near the header never actually needs a gray fill — but
+   without this exclusion, `.list-row-container:hover .level-right` (4 simple selectors)
+   out-specifies `.list-row-head .level-right` (3 simple selectors) and grays out just the
+   sticky counter/like chip while the rest of the header stays white. Confirmed live: the
+   "20 of 28 ♡" chip was turning gray on hover while the column labels beside it did not. */
+.frappe-list .list-row-container:not(:has(.list-row-head)):hover .level-right,
+.frappe-list .list-row-container:not(:has(.list-row-head)):focus .level-right,
+.frappe-list .list-row-container:not(:has(.list-row-head)):focus-within .level-right,
+.frappe-list .list-row-container:not(:has(.list-row-head)):active .level-right {
+  background-color: var(--gray-100) !important;
+}
+
+.frappe-list .list-row-head .list-row-col,
+.frappe-list .list-row-head .level-right,
+.frappe-list .list-row-head .list-subject,
+.frappe-list .list-row-head .list-subject .level-item {
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  font-weight: 500 !important;
+  color: var(--text-muted) !important;
+}
+
+/* Subject (first column): Loomo strong text */
+.frappe-list .list-row .list-subject a,
+.frappe-list .list-row .list-subject {
+  font-weight: var(--fw-semibold);
+  color: var(--text-strong);
+}
+
+
+// .frappe-list .list-row-col:not(.list-subject) {
+//   flex-grow: 0 !important;
+//   min-width: 110px !important;
+// }
+
+/* Row/header checkboxes */
+.frappe-list input.list-row-checkbox,
+.frappe-list input.list-header-checkbox {
+  border-radius: var(--radius-xs) !important;
+  /* DS: 4px — was hardcoded */
+  border: 1px solid var(--gray-300) !important;
+  width: 18px !important;
+  height: 18px !important;
+  cursor: pointer !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 60% auto !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+.frappe-list input.list-row-checkbox:checked,
+.frappe-list input.list-header-checkbox:checked {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 60% auto !important;
+}
+
+/* Right-side row meta ("1 w" timestamp · "0" comment count · ♡ like) — compact,
+   muted grey with clean outline icons, matching the DS. Text at --text-xs so it
+   reads as a subtle activity strip, icons at a consistent 14px. */
+.frappe-list .level-right,
+.frappe-list .level-right *,
+.frappe-list .list-row-activity,
+.frappe-list .list-row-activity *,
+.frappe-list .list-liked-by-me,
+.frappe-list .frappe-timestamp,
+.frappe-list .modified,
+.frappe-list .comment-count {
+  color: var(--text-light) !important;
+}
+
+.frappe-list .level-right svg,
+.frappe-list .level-right use,
+.frappe-list .list-row-activity svg,
+.frappe-list .comment-count svg,
+.frappe-list .like-icon {
+
+  color: var(--text-light) !important;
+  stroke: var(--text-light) !important;
+}
+
+/* Comment-count icon ("es-line-chat-alt") is a FILL-based es-icon
+   (common/icons.scss:17-22 → `.es-icon { fill: var(--icon-stroke); stroke-width: 0 }`):
+   it MUST be coloured via `fill`, and `fill: none` hides it completely — which is
+   why the bubble had disappeared and only the "0" showed. Fill it in the muted
+   grey so the comment logo shows to the LEFT of the number, like the mockup. */
+.frappe-list .comment-count svg,
+.frappe-list .comment-count .es-icon {
+  fill: var(--text-light) !important;
+  stroke-width: 0 !important;
+  width: 15px !important;
+  height: 15px !important;
+  margin-right: var(--space-1);
+  /* DS: 4px — was hardcoded */
+}
+
+/* A little breathing room to the right of the comment count (the "·" separator
+   was removed, so this keeps a small gap before the like heart). */
+.frappe-list .list-row-activity .comment-count {
+  padding: 0 var(--space-2);
+}
+
+/* The like heart (#icon-heart, stroke/outline .icon) stays a muted outline when
+   not liked; a liked heart keeps its own fill so the "liked" state still reads. */
+.frappe-list .list-liked-by-me:not(.liked) svg {
+  fill: none !important;
+}
+
+/* Tighten the "1 w" timestamp: drop Frappe's default `margin-right: var(--margin-sm)`
+   + `min-width: 1.5rem` (list.scss) so it sits close to the comment icon. */
+.frappe-list .list-row-activity .modified {
+  margin-right: 0 !important;
+  min-width: 0 !important;
+}
+
+/* Remove the "·" separator span (list_view.js: `<span class="mx-2">·</span>`)
+   between the comment count and the like heart. */
+.frappe-list .list-row-activity>.mx-2 {
+  display: none !important;
+}
+
+/* Report View KPI/summary strip + column-picker dialog */
+.report-summary,
+.column-picker-dialog .column-list {
+  border-color: var(--border-color);
+}
+
+.column-picker-dialog .column-list-item {
+  border-bottom-color: var(--border-color);
+}
+
+.grid-report .ui-widget {
+  border-top-color: var(--border-color) !important;
+}
+
+/* Plain Bootstrap <table class="table"> */
+.table th,
+.table td {
+  border-top-color: var(--table-border-color);
+}
+
+.table thead th {
+  border-bottom-color: var(--table-border-color);
+}
+
+/* Report View / child-table grid */
+.datatable .dt-cell__edit {
+  border-color: var(--indigo-500);
+}
+
+.datatable {
+  --dt-header-cell-bg: var(--surface);
+}
+
+.datatable .dt-row:not(.dt-row-header):not(.dt-row-filter):hover .dt-cell {
+  background-color: var(--highlight-color);
+}
+
+.datatable .dt-cell__resize-handle:hover {
+  opacity: 1;
+  background-color: var(--primary);
+}
+
+/* List View filter-bar active toggle button */
+.btn-primary-light,
+.btn-primary-light:focus,
+.btn-primary-light.focus,
+.btn-primary-light:not(:disabled):not(.disabled):active,
+.btn-primary-light:not(:disabled):not(.disabled).active {
+  background-color: var(--gray-100);
+  border-color: var(--gray-300);
+  color: var(--primary);
+}
+
+.btn-primary-light:hover {
+  background-color: var(--gray-200);
+  border-color: var(--gray-300);
+  color: var(--primary);
+}
+
+/* List pagination + page-length area */
+.list-paging-area {
+  border-top: none !important;
+  padding: 0 10px var(--space-4) !important;
+  background-color: transparent !important;
+  margin-top: var(--space-1);
+}
+
+.list-paging-area .btn-group {
+  display: flex !important;
+  gap: var(--space-2) !important;
+  border: none !important;
+}
+
+.list-paging-area .btn-group .btn,
+.list-paging-area .btn-paging,
+.list-paging-area .btn-more {
+  border: 1px solid var(--border-color) !important;
+  background-color: var(--surface) !important;
+  /* DS: #FFFFFF — was hardcoded hex */
+  color: var(--text-body) !important;
+  padding: 2px 12px !important;
+  font-size: var(--text-base) !important;
+  /* DS: 13px — was hardcoded */
+  font-weight: 500 !important;
+  border-radius: var(--radius-sm) !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+}
+
+.list-paging-area .btn-group .btn:hover,
+.list-paging-area .btn-paging:hover,
+.list-paging-area .btn-more:hover {
+  background-color: var(--gray-50) !important;
+  border-color: var(--gray-300) !important;
+  color: var(--text-strong) !important;
+}
+
+.list-paging-area .btn-group .btn.active,
+.list-paging-area .btn-paging.btn-info,
+.footnote-area .btn-group .btn-paging.btn-info {
+  background-color: var(--primary-tint) !important;
+  color: var(--primary) !important;
+  border-color: var(--primary-tint-2) !important;
+  font-weight: 600 !important;
+  opacity: 1 !important;
+}
+
+/* Page size is an `es-tab-buttons` radio group since Frappe 16.5x (grey rail + raised pill).
+   Loomo keeps the separate bordered pills; the selected one is the indigo tint. */
+.list-paging-area .es-tab-buttons {
+  gap: var(--space-2);
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.list-paging-area .es-pill {
+  padding: 2px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background-color: var(--surface);
+  color: var(--text-body);
+  font-size: var(--text-base);
+  font-weight: 500;
+  box-shadow: none;
+}
+
+.list-paging-area .es-pill:hover {
+  background-color: var(--gray-50);
+  border-color: var(--gray-300);
+  color: var(--text-strong);
+}
+
+.list-paging-area .es-pill[data-state="active"] {
+  background-color: var(--primary-tint);
+  border-color: var(--primary-tint-2);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.list-paging-area .list-count-text,
+.list-paging-area .text-muted,
+.list-paging-area .page-length-label {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-weight: var(--fw-medium);
+}
+
+/* Status pills & dot indicators */
+.indicator-pill.no-indicator-dot::before {
+  content: "";
+  display: inline-table;
+  height: 6px;
+  width: 6px;
+  border-radius: 50%;
+  margin-right: 6px;
+  flex-shrink: 0;
+  background: currentColor;
+}
+
+.indicator-pill,
+.indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: var(--fw-semibold);
+}
+
+.indicator-pill.green,
+.indicator.green {
+  background-color: var(--success-bg);
+  color: var(--success);
+}
+
+.indicator-pill.red,
+.indicator.red {
+  background-color: var(--danger-bg);
+  color: var(--danger);
+}
+
+.indicator-pill.orange,
+.indicator.orange {
+  background-color: var(--warning-bg);
+  color: var(--warning);
+}
+
+.indicator-pill.blue,
+.indicator.blue {
+  background-color: var(--info-bg);
+  color: var(--info);
+}
+
+.indicator-pill.gray,
+.indicator-pill.grey,
+.indicator.gray,
+.indicator.grey {
+  background-color: var(--gray-100);
+  color: var(--gray-600);
+}

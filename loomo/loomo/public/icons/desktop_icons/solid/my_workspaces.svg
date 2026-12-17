@@ -1,0 +1,5 @@
+<svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="loomo-grad" x1="4" y1="0" x2="50" y2="54" gradientUnits="userSpaceOnUse"><stop stop-color="#6D28D9"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+<path d="M38.5714 0H15.4286C6.90761 0 0 6.90761 0 15.4286V38.5714C0 47.0924 6.90761 54 15.4286 54H38.5714C47.0924 54 54 47.0924 54 38.5714V15.4286C54 6.90761 47.0924 0 38.5714 0Z" fill="url(#loomo-grad)"/>
+<path d="M16,12 L24,12 A2,2 0 0 1 26,14 L26,22 A2,2 0 0 1 24,24 L16,24 A2,2 0 0 1 14,22 L14,14 A2,2 0 0 1 16,12 Z M31,12 L39,12 A2,2 0 0 1 41,14 L41,22 A2,2 0 0 1 39,24 L31,24 A2,2 0 0 1 29,22 L29,14 A2,2 0 0 1 31,12 Z M16,27 L24,27 A2,2 0 0 1 26,29 L26,37 A2,2 0 0 1 24,39 L16,39 A2,2 0 0 1 14,37 L14,29 A2,2 0 0 1 16,27 Z M31,27 L39,27 A2,2 0 0 1 41,29 L41,37 A2,2 0 0 1 39,39 L31,39 A2,2 0 0 1 29,37 L29,29 A2,2 0 0 1 31,27 Z" fill="white"/>
+</svg>

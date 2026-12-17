@@ -1,0 +1,247 @@
+/* ==========================================================================
+   LOOMO · Outgoing email branding
+   --------------------------------------------------------------------------
+   Loaded via the `email_css` hook (a real, list-type Frappe hook — frappe and
+   erpnext already each contribute their own bundle here: email.bundle.css,
+   email_erpnext.bundle.css — this is loomo's third entry, not a replacement).
+   Frappe runs Premailer over every outgoing email at send time
+   (frappe/email/email_body.py: inline_style_in_html()), which reads
+   frappe.get_hooks("email_css"), compiles each into a real <link>-able
+   bundle, and inlines the resulting rules into style="" attributes — so
+   these selectors DO reach real inboxes (unlike Desk CSS custom properties,
+   which never load in the email render path at all).
+
+   Literal hex, NOT var(--...): email clients (Outlook desktop chief among
+   them) don't support CSS custom properties, and this bundle is compiled
+   completely separately from loomo.bundle.css's [data-theme="loomo light"]
+   scope anyway — Sass variables (compile-time) are the correct mechanism
+   here, mirroring apps/frappe/frappe/public/scss/email.bundle.scss's own
+   $variable pattern exactly.
+
+   Selectors below are the real classes from apps/frappe/frappe/templates/
+   emails/{standard.html,email_header.html,email_footer.html} + frappe's own
+   email.bundle.scss (verified, not guessed) — only overriding what those
+   templates actually render, no invented classes.
+   ========================================================================== */
+
+$loomo-primary: #4F46E5; // Loomo Indigo / Primary
+$loomo-primary-hover: #4338CA;
+$loomo-text-dark: #111827; // Gray 900
+$loomo-text-body: #374151; // Gray 700
+$loomo-text-muted: #6B7280; // Gray 500
+$loomo-text-subtle: #9CA3AF; // Gray 400
+$loomo-border: #E5E7EB; // Gray 200
+$loomo-border-light: #F3F4F6; // Gray 100
+$loomo-bg-outer: #F4F5F8; // Light gray-lavender canvas
+$loomo-bg-card: #FFFFFF; // White container
+$loomo-bg-callout: #F7F6FC; // Soft callout background
+$loomo-font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+body,
+.body-table {
+  background-color: $loomo-bg-outer !important;
+  font-family: $loomo-font-ui !important;
+  color: $loomo-text-body !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Outer Card Container */
+.body-table.with-container {
+  background-color: $loomo-bg-outer !important;
+  padding: 40px 16px !important;
+
+  .body-content {
+    padding: 0 !important;
+  }
+
+  .email-container {
+    max-width: 600px !important;
+    width: 600px !important;
+    background-color: $loomo-bg-card !important;
+    border-radius: 16px !important;
+    border: 1px solid $loomo-border !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03) !important;
+    padding: 0 !important;
+    /* Zero padding on container so lines stretch edge-to-edge */
+    overflow: hidden !important;
+    /* Clip footer bottom corners to card radius */
+    margin: 0 auto !important;
+  }
+}
+
+/* Brand Logo & Top Header Row */
+.brand-logo {
+  height: 28px !important;
+  max-height: 28px !important;
+  width: auto !important;
+  display: block !important;
+  margin: 0 !important;
+}
+
+/* Top table cell holding brand logo - full width line under logo, padding inside cell */
+.email-container>tbody>tr:first-child>td,
+.email-container>tr:first-child>td {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  border-bottom: 1px solid $loomo-border !important;
+  padding: 24px 32px 20px 32px !important;
+  text-align: left !important;
+  background-color: $loomo-bg-card !important;
+}
+
+.email-header {
+  border-bottom: none !important;
+  padding: 24px 32px 0 32px !important;
+  margin: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+
+  .email-header-title {
+    font-family: $loomo-font-ui !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    color: $loomo-text-dark !important;
+    margin: 0 0 8px 0 !important;
+  }
+}
+
+/* Email Body Content Section - section padding */
+.email-body {
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: $loomo-text-body !important;
+  padding: 20px 32px 28px 32px !important;
+  box-sizing: border-box !important;
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: $loomo-font-ui !important;
+    color: $loomo-text-dark !important;
+    font-weight: 700 !important;
+  }
+
+  h1 {
+    font-size: 22px !important;
+    margin-top: 12px !important;
+    margin-bottom: 12px !important;
+  }
+
+  p {
+    margin-top: 0 !important;
+    margin-bottom: 16px !important;
+  }
+
+  a {
+    color: $loomo-primary !important;
+    font-weight: 600 !important;
+
+    &:not(.btn) {
+      text-decoration: underline !important;
+    }
+  }
+
+  /* Callout Card (gray-container) */
+  .gray-container,
+  .callout-card {
+    background-color: $loomo-bg-callout !important;
+    border: 1px solid $loomo-border !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin: 20px 0 !important;
+
+    td,
+    p,
+    div {
+      font-size: 14px !important;
+      color: $loomo-text-body !important;
+    }
+  }
+}
+
+/* CTA Pill Buttons */
+.btn {
+  font-family: $loomo-font-ui !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  padding: 10px 24px !important;
+  border-radius: 24px !important;
+  /* Pill shape */
+  display: inline-block !important;
+  line-height: 20px !important;
+  text-align: center !important;
+
+  &.btn-primary {
+    background-color: $loomo-primary !important;
+    // Solid fallback for clients with no gradient support (Outlook desktop).
+    background-image: linear-gradient(120deg, #6D28D9 0%, #2563EB 100%) !important;
+    color: #FFFFFF !important;
+    border: none !important;
+
+    &:hover {
+      background-color: $loomo-primary-hover !important;
+      background-image: none !important;
+    }
+  }
+
+  &.btn-default {
+    background-color: #FFFFFF !important;
+    background-image: none !important;
+    color: $loomo-primary !important;
+    border: 1px solid $loomo-border !important;
+
+    &:hover {
+      background-color: #F7F6FC !important;
+    }
+  }
+}
+
+/* Status Badges */
+.badge,
+.badge-warning,
+.status-badge {
+  background-color: #FEF3C7 !important;
+  color: #D97706 !important;
+  border-radius: 12px !important;
+  padding: 2px 10px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  display: inline-block !important;
+}
+
+/* Reset nested footer elements to prevent duplicate borders */
+.email-footer,
+.email-footer-container,
+td[data-email-footer="true"],
+.default-mail-footer {
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+}
+
+/* Loomo Footer Wrapper - ONLY element that has the top border, shaded background & padding */
+.loomo-email-footer-wrapper {
+  background-color: $loomo-bg-callout !important;
+  /* Shaded background color #F8F9FC */
+  border: none !important;
+  border-top: 1px solid $loomo-border !important;
+  /* Single clean full-width top line */
+  padding: 24px 32px 24px 32px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  color: $loomo-text-muted !important;
+  border-radius: 0 0 16px 16px !important;
+}
+
+/* Hide stock ERPNext footer line */
+.default-mail-footer>div:first-child {
+  display: none !important;
+}
+
+.loomo-email-brand {
+  color: $loomo-primary !important;
+  font-weight: 600 !important;
+}

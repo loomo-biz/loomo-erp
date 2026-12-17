@@ -1,0 +1,197 @@
+/* ==========================================================================
+   LOOMO DESK · Page Header & Breadcrumbs & Action Buttons
+   ========================================================================== */
+
+/* Overrides Frappe's native .ellipsis overflow:hidden that clips descender letters (g, y, p, q) */
+.breadcrumb,
+.breadcrumb-item,
+.breadcrumb-container,
+.breadcrumb .ellipsis,
+.breadcrumb-item .ellipsis,
+.page-head .ellipsis,
+.page-head .breadcrumb-container {
+  overflow: visible !important;
+  line-height: 1.4 !important;
+}
+
+.breadcrumb .ellipsis,
+.breadcrumb-item .ellipsis {
+  padding-bottom: 2px !important;
+}
+
+/* Page head title */
+.page-title {
+  font-family: var(--font-display);
+  padding: 0 22px !important;
+}
+
+.page-head {
+  background-color: var(--bg-color) !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+.page-head .page-head-content {
+  padding: 35px 0 !important;
+  border-bottom: none !important;
+  background-color: var(--bg-color) !important;
+}
+
+/* `--page-head-height` (frappe desk/css_variables.scss, hardcoded 48px) is not just a
+   cosmetic number — desk/form.scss uses it to compute `.form-tabs-list`'s sticky `top`
+   offset (`top: calc(var(--navbar-height) + var(--page-head-height) - 1px)`), and
+   form_sidebar.scss/report.scss/kanban.scss/desktop.scss all size themselves against it
+   too. The 35px top+bottom padding above makes `.page-head` render far taller than the
+   stock 48px this variable still claims, so the tab bar stuck itself at the OLD (shorter)
+   offset while the page-head — same z-index stacking, but now taller — kept sticking over
+   it while scrolling, covering the "Details / Dependencies / More Info" tab labels
+   entirely. Verified live. Redeclaring the variable to match the real rendered height
+   (70px padding + ~32px of title/breadcrumb content) fixes every consumer at once, not
+   just this one. */
+:root {
+  // --page-head-height: 102px !important;
+}
+
+.page-form {
+  background: none;
+  padding: 0 25px;
+}
+
+/* Hide empty button elements / hidden action placeholders */
+.btn:empty,
+.custom-actions:empty,
+.custom-btn-group:empty {
+  display: none !important;
+}
+
+/* Ensure SVG icons inside buttons render properly with correct dimensions & color */
+.btn .icon,
+.btn svg,
+.page-actions .btn .icon,
+.page-actions .btn svg {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+}
+
+/* Page head flex containers — align-items: center guarantees taller primary button won't stretch sibling buttons */
+.page-actions,
+.page-head-content .page-actions,
+.standard-actions,
+.custom-actions {
+  display: flex !important;
+  align-items: center !important;
+}
+
+/* Standalone single button in container (only 1 child item) — Pill shape (999px) */
+.page-actions .btn,
+.page-head .btn,
+.custom-actions .btn,
+.standard-actions .btn,
+.custom-actions:not(:has(> *:nth-child(2))) .btn,
+.standard-actions:not(:has(> *:nth-child(2))) .btn {
+  border-radius: var(--radius-pill, 999px);
+  height: 34px;
+  font-size: 14px;
+  padding: 0 16px;
+  width: auto;
+}
+
+/* Multi-item action containers (> 1 child item in action bar) — secondary text buttons adapt to rounded input/filter style (radius-md) */
+.custom-actions:has(> *:nth-child(2)) .btn:not(.btn-icon):not(.icon-btn):not(.btn-reload):not(.btn-primary):not(.primary-action),
+.standard-actions:has(> *:nth-child(2)) .btn:not(.btn-icon):not(.icon-btn):not(.btn-reload):not(.btn-primary):not(.primary-action),
+.page-actions:has(> *:nth-child(2)) .btn:not(.btn-icon):not(.icon-btn):not(.btn-reload):not(.btn-primary):not(.primary-action),
+.custom-btn-group:has(> *:nth-child(2)) .btn:not(.btn-icon):not(.icon-btn):not(.btn-reload):not(.btn-primary):not(.primary-action),
+.btn-group:has(> *:nth-child(2)) .btn:not(.btn-icon):not(.icon-btn):not(.btn-reload):not(.btn-primary):not(.primary-action),
+.inner-group-button .btn:not(.btn-icon):not(.icon-btn):not(.btn-reload):not(.btn-primary):not(.primary-action) {
+  border-radius: var(--radius-md, 12px) !important;
+}
+
+/* Primary & Edit Action Buttons (Save, Edit Full Form, + Add, + New) — ALWAYS Taller (42px) & ALWAYS Pill Shape (999px) */
+.page-actions .btn-primary,
+.page-actions .primary-action,
+.standard-actions .btn-primary,
+.standard-actions .primary-action,
+.custom-actions .btn-primary,
+.custom-actions .primary-action,
+.btn-primary.primary-action,
+.btn-edit,
+.edit-full-form,
+button[data-fieldname="edit_full_form"] {
+  height: 34px !important;
+  padding: 0 24px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  border-radius: var(--radius-pill, 999px) !important;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.35) !important;
+}
+
+/* Icon-only action buttons (Refresh 🔄, Menu ⋯) — ALWAYS 38px x 38px circular pill shape (999px) */
+.page-icon-group .btn:not(.hide):not(.hidden),
+.menu-btn-group .btn:not(.hide):not(.hidden),
+.page-actions .btn.icon-btn:not(.hide):not(.hidden),
+.page-actions .btn.btn-icon:not(.hide):not(.hidden),
+.page-actions .btn-reload:not(.hide):not(.hidden),
+.standard-actions .btn.icon-btn:not(.hide):not(.hidden),
+.standard-actions .btn.btn-icon:not(.hide):not(.hidden),
+.btn.icon-btn:not(.hide):not(.hidden),
+.btn.btn-icon:not(.hide):not(.hidden),
+.btn-reload:not(.hide):not(.hidden) {
+  width: 34px !important;
+  height: 34px !important;
+  padding: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  border-radius: var(--radius-pill, 999px) !important;
+
+  .icon,
+  svg {
+    width: 16px !important;
+    height: 16px !important;
+    margin: 0 !important;
+    display: block !important;
+    align-self: center !important;
+  }
+}
+
+/* Secondary & Cancel action buttons in Page Header — matching soft grey border color of sibling action buttons */
+.page-actions .btn-default,
+.page-actions .btn-secondary,
+.page-actions .btn-cancel,
+.standard-actions .btn-default,
+.standard-actions .btn-secondary,
+.standard-actions .btn-cancel,
+.custom-actions .btn-default,
+.custom-actions .btn-secondary,
+.custom-actions .btn-cancel,
+.btn-cancel,
+button[data-fieldname="cancel"] {
+  border: 1px solid var(--border-soft, #cbd5e1) !important;
+  background: var(--surface, #ffffff) !important;
+  color: var(--text-body, #334155) !important;
+
+  &:hover {
+    border-color: var(--primary) !important;
+    color: var(--primary) !important;
+    background-color: var(--gray-50, #f8fafc) !important;
+  }
+}
+
+/* Frappe 16.5x draws the page-head buttons as `.es-button`, which the `.btn` rules above no longer
+   reach. Secondary ones: white, light border, like `.btn-default`; an icon-only one is a pill. The
+   primary fill is in `frappe-map.scss`. */
+.page-head .es-button:not(.primary-action):not([data-variant="solid"]):not([data-theme="red"]) {
+  --bt-fill-bg: var(--surface);
+  --bt-fill-bg-hover: var(--gray-50);
+  --bt-fill-bg-active: var(--gray-100);
+  border-color: var(--border-soft);
+  border-radius: var(--radius-md, 12px);
+  color: var(--text-body);
+}
+
+.page-head .es-button[data-icon-button="true"],
+.page-head .es-button.icon-btn {
+  border-radius: var(--radius-pill, 999px);
+}

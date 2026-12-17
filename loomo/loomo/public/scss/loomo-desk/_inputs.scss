@@ -1,0 +1,357 @@
+/* ==========================================================================
+   LOOMO DESK · Input Controls, Checkboxes & Icon Picker Fields
+   ========================================================================== */
+
+/* Fix Checkbox & Radio inputs being stretched or tiling background icons */
+input[type="checkbox"],
+input[type="radio"],
+.checkbox input,
+.frappe-control[data-fieldtype="Check"] input {
+  width: 16px !important;
+  height: 16px !important;
+  min-height: 16px !important;
+  padding: 0 !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  vertical-align: middle !important;
+  // margin: 0 8px 0 0 !important;
+  box-shadow: none !important;
+  background-color: var(--surface, #ffffff) !important;
+  border: 1px solid var(--border-soft, #cbd5e1) !important;
+  flex-shrink: 0 !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 60% auto !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+input[type="checkbox"]:checked,
+.frappe-control[data-fieldtype="Check"] input:checked {
+  background-color: var(--primary, #6366f1) !important;
+  border-color: var(--primary, #6366f1) !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 60% auto !important;
+}
+
+/* Regular Text Inputs (No icon) — Symmetrical 16px padding */
+// input.form-control:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+// select.form-control,
+// textarea.form-control {
+//   padding-left: 16px !important;
+//   padding-right: 16px !important;
+// }
+
+/* Generic Inline Icon Inputs */
+.control-input-wrapper {
+  position: relative !important;
+
+  > .icon,
+  > svg.icon,
+  > .input-icon,
+  .control-input > .icon,
+  .control-input > svg.icon {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    left: 0px !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin: 0 !important;
+    pointer-events: none !important;
+    z-index: 3 !important;
+    width: 16px !important;
+    height: 16px !important;
+  }
+}
+
+/* Frappe Icon Picker Field & Inputs with Left Icons (.selected-icon, > .icon placement & clean 32px text offset) */
+.frappe-control[data-fieldtype="Icon"] .control-input-wrapper input.form-control.input-with-feedback,
+.frappe-control[data-fieldtype="Icon"] .control-input-wrapper input.form-control,
+.frappe-control[data-fieldtype="Icon"] .control-input input.form-control,
+.form-group[data-fieldtype="Icon"] .control-input-wrapper input.form-control,
+.form-group[data-fieldtype="Icon"] .control-input input.form-control,
+.control-input-wrapper:has(> .icon, > .input-icon, .selected-icon) input.form-control {
+  padding-left: 32px !important;
+}
+
+.frappe-control[data-fieldtype="Icon"],
+.form-group[data-fieldtype="Icon"] {
+
+  .control-input-wrapper,
+  .control-input {
+    position: relative !important;
+  }
+
+  .control-input-wrapper .selected-icon,
+  .control-input .selected-icon,
+  .like-disabled-input .selected-icon {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    left: 14px !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 18px !important;
+    height: 18px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 99 !important;
+    margin: 0 !important;
+
+    svg,
+    .icon {
+      width: 16px !important;
+      height: 16px !important;
+      margin: 0 !important;
+    }
+  }
+}
+
+.like-disabled-input {
+  padding: 7.25px 8px;
+  border-radius: var(--radius-md);
+}
+
+/* Right-side input buttons & Link field icons (.link-btn, .btn-open, .btn-clear, .action-btn) */
+.control-input-wrapper {
+
+  .link-btn,
+  .action-btn {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    right: 14px !important;
+    left: auto !important;
+    height: auto !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 4px !important;
+    z-index: 3 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    a,
+    button,
+    .btn-open,
+    .btn-clear {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      background: transparent !important;
+      border: none !important;
+      padding: 2px !important;
+      color: var(--text-muted, #64748b) !important;
+      transition: color var(--dur-fast) !important;
+
+      &:hover {
+        color: var(--primary) !important;
+      }
+
+      svg,
+      .icon {
+        width: 14px !important;
+        height: 14px !important;
+        stroke: currentColor !important;
+      }
+    }
+  }
+
+  &:has(.link-btn, .action-btn) .form-control {
+    padding-right: 36px !important;
+  }
+}
+
+/* Ensure Link / Dynamic Link fields reserve padding-right for right action buttons */
+.frappe-control[data-fieldtype="Link"] .form-control,
+.frappe-control[data-fieldtype="Dynamic Link"] .form-control {
+  padding-right: 36px !important;
+}
+
+/* Select Controls (<select>) & Dropdown Arrow (.select-icon) Positioning */
+.frappe-control[data-fieldtype="Select"] .control-input,
+.frappe-control[data-fieldtype="Select"] .control-input-wrapper,
+.form-group[data-fieldtype="Select"] .control-input,
+.form-group[data-fieldtype="Select"] .control-input-wrapper,
+.control-input:has(select),
+.control-input-wrapper:has(select) {
+  position: relative !important;
+
+  select.form-control,
+  select {
+    padding-right: 36px !important;
+    border-radius: var(--radius-sm, 8px) !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    background-color: var(--surface, #ffffff) !important;
+  }
+
+  .select-icon {
+    position: absolute !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    right: 14px !important;
+    left: auto !important;
+    bottom: auto !important;
+    pointer-events: none !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    z-index: 3 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--text-muted, #64748b) !important;
+
+    svg,
+    .icon {
+      width: 14px !important;
+      height: 14px !important;
+      fill: currentColor !important;
+      stroke: currentColor !important;
+    }
+  }
+}
+
+/* Table MultiSelect & MultiSelect Pills Styling */
+.table-multiselect,
+.frappe-control[data-fieldtype="Table MultiSelect"] .control-input-wrapper,
+.frappe-control[data-fieldtype="MultiSelectPills"] .control-input-wrapper,
+.frappe-control[data-fieldtype="Table MultiSelect"] .table-multiselect,
+.frappe-control[data-fieldtype="MultiSelectPills"] .table-multiselect {
+  background-color: var(--surface-gray, var(--control-bg, #f4f5f6)) !important;
+  border-radius: var(--radius-md, 8px) !important;
+  border: 1px solid var(--border-soft, #e2e8f0) !important;
+  padding: 6px 8px !important;
+  min-height: 42px !important;
+  height: auto !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 6px !important;
+
+  .tb-selected-value,
+  button.data-pill {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background-color: var(--surface, #ffffff) !important;
+    border: 1px solid var(--border-soft, #cbd5e1) !important;
+    border-radius: var(--radius-sm, 6px) !important;
+    padding: 3px 8px !important;
+    height: auto !important;
+    line-height: 1.4 !important;
+    font-size: var(--text-sm, 13px) !important;
+    color: var(--text-color, #1e293b) !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    margin: 0 !important;
+    gap: 6px !important;
+
+    .btn-link-to-form,
+    .pill-label {
+      color: var(--text-color, #1e293b) !important;
+      font-weight: 400 !important;
+    }
+
+    .btn-remove {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      cursor: pointer !important;
+      color: var(--text-muted, #64748b) !important;
+      margin-left: 2px !important;
+      position: static !important;
+      transform: none !important;
+
+      &:hover {
+        color: var(--text-color, #0f172a) !important;
+      }
+
+      .icon,
+      svg {
+        position: static !important;
+        transform: none !important;
+        top: auto !important;
+        left: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        width: 14px !important;
+        height: 14px !important;
+        pointer-events: auto !important;
+        margin: 0 !important;
+      }
+    }
+  }
+
+  input {
+    background: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    height: 28px !important;
+    margin: 0 !important;
+    padding: 0 4px !important;
+  }
+}
+/* Link fields rendered as a dropdown (Language): the open-record arrow and the caret sit side by
+   side and stay visible, no clear button. Classes set by the LOOMO block in frappe/frappe/public/js/frappe/form/controls/link.js.
+   Frappe toggles .link-btn with an inline display on hover/blur, hence !important. */
+.frappe-control.loomo-link-dropdown {
+  .control-input {
+    position: relative;
+  }
+
+  .select-icon {
+    position: absolute !important;
+    top: 50% !important;
+    right: 14px !important;
+    left: auto !important;
+    transform: translateY(-50%) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: inline-flex;
+    align-items: center;
+    pointer-events: none;
+    z-index: 2;
+    color: var(--text-muted);
+
+    .icon {
+      width: 14px;
+      height: 14px;
+    }
+
+    .icon use {
+      stroke: var(--text-muted);
+    }
+  }
+
+  .control-input-wrapper .link-btn {
+    right: 34px !important;
+    display: none !important;
+  }
+
+  &.has-value .control-input-wrapper .link-btn:not(.hide) {
+    display: inline-flex !important;
+  }
+
+  .btn-clear {
+    display: none !important;
+  }
+
+  .form-control {
+    padding-right: 56px !important;
+  }
+}

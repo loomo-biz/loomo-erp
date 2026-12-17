@@ -1,0 +1,28 @@
+# Gitleaks configuration: the default rules, plus an allowlist of upstream files only.
+#
+# Every file below is unchanged Frappe Framework or ERPNext source (identical to the upstream commits in
+# NOTICE.md). Their findings are test passwords, field names in DocType definitions and a public
+# website token, not secrets of this project. Loomo's own code (loomo/, docker/) has no allowlist.
+# When upstream is updated, check new findings in these files again before keeping them here.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Unchanged upstream Frappe and ERPNext files: test data and DocType field names"
+paths = [
+  '''^erp/erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings\.json$''',
+  '''^erp/erpnext/support/doctype/support_settings/support_settings\.json$''',
+  '''^erp/erpnext/tests/utils\.py$''',
+  '''^frappe/frappe/core/doctype/role_profile/test_role_profile\.py$''',
+  '''^frappe/frappe/core/doctype/system_settings/system_settings\.json$''',
+  '''^frappe/frappe/core/doctype/user/test_records\.json$''',
+  '''^frappe/frappe/core/doctype/user/test_user\.py$''',
+  '''^frappe/frappe/desk/doctype/sidebar/test_sidebar\.py$''',
+  '''^frappe/frappe/email/doctype/email_account/email_account\.json$''',
+  '''^frappe/frappe/integrations/doctype/connected_app/test_connected_app\.py$''',
+  '''^frappe/frappe/integrations/doctype/google_settings/google_settings\.json$''',
+  '''^frappe/frappe/public/js/billing\.bundle\.js$''',
+  '''^frappe/frappe/tests/test_oauth20\.py$''',
+  '''^frappe/frappe/tests/test_password\.py$''',
+]

@@ -1,0 +1,104 @@
+{
+ "app": "loomo",
+ "creation": "2026-11-04 10:00:00",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "database",
+   "link_to": "Accounts Setup",
+   "link_type": "Sidebar",
+   "title": "Accounts Setup"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "circle-dollar-sign",
+   "link_to": "Banking",
+   "link_type": "Sidebar",
+   "title": "Banking"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "accounting",
+   "link_to": "Budget",
+   "link_type": "Sidebar",
+   "title": "Budget"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "setting",
+   "link_to": "ERPNext Settings",
+   "link_type": "Sidebar",
+   "title": "Settings"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "sheet",
+   "link_to": "Financial Reports",
+   "link_type": "Sidebar",
+   "title": "Financial Reports"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "accounting",
+   "link_to": "Invoicing",
+   "link_type": "Sidebar",
+   "title": "Invoicing"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "organization",
+   "link_to": "Organization",
+   "link_type": "Sidebar",
+   "title": "Organization"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "share",
+   "link_to": "Share Management",
+   "link_type": "Sidebar",
+   "title": "Share Management"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "getting-started",
+   "link_to": "Subcontracting",
+   "link_type": "Sidebar",
+   "title": "Subcontracting"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "accounting",
+   "link_to": "Subscription",
+   "link_type": "Sidebar",
+   "title": "Subscription"
+  },
+  {
+   "added": 0,
+   "hidden": 1,
+   "icon": "money-coins-1",
+   "link_to": "Taxes",
+   "link_type": "Sidebar",
+   "title": "Taxes"
+  }
+ ],
+ "modified": "2026-11-27 00:00:00.000000",
+ "modified_by": "Administrator",
+ "mount_on": "erpnext",
+ "name": "loomo",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

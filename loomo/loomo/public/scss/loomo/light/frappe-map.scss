@@ -1,0 +1,306 @@
+/* ==========================================================================
+   LOOMO ➜ FRAPPE VARIABLE MAP
+   --------------------------------------------------------------------------
+   This is the reskin layer. It points ERPNext / Frappe Desk (v16) CSS custom
+   properties at the Loomo tokens. It is intentionally VARIABLE-FIRST: almost
+   the entire theme is expressed as :root overrides so upstream Frappe updates
+   never conflict. Ship this via the custom-app `app_include_css` hook.
+
+   ⚠ Verify every Frappe variable NAME against your installed build — names
+     drift across major versions. Where a name differs, only the left-hand
+     side (the Frappe var) changes; the Loomo value on the right is stable.
+
+   Minimal class-based overrides (buttons pill radius, indicator dots, focus
+   ring) live at the bottom, clearly fenced.
+   ========================================================================== */
+
+:root[data-theme="loomo light"] {
+  /* ---- Brand / primary (indigo — LOOMO website) --------------------------- */
+  --primary: var(--indigo-600);
+  --primary-color: var(--indigo-600);
+  --btn-primary: var(--indigo-600);
+  --text-on-primary: #FFFFFF;
+
+  /* ---- Neutral ramp (Frappe --gray-*) ------------------------------------- */
+  --gray-50: #F7F9FB;
+  --gray-100: #F1F4F8;
+  --gray-200: #E6EBF1;
+  --gray-300: #D5DDE6;
+  --gray-400: #AEB9C5;
+  --gray-500: #7C8996;
+  --gray-600: #5A6673;
+  --gray-700: #3F4A57;
+  --gray-800: #29323D;
+  --gray-900: #161D26;
+
+  /* ---- Color ramps Frappe references directly ----------------------------- */
+  --blue-100: #DCE6FD;
+  --blue-300: #93AEF8;
+  --blue-500: #3B6FF6;
+  --blue-600: #2F62E8;
+  --blue-700: #244FC4;
+  --red-100: #F9D3D3;
+  --red-300: #F0A0A0;
+  --red-500: #E5484D;
+  --red-600: #DC2626;
+  --red-700: #B91C1C;
+  --green-100: #CBEBD8;
+  --green-300: #8BD6A8;
+  --green-500: #22B364;
+  --green-600: #16A34A;
+  --green-700: #12813B;
+  --yellow-100: #FCE6C2;
+  --yellow-300: #F5C265;
+  --yellow-500: #EA9A1F;
+  --yellow-600: #D97706;
+  --orange-100: #FFE0CC;
+  --orange-500: #FF8917;
+  --orange-600: #F2730A;
+  /* brand accent — sparingly */
+
+  /* ---- Text --------------------------------------------------------------- */
+  --text-color: var(--gray-800);
+  --heading-color: var(--gray-900);
+  --text-muted: var(--gray-500);
+  --text-light: var(--gray-400);
+  --text-on-dark: #FFFFFF;
+  --invert-neutral: #FFFFFF;
+
+  /* ---- Surfaces ----------------------------------------------------------- */
+  --bg-color: #F7F6FC;
+  /* soft lavender-white (website wash) */
+  --fg-color: #FFFFFF;
+  /* cards, page surfaces       */
+  --card-bg: #FFFFFF;
+  --control-bg: #FFFFFF;
+  /* inputs                     */
+  --control-bg-on-gray: var(--gray-100);
+  --disabled-control-bg: var(--gray-100);
+  --subtle-fg: var(--gray-100);
+  --fg-hover-color: var(--gray-100);
+  --navbar-bg: #FFFFFF;
+  --sidebar-bg: #FFFFFF;
+  /* Real Frappe renders the left workspace sidebar surface through
+     --surface-menu-bar (defined in the espresso/_colors.scss isolated block,
+     default #f8f8f8 — a warm-ish off-white), NOT through --sidebar-bg. Wire
+     the DS's --sidebar-bg (#FFFFFF) into it so the sidebar picks up the DS's
+     pure-white surface. Verified sole source-scss consumers: .body-sidebar +
+     its .sidebar-toggle-btn (apps/frappe/.../desk/sidebar.scss:39,292) — so
+     this remap is effectively sidebar-scoped, safe to do at the variable
+     level. */
+  --surface-menu-bar: var(--sidebar-bg);
+  --modal-bg: #FFFFFF;
+  --popover-bg: #FFFFFF;
+  --toast-bg: #FFFFFF;
+  --awesomebar-focus-bg: #FFFFFF;
+  --awesomplete-hover-bg: var(--primary-tint, #EEF2FF);
+
+  /* ---- Borders (light, airy — a touch stronger for definition) ------------ */
+  --border-color: #E0E0E3;
+  --dark-border-color: var(--gray-300);
+  --table-border-color: #E0E0E3;
+
+  /* Two more real Frappe border variables that live OUTSIDE the shared
+     common/css_variables.scss root map Loomo otherwise targets — each
+     defined in its own isolated block (desk/sidebar.scss, espresso/_colors.scss)
+     and silently unmapped until now (found via full navbar/border/table audit,
+     2026-07-20 — see loomo-desk/components.scss's header comment). */
+  --sidebar-border-color: var(--border-color);
+  /* .body-sidebar right edge + its toggle button */
+  --outline-gray-2: var(--border-color);
+  /* .card-outline — SidebarCard's outlined variant */
+
+  /* Sidebar item hover surface — real Frappe default is a bare #f3f3f3
+     (desk/sidebar.scss:3 isolated :root block), unrelated to any Loomo token.
+     The DS's own sidebar mockups (ui_kits/frappe_desk/Shell.jsx:97,
+     InvoiceShell.jsx:73) render the non-active hover as var(--gray-100).
+     Remap the variable so the sidebar item hover — and the dropdown-menu item
+     hover that reuses it (desk/menu.scss:22) — both land on Loomo's gray-100. */
+  --sidebar-hover-color: var(--gray-100);
+
+  /* The "espresso" ink-gray/outline-gray ramp (apps/frappe/frappe/public/scss/
+     espresso/_colors.scss) — a SEPARATE 9-step neutral scale (ink-gray-1
+     lightest…9 darkest) from Frappe's own --gray-* ramp above, consumed by
+     login.bundle.scss (field icons, labels, "Forgot password?" link,
+     subtitle) plus several Desk files (menu.scss, breadcrumb.scss, page.scss,
+     sidebar.scss, about.scss) — found unmapped 2026-07-23 while syncing the
+     login page to the Desk's already-correct component look. Mapped onto the
+     equivalent Loomo gray-* step by relative lightness position (both ramps
+     go light→dark in the same direction). outline-gray-2 is already handled
+     above (aliased to --border-color for a different, unrelated consumer). */
+  --ink-gray-1: var(--gray-100);
+  --ink-gray-2: var(--gray-200);
+  --ink-gray-3: var(--gray-300);
+  --ink-gray-4: var(--gray-400);
+  --ink-gray-5: var(--gray-500);
+  --ink-gray-6: var(--gray-600);
+  --ink-gray-7: var(--gray-600);
+  --ink-gray-8: var(--gray-800);
+  --ink-gray-9: var(--gray-900);
+  --outline-gray-1: var(--gray-100);
+  --outline-gray-3: var(--gray-300);
+  --outline-gray-4: var(--gray-400);
+  --outline-gray-5: var(--gray-800);
+  --surface-white: #FFFFFF;
+  --weight-regular: 400;
+
+  /* ---- Radius ------------------------------------------------------------- */
+  --border-radius: 12px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 20px;
+  --border-radius-full: 999px;
+
+  /* ---- Typography --------------------------------------------------------- */
+  --font-stack: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --number-font: 'Inter', sans-serif;
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 13px;
+  --text-md: 14px;
+  --text-lg: 16px;
+  --text-xl: 18px;
+  --text-2xl: 20px;
+  --text-3xl: 24px;
+
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---- Elevation (soft, airy, floating-card) ------------------------------ */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-base: 0 4px 14px rgba(0, 0, 0, 0.07);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.10);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --card-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+  /* ---- Semantic indicator colors (Frappe indicator pills) ----------------- */
+  --alert-bg-success: var(--green-50);
+  --alert-text-success: var(--green-700);
+  --alert-bg-warning: var(--amber-50);
+  --alert-text-warning: var(--amber-700);
+  --alert-bg-danger: var(--red-50);
+  --alert-text-danger: var(--red-700);
+  --alert-bg-info: var(--sky-50);
+  --alert-text-info: var(--sky-700);
+}
+
+/* ==========================================================================
+   MINIMAL SCOPED OVERRIDES
+   Only what pure variables can't express. Keep this list short — Frappe may
+   rename classes across major versions; re-check on upgrade.
+   ========================================================================== */
+
+/* Pill buttons — the Loomo CTA signature */
+.btn-primary,
+.btn-default,
+.btn-secondary,
+.btn-danger {
+  border-radius: var(--radius-pill);
+  font-weight: var(--fw-medium);
+  letter-spacing: 0.01em;
+}
+
+/* Primary: indigo → blue gradient (LOOMO website CTA), white text. Soft glow.
+   Selector is `.btn.btn-primary` (2 classes) — NOT a bare `.btn-primary` — to
+   match/beat real Frappe's own `.btn.btn-primary` rule
+   (common/buttons.scss:117) which hardcodes a FLAT `background-color:
+   var(--btn-primary)` (indigo-600) at 2-class specificity. A 1-class override
+   is out-specified, so the flat indigo wins and the gradient never shows (same
+   specificity trap as the sidebar font-size — see loomo-desk/components.scss).
+   The :active state additionally needs !important because Frappe's own
+   `.btn.btn-primary:active` forces `background-color: var(--invert-neutral)
+   !important` (a white flash on click) + gray text !important. */
+.btn.btn-primary {
+  background: var(--primary-gradient);
+  border-color: transparent;
+  color: #FFFFFF;
+  box-shadow: var(--button-shadow);
+}
+
+.btn.btn-primary:hover {
+  background: var(--primary-gradient-hover);
+  border-color: transparent;
+}
+
+.btn.btn-primary:active {
+  background: var(--primary-gradient-hover) !important;
+  border-color: transparent;
+  box-shadow: none;
+  color: #FFFFFF !important;
+}
+
+.btn.btn-primary:disabled,
+.btn.btn-primary.disabled {
+  background: var(--indigo-200);
+  border-color: var(--indigo-200);
+  color: #FFFFFF;
+  box-shadow: none;
+}
+
+/* Frappe 16.5x draws the page-head and dialog buttons as `.es-button` (espresso), not
+   `.btn`, so the `.btn.btn-primary` rules above no longer reach them. An es-button takes its
+   fill from local custom properties, so the primary look is set by remapping those, which also
+   covers its hover and active states. Shape and size stay with `_page-head.scss`. The red theme
+   (destructive) keeps Frappe's colours. */
+.es-button.primary-action,
+.es-button[data-variant="solid"]:not([data-theme="red"]) {
+  --bt-solid-bg: var(--primary-gradient);
+  --bt-solid-bg-hover: var(--primary-gradient-hover);
+  --bt-solid-bg-active: var(--primary-gradient-hover);
+  --bt-solid-fg: var(--text-on-primary);
+  box-shadow: var(--button-shadow);
+}
+
+.btn-danger {
+  background: var(--danger-gradient);
+  border-color: transparent;
+  color: #FFFFFF;
+}
+
+.btn-danger:hover {
+  background: var(--danger-gradient-hover);
+  border-color: transparent;
+}
+
+/* Default / Cancel: white, very light border */
+.btn-default {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-soft);
+  color: var(--text-body);
+}
+
+.btn-default:hover {
+  background-color: var(--gray-50);
+}
+
+/* Secondary: indigo outline + indigo text (the SIGN-UP treatment) */
+.btn-secondary {
+  background-color: #FFFFFF;
+  border: 1px solid var(--indigo-300);
+  color: var(--indigo-600);
+}
+
+.btn-secondary:hover {
+  background-color: var(--indigo-50);
+}
+
+/* Visible indigo focus ring on every interactive element */
+.btn:focus-visible,
+.form-control:focus,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible,
+[tabindex]:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--focus-ring);
+  border-color: var(--indigo-500);
+}
+
+/* Indicator pills: keep the dot + label (never colour alone) */
+.indicator-pill {
+  border-radius: var(--radius-pill);
+  font-weight: var(--fw-medium);
+}

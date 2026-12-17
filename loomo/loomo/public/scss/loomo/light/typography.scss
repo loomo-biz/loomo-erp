@@ -1,0 +1,47 @@
+/* ==========================================================================
+   LOOMO · TYPOGRAPHY TOKENS
+   Body/UI = Inter (Frappe Desk's native UI font — kept intentionally).
+   Display/brand = Poppins (geometric sans matching the LOOMO wordmark).
+   Numbers/currency = Inter with tabular figures.
+   ========================================================================== */
+
+[data-theme="loomo light"] {
+  --font-ui:      'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Poppins', 'Inter', -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Tabular figures for tables, KPI numbers, currency */
+  --num-feature: "tnum" 1, "lnum" 1; /* @kind other */
+
+  /* ---- Type scale (Frappe text-size range) -------------------------------- */
+  --text-xs:   11px;
+  --text-sm:   12px;
+  --text-base: 13px;   /* Frappe default control text */
+  --text-md:   14px;   /* body */
+  --text-lg:   16px;
+  --text-xl:   18px;
+  --text-2xl:  20px;
+  --text-3xl:  24px;
+  --text-4xl:  30px;
+  --text-5xl:  38px;
+
+  /* ---- Weights ------------------------------------------------------------- */
+  --fw-regular:  400; /* @kind font */
+  --fw-medium:   500; /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold:     700; /* @kind font */
+  --fw-display:  600; /* @kind font */
+  --fw-heading:  600; /* @kind font */
+
+  /* ---- Line heights -------------------------------------------------------- */
+  --lh-tight:   1.2; /* @kind other */
+  --lh-heading: 1.28; /* @kind other */
+  --lh-snug:    1.4; /* @kind other */
+  --lh-body:    1.55; /* @kind other */
+
+  /* ---- Letter spacing ------------------------------------------------------ */
+  --ls-tight:    -0.01em; /* @kind other */
+  --ls-normal:   0; /* @kind other */
+  --ls-wordmark: 0.22em; /* @kind other */
+  --ls-caps:     0.06em; /* @kind other */
+}
