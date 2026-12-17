@@ -35,9 +35,5 @@ repository and each one keeps its own licence.
 |---|---|---|
 | Python | `python:3.14-slim-trixie` | PSF-2.0 (base image: Debian, various) |
 | MariaDB | `mariadb:10.6` | GPL-2.0 |
-| Redis | `redis:7.2-alpine` *(pin to 7.2.x or earlier; see note)* | BSD-3-Clause |
+| Redis | `redis:7.2-alpine` | BSD-3-Clause |
 | wkhtmltopdf | `wkhtmltox 0.12.6.1-3` (downloaded in Dockerfile) | LGPL-3.0 |
-
-> **Redis note:** Redis 7.2.x and earlier are BSD-3-Clause. Redis 7.4 is RSALv2/SSPLv1, which is
-> not an open-source licence, and Redis 8.0+ adds an AGPLv3 option. `redis:7-alpine` currently
-> resolves to 7.4, so pin `redis:7.2-alpine` (or use Valkey, BSD-3-Clause) in `compose.yaml`.

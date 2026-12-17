@@ -19,8 +19,6 @@ Frappe: https://frappe.io/security
 Report privately through GitHub: open the **Security** tab of this repository and click
 **Report a vulnerability**.
 
-If you cannot use GitHub, email **security@loomo.biz**.
-
 Please include:
 
 - The affected version or commit
